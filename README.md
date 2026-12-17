@@ -6,7 +6,7 @@ A browser-based maritime interview aid for auditors and recruiters. It is not an
 
 **Application shell:** v1.5.1. **Question bank:** v1.4.4 (1,205 records). These are separate version numbers and are checked at application startup.
 
-**The application shell is operational; the legacy question bank is not approved as a professionally validated final bank.** Version 1.5.0 makes this status explicit and records the editorial standard and quality findings. Do not treat 1,205 unique English prompts as proof of 1,205 sound interview questions.
+**The application shell is operational; the legacy question bank is not approved as a professionally validated final bank.** Version 1.5.1 makes this status explicit and records the editorial standard and quality findings. Do not treat 1,205 unique English prompts as proof of 1,205 sound interview questions.
 
 A full-bank review found repeated generic answer criteria and candidate examples that do not answer the corresponding question in several categories. Examples include early PERSONAL records, GENERAL prompts and repeated guidance in DECK, BRIDGE and SAFETY. The original records are retained for traceability; they must be reviewed and promoted question by question.
 
