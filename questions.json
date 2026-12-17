@@ -2373,7 +2373,7 @@
     {
       "id": "CONTRACTS-0084",
       "category": "CONTRACTS",
-      "question": "How many crew members were?",
+      "question": "How many crew members were on board?",
       "translation_ru": "Сколько членов экипажа было на борту?",
       "roles": [
         "ALL"
@@ -2583,7 +2583,7 @@
     {
       "id": "CONTRACTS-0099",
       "category": "CONTRACTS",
-      "question": "How many crew members were?",
+      "question": "How many crew members were on board?",
       "translation_ru": "Сколько членов экипажа было на борту?",
       "roles": [
         "ALL"
@@ -2793,7 +2793,7 @@
     {
       "id": "CONTRACTS-0114",
       "category": "CONTRACTS",
-      "question": "How many crew members were?",
+      "question": "How many crew members were on board?",
       "translation_ru": "Сколько членов экипажа было на борту?",
       "roles": [
         "ALL"
@@ -3003,7 +3003,7 @@
     {
       "id": "CONTRACTS-0129",
       "category": "CONTRACTS",
-      "question": "How many crew members were?",
+      "question": "How many crew members were on board?",
       "translation_ru": "Сколько членов экипажа было на борту?",
       "roles": [
         "ALL"
@@ -3213,7 +3213,7 @@
     {
       "id": "CONTRACTS-0144",
       "category": "CONTRACTS",
-      "question": "How many crew members were?",
+      "question": "How many crew members were on board?",
       "translation_ru": "Сколько членов экипажа было на борту?",
       "roles": [
         "ALL"
