@@ -1,5 +1,5 @@
 {
-  "bank_version": "1.4.3",
+  "bank_version": "1.4.4",
   "question_records": 1205,
   "unique_ids": 1205,
   "unique_question_texts": 1205,
@@ -20,7 +20,7 @@
     "SAFETY": 150,
     "COMM": 100
   },
-  "editorial_status": "Editorial draft. All 1,205 prompt texts are distinct by normalized wording. Professional review is still required for technical accuracy, vessel-specific procedures and regulatory applicability before operational use.",
+  "editorial_status": "Editorial draft. Prompt uniqueness and required guide coverage are checked automatically. Selected bilingual prompt families have undergone editorial cleanup; full bilingual and technical validation of all records is still required before operational use.",
   "last_expansion": {
     "date": "2026-12-17",
     "new_unique_questions": 45,
@@ -28,8 +28,8 @@
   },
   "last_editorial_cleanup": {
     "date": "2026-12-17",
-    "records_corrected": 21,
-    "rule": "Corrected SAFETY-0013 and rewrote 20 GENERAL prompts to remove awkward template constructions; English and Russian now express the same direct question without adding context."
+    "records_corrected": 66,
+    "rule": "Rewrote 22 CONTRACTS prompts, 21 SHIP safety prompts and 22 SAFETY emergency prompts for natural English and semantically aligned Russian translations; aligned answer examples and criteria with the revised prompts."
   },
   "expansion_2026_12_17": {
     "date": "2026-12-17",
@@ -49,5 +49,15 @@
     "date": "2026-12-17",
     "reviewed_records": 1205,
     "known_follow_up": "Further editorial review is still required for CONTRACTS, SHIP and SAFETY prompt families; no claim of full bilingual or technical validation is made."
+  },
+  "editorial_review_2026_12_17": {
+    "records_corrected": 66,
+    "sections": [
+      "CONTRACTS",
+      "SHIP",
+      "SAFETY"
+    ],
+    "scope": "Natural English phrasing, faithful Russian translation, and alignment of answer examples and criteria.",
+    "limitations": "This is not a full professional or technical validation of all 1,205 questions. Vessel-specific procedures and regulatory applicability must be checked against the vessel SMS, approved manuals and manufacturer documentation."
   }
 }
