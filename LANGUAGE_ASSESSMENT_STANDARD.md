@@ -1,27 +1,28 @@
-# Maritime English Interview — Language Assessment Standard v3.0.0
+# Maritime English Interview — Question Design Standard v3.1.0
 
 ## Purpose
-Assess spoken English in a maritime employment context, not rank-specific technical competence.
+Assess whether a seafarer can understand and answer simple questions in English during a maritime employment interview. Questions should be short, direct and familiar. Most should be answerable in one or two sentences.
 
-## Active bank
-The active bank contains 1035 unique prompts across ten categories. It includes personal background, work experience, workplace communication, teamwork, situational communication, reporting and handover, clarification, listening, safety communication and maritime vocabulary in context. All prompts are available to all ranks.
+## Preferred style
+- How is your family?
+- How many cargo cranes did your last vessel have?
+- Was your last vessel equipped with cargo-handling gear?
+- When was your last vessel in dry dock?
+- How did you spend your last vacation?
 
-## Language-first rule
-Maritime terms such as ETA, ETD, berth, anchorage, pilot, tug, port agent, gangway, accommodation ladder, watch handover, muster list, near miss and oil spill provide authentic context. The question must test the candidate's ability to explain, ask, report, acknowledge, clarify, summarise, paraphrase or respond in English. It must not ask the candidate to locate equipment, explain machinery operation, recite technical procedures or demonstrate specialist knowledge.
+Use everyday interview English and straightforward grammar. Ask one thing at a time.
 
-## Assessment criteria
-- Comprehension.
-- Fluency and ability to develop an answer.
-- Grammar and sentence structure.
-- Vocabulary range and accuracy, including maritime terminology.
-- Pronunciation and intelligibility, judged by the human auditor.
-- Interaction, clarification, turn-taking and repair of misunderstandings.
+## Avoid
+Long, abstract or multi-part questions, hypothetical problem-solving, long prompts beginning "How would you explain...", and questions that require detailed technical procedures. Do not ask a candidate to deliver a long explanation when a simple factual answer is enough.
 
-## Use of IMO SMCP
-IMO Standard Marine Communication Phrases and the IMO multilingual glossary inform vocabulary, phraseology and realistic communication contexts. They are not converted into technical examination questions. The glossary's notice permits reproduction/adaptation for private, non-commercial use with acknowledgement and clear indication of changes; commercial use requires written authorisation. This bank uses original question wording and selected terminology, not a reproduced glossary question list.
+## Topics
+Personal background, family, hobbies, leave, sea service, vessel particulars, cargo gear, shipboard equipment, dry-docking, cargo operations, port calls, watchkeeping, daily routines, crew, safety equipment and drills.
 
-## Interview technique
-Use open prompts and follow-up questions to elicit spontaneous language. Competency-style questions may ask for specific experiences, but the auditor should listen for a coherent account of situation, personal action and outcome. Do not require memorised answers.
+## Assessment
+The auditor evaluates comprehension, grammar, vocabulary, fluency and intelligibility. Questions about equipment and vessel particulars provide familiar maritime topics; technical correctness is not scored. Accept brief factual answers. Use a short follow-up only when needed to hear more English.
 
-## Editorial status
-Structural validation confirms unique IDs, unique English prompts, rank-neutral availability and required answer fields. This does not constitute independent linguistic review or CEFR calibration. Pilot testing and professional editorial review remain necessary before formal certification claims.
+## Sources
+IMO SMCP and the supplied IMO multilingual glossary inform maritime terminology. The supplied interview-technique material informs direct question style and follow-up practice. The questions are original; the glossary is not reproduced as a question list.
+
+## Quality control
+The active bank contains 1044 unique English prompts, with Russian translations, auditor guidance, answer criteria and short sample answers. All are rank-neutral. This is a structural audit, not CEFR certification or independent linguistic validation.

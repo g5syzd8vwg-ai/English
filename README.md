@@ -1,13 +1,7 @@
-# Maritime English Interview PWA — v3.0.0
+# Maritime English Interview PWA — v3.1.0
 
-Browser-based interview aid for assessing spoken English in a maritime employment context.
+Active question bank: 1044 short, direct maritime English interview questions. Most can be answered in one or two sentences.
 
-- Active bank: 1035 unique questions.
-- Ten language-assessment categories.
-- All questions are rank-neutral and available to every rank.
-- English prompt, Russian translation, auditor-only guidance, competency, answer criteria, sample answer and follow-up per record.
-- Maritime terminology is used in authentic communication contexts, not as a specialist knowledge test.
+Topics include personal background, family, sea service, vessel particulars, cargo gear, shipboard equipment, dry-docking, port calls, shipboard operations, safety and crew life.
 
-IMO SMCP and the IMO multilingual glossary inform vocabulary and phraseology. The question bank assesses communication, not technical competence.
-
-Structural uniqueness is checked automatically. Editorial review and pilot testing remain necessary; the bank is not CEFR-certified.
+Assess spoken English, not specialist technical knowledge. See `LANGUAGE_ASSESSMENT_STANDARD.md`.
