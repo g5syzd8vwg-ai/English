@@ -1,5 +1,5 @@
 {
-  "bank_version": "1.5.0",
+  "bank_version": "1.4.4",
   "question_records": 1205,
   "unique_ids": 1205,
   "unique_question_texts": 1205,
@@ -43,6 +43,12 @@
       "english": "What do you do if a person falls overboard?",
       "russian": "Что вы делаете, если человек упал за борт?",
       "forbidden_phrase_absent": true
+    },
+    "bank_version_consistency": {
+      "application_version": "1.5.1",
+      "question_bank_version": "1.4.4",
+      "audit_bank_version": "1.4.4",
+      "consistent": true
     }
   },
   "editorial_findings": {
@@ -111,5 +117,7 @@
       "technical_validation_status"
     ],
     "safety_note": "Ship-specific procedures, limits, equipment arrangements and responsibilities must be checked against the vessel SMS, approved manuals, flag/class requirements where applicable, and manufacturer documentation."
-  }
+  },
+  "application_version": "1.5.1",
+  "release_note": "Application shell upgraded to 1.5.1. Question bank remains legacy draft 1.4.4 and is not approved as a professionally validated final bank."
 }

@@ -1,8 +1,10 @@
-# Maritime English Interview PWA — v1.5.0 (controlled editorial rebuild)
+# Maritime English Interview PWA — v1.5.1 (operational release; legacy bank clearly marked)
 
 A browser-based maritime interview aid for auditors and recruiters. It is not an automated English exam, candidate scoring system or speech assessment tool.
 
 ## Current release status
+
+**Application shell:** v1.5.1. **Question bank:** v1.4.4 (1,205 records). These are separate version numbers and are checked at application startup.
 
 **The application shell is operational; the legacy question bank is not approved as a professionally validated final bank.** Version 1.5.0 makes this status explicit and records the editorial standard and quality findings. Do not treat 1,205 unique English prompts as proof of 1,205 sound interview questions.
 
@@ -32,14 +34,18 @@ A model answer is illustrative, never a memorised script or the only acceptable 
 
 ## Included application features
 
-- Rank and category filters, bilingual search, manual selection and random sessions.
+- Rank and category filters, bilingual and Auditor Guide search, manual selection and category-balanced random sessions.
+- Russian translation visibility toggle, question copy, keyboard navigation and visible session progress.
+- Strict startup validation of question IDs, English prompt uniqueness, required fields and bank/audit version consistency.
 - Auditor-only guidance panel.
 - Previous / next / skip / shuffle.
 - Local persistence of selections and session state.
-- JSON export/import of local app state.
+- JSON export/import of local app state (not encrypted; do not place sensitive candidate information in the backup).
 - Installable PWA and versioned service-worker cache.
 
 ## Deploy
+
+The Pages deployment uses the repository root and the `main` branch. The current Pages URL is:
 
 GitHub Pages: https://g5syzd8vwg-ai.github.io/English/
 

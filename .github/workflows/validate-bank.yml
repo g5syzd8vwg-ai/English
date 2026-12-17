@@ -37,7 +37,9 @@ jobs:
             for (const field of required) if (q[field] == null || q[field] === '') throw new Error(q.id + ': missing ' + field);
           }
           if (audit.question_records !== questions.length) throw new Error('Audit record count mismatch.');
+          if (audit.bank_version !== bank.bank_version) throw new Error('Question bank and audit versions do not match.');
           if (audit.unique_question_texts !== prompts.size) throw new Error('Audit unique prompt count mismatch.');
+          if (questions.some(q => !Array.isArray(q.roles) || !q.roles.length)) throw new Error('Every question must have at least one eligible role.');
           if (audit.duplicate_question_texts !== 0) throw new Error('Audit reports duplicate prompts.');
           const overboard = questions.find(q => q.id === 'SAFETY-0013');
           if (!overboard) throw new Error('SAFETY-0013 is missing.');
