@@ -1,4 +1,4 @@
-# Maritime English Interview PWA — v1.4.0
+# Maritime English Interview PWA — v1.4.1
 
 A browser-based question navigator and auditor reference tool. It is an interview aid, not a candidate test or automated assessment system.
 
@@ -27,7 +27,7 @@ No candidate personal data, answers, grades, audio or speech transcripts are col
 ## Question bank and Auditor Guide
 The bank contains 1,205 records with distinct English prompts. Each prompt has a Russian translation, auditor hint, key terms, separate correct-answer criteria and an illustrative English candidate answer. The example is not a mandatory script; accept any answer that covers the required points. Rank eligibility is preserved from the existing bank.
 
-The question bank is an editorial draft and requires review by qualified maritime subject-matter experts before operational use. Technical details, limits and procedures must be checked against the vessel's SMS, approved manuals, maker instructions and applicable regulations. IMO material was used only as terminology reference; commercial use of IMO glossary content may require written permission.
+For the 890 replacement prompts, answer criteria are linked to the task and example answers refer to the relevant equipment, operation or scenario. These are structured editorial prompts, not a substitute for professional review. The complete question bank remains an editorial draft and requires review by qualified maritime subject-matter experts before operational use. Technical details, limits and procedures must be checked against the vessel's SMS, approved manuals, maker instructions and applicable regulations.
 
 ## Interviewer-only scope
 The PWA is a navigator and reference tool for the interviewer. It does not score candidates, generate pass/fail decisions, analyse speech, record audio or transcribe answers.
