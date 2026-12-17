@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "1.3.0",
+  "bank_version": "1.3.1",
   "language": {
     "question": "en",
     "translation": "ru"
@@ -757,7 +757,7 @@
     {
       "id": "GENERAL-0018",
       "category": "GENERAL",
-      "question": "What was the most difficult part of your last voyage during your last contract?",
+      "question": "What was the most difficult part of your last voyage?",
       "translation_ru": "Что было самым сложным в последнем рейсе?",
       "roles": [
         "ALL"
@@ -973,7 +973,7 @@
     {
       "id": "GENERAL-0030",
       "category": "GENERAL",
-      "question": "What would you like to improve in your English during your last contract?",
+      "question": "What would you like to improve in your English?",
       "translation_ru": "Что вы хотели бы улучшить в своём английском?",
       "roles": [
         "ALL"
@@ -1189,7 +1189,7 @@
     {
       "id": "GENERAL-0042",
       "category": "GENERAL",
-      "question": "How do you report a problem to your supervisor during your last contract?",
+      "question": "How do you report a problem to your supervisor?",
       "translation_ru": "Как вы докладываете руководителю о проблеме?",
       "roles": [
         "ALL"
@@ -1405,7 +1405,7 @@
     {
       "id": "GENERAL-0054",
       "category": "GENERAL",
-      "question": "What makes a good team member during your last contract?",
+      "question": "What makes a good team member?",
       "translation_ru": "Какими качествами должен обладать хороший член команды?",
       "roles": [
         "ALL"
@@ -1837,7 +1837,7 @@
     {
       "id": "CONTRACTS-0018",
       "category": "CONTRACTS",
-      "question": "What was the flag of your last vessel during your last contract?",
+      "question": "What was the flag of your last vessel?",
       "translation_ru": "Под каким флагом ходило ваше последнее судно?",
       "roles": [
         "ALL"
@@ -2053,7 +2053,7 @@
     {
       "id": "CONTRACTS-0030",
       "category": "CONTRACTS",
-      "question": "What cargo did your last vessel carry during your last contract?",
+      "question": "What cargo did your last vessel carry?",
       "translation_ru": "Какой груз перевозило ваше последнее судно?",
       "roles": [
         "ALL"
@@ -2269,7 +2269,7 @@
     {
       "id": "CONTRACTS-0042",
       "category": "CONTRACTS",
-      "question": "What colour was the hull of your last vessel during your last contract?",
+      "question": "What colour was the hull of your last vessel?",
       "translation_ru": "Какого цвета был корпус вашего последнего судна?",
       "roles": [
         "ALL"
@@ -2485,7 +2485,7 @@
     {
       "id": "CONTRACTS-0054",
       "category": "CONTRACTS",
-      "question": "How many crew members were on board during your last contract?",
+      "question": "How many crew members were on board?",
       "translation_ru": "Сколько членов экипажа было на борту?",
       "roles": [
         "ALL"
@@ -2701,7 +2701,7 @@
     {
       "id": "CONTRACTS-0066",
       "category": "CONTRACTS",
-      "question": "What was the maximum draught of your last vessel during your last contract?",
+      "question": "What was the maximum draught of your last vessel?",
       "translation_ru": "Какова была максимальная осадка вашего последнего судна?",
       "roles": [
         "ALL"
@@ -4966,7 +4966,7 @@
     {
       "id": "SHIP-0016",
       "category": "SHIP",
-      "question": "What type of steering gear was fitted during your last contract?",
+      "question": "What type of steering gear was fitted?",
       "translation_ru": "Какого типа была рулевая машина?",
       "roles": [
         "ALL",
@@ -5231,7 +5231,7 @@
     {
       "id": "SHIP-0028",
       "category": "SHIP",
-      "question": "What type of gyro compass was fitted during your last contract?",
+      "question": "What type of gyro compass was fitted?",
       "translation_ru": "Какого типа был гирокомпас?",
       "roles": [
         "ALL",
@@ -5531,7 +5531,7 @@
     {
       "id": "SHIP-0040",
       "category": "SHIP",
-      "question": "What is the capacity of the bunker tanks during your last contract?",
+      "question": "What is the capacity of the bunker tanks?",
       "translation_ru": "Какова вместимость бункерных танков?",
       "roles": [
         "ALL",
@@ -5831,7 +5831,7 @@
     {
       "id": "SHIP-0052",
       "category": "SHIP",
-      "question": "Where is the rescue boat stowed during your last contract?",
+      "question": "Where is the rescue boat stowed?",
       "translation_ru": "Где хранится дежурная шлюпка?",
       "roles": [
         "ALL",
@@ -6131,7 +6131,7 @@
     {
       "id": "SHIP-0064",
       "category": "SHIP",
-      "question": "Where is the emergency generator located during your last contract?",
+      "question": "Where is the emergency generator located?",
       "translation_ru": "Где расположен аварийный генератор?",
       "roles": [
         "ALL",
@@ -8752,7 +8752,7 @@
     {
       "id": "DECK-0022",
       "category": "DECK",
-      "question": "How do you check a portable gas detector during your last contract?",
+      "question": "How do you check a portable gas detector?",
       "translation_ru": "Как вы проверяете переносной газоанализатор?",
       "roles": [
         "MASTER",
@@ -9004,7 +9004,7 @@
     {
       "id": "DECK-0034",
       "category": "DECK",
-      "question": "What is the purpose of a snap-back zone during your last contract?",
+      "question": "What is the purpose of a snap-back zone?",
       "translation_ru": "Для чего нужна зона отдачи швартова?",
       "roles": [
         "MASTER",
@@ -9256,7 +9256,7 @@
     {
       "id": "DECK-0046",
       "category": "DECK",
-      "question": "How do you prepare a cargo hold before loading during your last contract?",
+      "question": "How do you prepare a cargo hold before loading?",
       "translation_ru": "Как вы готовите грузовой трюм к погрузке?",
       "roles": [
         "MASTER",
@@ -9508,7 +9508,7 @@
     {
       "id": "DECK-0058",
       "category": "DECK",
-      "question": "How do you prepare a deck crane for operation during your last contract?",
+      "question": "How do you prepare a deck crane for operation?",
       "translation_ru": "Как вы готовите палубный кран к работе?",
       "roles": [
         "MASTER",
@@ -9760,7 +9760,7 @@
     {
       "id": "DECK-0070",
       "category": "DECK",
-      "question": "What is the purpose of a pilot ladder during your last contract?",
+      "question": "What is the purpose of a pilot ladder?",
       "translation_ru": "Для чего предназначен лоцманский трап?",
       "roles": [
         "MASTER",
@@ -11761,7 +11761,7 @@
     {
       "id": "BRIDGE-0016",
       "category": "BRIDGE",
-      "question": "What is the purpose of a passage plan during your last contract?",
+      "question": "What is the purpose of a passage plan?",
       "translation_ru": "Для чего нужен план перехода?",
       "roles": [
         "MASTER",
@@ -12006,7 +12006,7 @@
     {
       "id": "BRIDGE-0028",
       "category": "BRIDGE",
-      "question": "What is the purpose of a wheel-over position during your last contract?",
+      "question": "What is the purpose of a wheel-over position?",
       "translation_ru": "Для чего нужна точка начала поворота?",
       "roles": [
         "MASTER",
@@ -12246,7 +12246,7 @@
     {
       "id": "BRIDGE-0040",
       "category": "BRIDGE",
-      "question": "When should you call the Master during your last contract?",
+      "question": "When should you call the Master?",
       "translation_ru": "В каких случаях следует вызвать капитана?",
       "roles": [
         "MASTER",
@@ -12486,7 +12486,7 @@
     {
       "id": "BRIDGE-0052",
       "category": "BRIDGE",
-      "question": "What is the purpose of AIS during your last contract?",
+      "question": "What is the purpose of AIS?",
       "translation_ru": "Для чего используется AIS?",
       "roles": [
         "MASTER",
@@ -12726,7 +12726,7 @@
     {
       "id": "BRIDGE-0064",
       "category": "BRIDGE",
-      "question": "What is the purpose of parallel indexing during your last contract?",
+      "question": "What is the purpose of parallel indexing?",
       "translation_ru": "Для чего используется параллельное индексирование?",
       "roles": [
         "MASTER",
@@ -14891,7 +14891,7 @@
     {
       "id": "ENGINE-0022",
       "category": "ENGINE",
-      "question": "What is the purpose of the turning gear during your last contract?",
+      "question": "What is the purpose of the turning gear?",
       "translation_ru": "Для чего предназначен валоповоротный механизм?",
       "roles": [
         "CHIEF_ENGINEER",
@@ -15131,7 +15131,7 @@
     {
       "id": "ENGINE-0034",
       "category": "ENGINE",
-      "question": "What is the purpose of a purifier during your last contract?",
+      "question": "What is the purpose of a purifier?",
       "translation_ru": "Для чего нужен сепаратор?",
       "roles": [
         "CHIEF_ENGINEER",
@@ -15371,7 +15371,7 @@
     {
       "id": "ENGINE-0046",
       "category": "ENGINE",
-      "question": "What is the purpose of the main engine lubricating-oil system during your last contract?",
+      "question": "What is the purpose of the main engine lubricating-oil system?",
       "translation_ru": "Для чего предназначена система смазочного масла главного двигателя?",
       "roles": [
         "CHIEF_ENGINEER",
@@ -15611,7 +15611,7 @@
     {
       "id": "ENGINE-0058",
       "category": "ENGINE",
-      "question": "How do you prepare a boiler for operation during your last contract?",
+      "question": "How do you prepare a boiler for operation?",
       "translation_ru": "Как вы подготавливаете котёл к работе?",
       "roles": [
         "CHIEF_ENGINEER",
@@ -15851,7 +15851,7 @@
     {
       "id": "ENGINE-0070",
       "category": "ENGINE",
-      "question": "How do you respond to a high main-engine exhaust temperature during your last contract?",
+      "question": "How do you respond to a high main-engine exhaust temperature?",
       "translation_ru": "Как вы реагируете на высокую температуру выхлопных газов главного двигателя?",
       "roles": [
         "CHIEF_ENGINEER",
@@ -17741,7 +17741,7 @@
     {
       "id": "SAFETY-0016",
       "category": "SAFETY",
-      "question": "What is the general emergency alarm signal during your last contract?",
+      "question": "What is the general emergency alarm signal?",
       "translation_ru": "Как звучит сигнал общесудовой тревоги?",
       "roles": [
         "ALL"
@@ -17957,7 +17957,7 @@
     {
       "id": "SAFETY-0028",
       "category": "SAFETY",
-      "question": "What do you do if a person falls overboard during your last contract?",
+      "question": "What do you do if a person falls overboard?",
       "translation_ru": "Что вы делаете, если человек упал за борт?",
       "roles": [
         "ALL"
@@ -18173,7 +18173,7 @@
     {
       "id": "SAFETY-0040",
       "category": "SAFETY",
-      "question": "What is the purpose of a safety meeting during your last contract?",
+      "question": "What is the purpose of a safety meeting?",
       "translation_ru": "Для чего проводится собрание по безопасности?",
       "roles": [
         "ALL"
@@ -18389,7 +18389,7 @@
     {
       "id": "SAFETY-0052",
       "category": "SAFETY",
-      "question": "What checks are required before enclosed-space entry during your last contract?",
+      "question": "What checks are required before enclosed-space entry?",
       "translation_ru": "Какие проверки нужны перед входом в замкнутое пространство?",
       "roles": [
         "ALL"
@@ -18605,7 +18605,7 @@
     {
       "id": "SAFETY-0064",
       "category": "SAFETY",
-      "question": "How do you raise the alarm in case of fire during your last contract?",
+      "question": "How do you raise the alarm in case of fire?",
       "translation_ru": "Как вы объявляете тревогу при пожаре?",
       "roles": [
         "ALL"
@@ -20549,7 +20549,7 @@
     {
       "id": "COMM-0022",
       "category": "COMM",
-      "question": "Which VHF channel is used for distress and safety calling during your last contract?",
+      "question": "Which VHF channel is used for distress and safety calling?",
       "translation_ru": "Какой канал УКВ используется для вызова при бедствии и безопасности?",
       "roles": [
         "ALL"
@@ -20765,7 +20765,7 @@
     {
       "id": "COMM-0034",
       "category": "COMM",
-      "question": "What does PAN-PAN indicate during your last contract?",
+      "question": "What does PAN-PAN indicate?",
       "translation_ru": "Что означает PAN-PAN?",
       "roles": [
         "ALL"
@@ -20981,7 +20981,7 @@
     {
       "id": "COMM-0046",
       "category": "COMM",
-      "question": "How do you acknowledge a helm order during your last contract?",
+      "question": "How do you acknowledge a helm order?",
       "translation_ru": "Как подтвердить команду рулевому?",
       "roles": [
         "ALL"
@@ -21197,7 +21197,7 @@
     {
       "id": "COMM-0058",
       "category": "COMM",
-      "question": "What does 'Hard-a-starboard' mean during your last contract?",
+      "question": "What does 'Hard-a-starboard' mean?",
       "translation_ru": "Что означает команда 'Hard-a-starboard'?",
       "roles": [
         "ALL"
@@ -21413,7 +21413,7 @@
     {
       "id": "COMM-0070",
       "category": "COMM",
-      "question": "How do you pass an emergency message to the bridge during your last contract?",
+      "question": "How do you pass an emergency message to the bridge?",
       "translation_ru": "Как передать на мостик сообщение об аварии?",
       "roles": [
         "ALL"
