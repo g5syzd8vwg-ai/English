@@ -1,10 +1,14 @@
 {
-  "bank_version": "1.0.1",
-  "question_count": 1200,
+  "bank_version": "1.2.0",
+  "question_records": 1200,
   "unique_ids": 1200,
-  "unique_question_texts": 736,
-  "duplicate_question_texts": 464,
-  "numbered_suffixes_remaining": 0,
+  "unique_question_texts": 309,
+  "duplicate_question_texts": 891,
+  "artificial_context_suffixes_remaining": 8,
+  "answer_guide_coverage": {
+    "correct_answer_criteria": 1200,
+    "candidate_answer_example": 1200
+  },
   "counts_by_category": {
     "PERSONAL": 20,
     "GENERAL": 60,
@@ -16,5 +20,5 @@
     "SAFETY": 150,
     "COMM": 100
   },
-  "editorial_status": "Draft; professional maritime subject-matter review required."
+  "editorial_status": "Editorial draft. Answer guidance is an interview aid; confirm vessel-specific technical details against SMS, manuals and applicable regulations."
 }
