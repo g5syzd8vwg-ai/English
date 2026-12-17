@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "1.4.2",
+  "bank_version": "1.4.3",
   "language": {
     "question": "en",
     "translation": "ru"
@@ -829,8 +829,8 @@
     {
       "id": "GENERAL-0022",
       "category": "GENERAL",
-      "question": "What information would you include when discussing watch handover with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «передача вахты»?",
+      "question": "What information should you pass on during a watch handover?",
+      "translation_ru": "Какую информацию необходимо передать при передаче вахты?",
       "roles": [
         "ALL"
       ],
@@ -865,8 +865,8 @@
     {
       "id": "GENERAL-0024",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with watch handover?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «передача вахты»?",
+      "question": "How would you ensure a smooth watch handover?",
+      "translation_ru": "Как обеспечить передачу вахты без проблем?",
       "roles": [
         "ALL"
       ],
@@ -901,8 +901,8 @@
     {
       "id": "GENERAL-0026",
       "category": "GENERAL",
-      "question": "What information would you include when discussing working with a multinational crew with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «работа в многонациональном экипаже»?",
+      "question": "What helps you work effectively with a multinational crew?",
+      "translation_ru": "Что помогает эффективно работать в многонациональном экипаже?",
       "roles": [
         "ALL"
       ],
@@ -937,8 +937,8 @@
     {
       "id": "GENERAL-0028",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with working with a multinational crew?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «работа в многонациональном экипаже»?",
+      "question": "How can you avoid misunderstandings when working with a multinational crew?",
+      "translation_ru": "Как избежать недопонимания при работе в многонациональном экипаже?",
       "roles": [
         "ALL"
       ],
@@ -973,8 +973,8 @@
     {
       "id": "GENERAL-0030",
       "category": "GENERAL",
-      "question": "What information would you include when discussing reporting a near miss with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «сообщение о потенциально опасном происшествии»?",
+      "question": "What information should you include in a near-miss report?",
+      "translation_ru": "Какие сведения следует включить в сообщение о потенциально опасном происшествии?",
       "roles": [
         "ALL"
       ],
@@ -1009,8 +1009,8 @@
     {
       "id": "GENERAL-0032",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with reporting a near miss?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «сообщение о потенциально опасном происшествии»?",
+      "question": "How can you help prevent near misses on board?",
+      "translation_ru": "Как вы можете помочь предотвратить потенциально опасные происшествия на борту?",
       "roles": [
         "ALL"
       ],
@@ -1045,8 +1045,8 @@
     {
       "id": "GENERAL-0034",
       "category": "GENERAL",
-      "question": "What information would you include when discussing managing fatigue during port operations with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «управление усталостью во время портовых операций»?",
+      "question": "How can fatigue be managed during port operations?",
+      "translation_ru": "Как можно управлять усталостью во время портовых операций?",
       "roles": [
         "ALL"
       ],
@@ -1081,8 +1081,8 @@
     {
       "id": "GENERAL-0036",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with managing fatigue during port operations?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «управление усталостью во время портовых операций»?",
+      "question": "How can you reduce fatigue-related risks during port operations?",
+      "translation_ru": "Как снизить риски, связанные с усталостью, во время портовых операций?",
       "roles": [
         "ALL"
       ],
@@ -1117,8 +1117,8 @@
     {
       "id": "GENERAL-0038",
       "category": "GENERAL",
-      "question": "What information would you include when discussing resolving a disagreement with a colleague with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «урегулирование разногласий с коллегой»?",
+      "question": "How would you resolve a disagreement with a colleague?",
+      "translation_ru": "Как бы вы урегулировали разногласия с коллегой?",
       "roles": [
         "ALL"
       ],
@@ -1153,8 +1153,8 @@
     {
       "id": "GENERAL-0040",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with resolving a disagreement with a colleague?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «урегулирование разногласий с коллегой»?",
+      "question": "How would you prevent a disagreement with a colleague from affecting the work?",
+      "translation_ru": "Как не допустить, чтобы разногласия с коллегой повлияли на работу?",
       "roles": [
         "ALL"
       ],
@@ -1189,8 +1189,8 @@
     {
       "id": "GENERAL-0042",
       "category": "GENERAL",
-      "question": "What information would you include when discussing clarifying an unfamiliar instruction with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «уточнение незнакомой инструкции»?",
+      "question": "What should you do if an instruction is unclear?",
+      "translation_ru": "Что следует сделать, если инструкция непонятна?",
       "roles": [
         "ALL"
       ],
@@ -1225,8 +1225,8 @@
     {
       "id": "GENERAL-0044",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with clarifying an unfamiliar instruction?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «уточнение незнакомой инструкции»?",
+      "question": "What would you do to avoid mistakes when following an unfamiliar instruction?",
+      "translation_ru": "Что бы вы сделали, чтобы избежать ошибок при выполнении незнакомой инструкции?",
       "roles": [
         "ALL"
       ],
@@ -1261,8 +1261,8 @@
     {
       "id": "GENERAL-0046",
       "category": "GENERAL",
-      "question": "What information would you include when discussing prioritising several simultaneous tasks with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «расстановка приоритетов при нескольких одновременных задачах»?",
+      "question": "How do you prioritise several tasks that need to be done at the same time?",
+      "translation_ru": "Как расставить приоритеты, если несколько задач нужно выполнить одновременно?",
       "roles": [
         "ALL"
       ],
@@ -1297,8 +1297,8 @@
     {
       "id": "GENERAL-0048",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with prioritising several simultaneous tasks?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «расстановка приоритетов при нескольких одновременных задачах»?",
+      "question": "How would you prioritise tasks to avoid delays or mistakes?",
+      "translation_ru": "Как расставить приоритеты между задачами, чтобы избежать задержек и ошибок?",
       "roles": [
         "ALL"
       ],
@@ -1333,8 +1333,8 @@
     {
       "id": "GENERAL-0050",
       "category": "GENERAL",
-      "question": "What information would you include when discussing learning a new onboard procedure with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «изучение новой судовой процедуры»?",
+      "question": "How would you learn a new onboard procedure?",
+      "translation_ru": "Как бы вы изучили новую судовую процедуру?",
       "roles": [
         "ALL"
       ],
@@ -1369,8 +1369,8 @@
     {
       "id": "GENERAL-0052",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with learning a new onboard procedure?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «изучение новой судовой процедуры»?",
+      "question": "How would you make sure you understand a new onboard procedure before using it?",
+      "translation_ru": "Как убедиться, что вы поняли новую судовую процедуру, прежде чем применять её?",
       "roles": [
         "ALL"
       ],
@@ -1405,8 +1405,8 @@
     {
       "id": "GENERAL-0054",
       "category": "GENERAL",
-      "question": "What information would you include when discussing responding to a change in the work plan with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «реагирование на изменение плана работ»?",
+      "question": "What should you do if the work plan changes?",
+      "translation_ru": "Что следует делать, если план работ изменился?",
       "roles": [
         "ALL"
       ],
@@ -1441,8 +1441,8 @@
     {
       "id": "GENERAL-0056",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with responding to a change in the work plan?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «реагирование на изменение плана работ»?",
+      "question": "How would you respond to an unexpected change in the work plan?",
+      "translation_ru": "Как бы вы отреагировали на неожиданное изменение плана работ?",
       "roles": [
         "ALL"
       ],
@@ -1477,8 +1477,8 @@
     {
       "id": "GENERAL-0058",
       "category": "GENERAL",
-      "question": "What information would you include when discussing giving a toolbox talk with your supervisor?",
-      "translation_ru": "Какую информацию вы сообщите руководителю при обсуждении вопроса «проведение предрабочего инструктажа»?",
+      "question": "What should be covered in a toolbox talk?",
+      "translation_ru": "Какие вопросы следует осветить во время предрабочего инструктажа?",
       "roles": [
         "ALL"
       ],
@@ -1513,8 +1513,8 @@
     {
       "id": "GENERAL-0060",
       "category": "GENERAL",
-      "question": "What would you do to prevent problems when dealing with giving a toolbox talk?",
-      "translation_ru": "Что вы предпримете, чтобы предотвратить проблемы при решении вопроса «проведение предрабочего инструктажа»?",
+      "question": "How would you make sure a toolbox talk is effective?",
+      "translation_ru": "Как убедиться, что предрабочий инструктаж проведён эффективно?",
       "roles": [
         "ALL"
       ],
