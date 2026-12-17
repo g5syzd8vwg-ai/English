@@ -50,5 +50,14 @@ jobs:
             if (!q || !q.question || !q.translation_ru) throw new Error(id + ': missing revised bilingual prompt.');
             if (/when discussing|when dealing with/i.test(q.question)) throw new Error(id + ': obsolete awkward template remains.');
           }
+
+          const editorialIds = ["CONTRACTS-0018","CONTRACTS-0027","CONTRACTS-0034","CONTRACTS-0040","CONTRACTS-0046","CONTRACTS-0052","CONTRACTS-0058","CONTRACTS-0064","CONTRACTS-0070","CONTRACTS-0076","CONTRACTS-0082","CONTRACTS-0089","CONTRACTS-0095","CONTRACTS-0101","CONTRACTS-0107","CONTRACTS-0113","CONTRACTS-0119","CONTRACTS-0125","CONTRACTS-0131","CONTRACTS-0137","CONTRACTS-0143","CONTRACTS-0149","SHIP-0024","SHIP-0030","SHIP-0036","SHIP-0042","SHIP-0048","SHIP-0054","SHIP-0060","SHIP-0066","SHIP-0072","SHIP-0078","SHIP-0085","SHIP-0092","SHIP-0098","SHIP-0104","SHIP-0110","SHIP-0116","SHIP-0122","SHIP-0128","SHIP-0134","SHIP-0140","SHIP-0146","SAFETY-0005","SAFETY-0016","SAFETY-0027","SAFETY-0033","SAFETY-0039","SAFETY-0045","SAFETY-0051","SAFETY-0057","SAFETY-0058","SAFETY-0063","SAFETY-0069","SAFETY-0075","SAFETY-0085","SAFETY-0093","SAFETY-0099","SAFETY-0105","SAFETY-0111","SAFETY-0117","SAFETY-0123","SAFETY-0129","SAFETY-0135","SAFETY-0141","SAFETY-0147"];
+          for (const id of editorialIds) {
+            const q = questions.find(item => item.id === id);
+            if (!q || !q.question.endsWith('?') || !q.translation_ru.endsWith('?')) throw new Error(id + ': revised bilingual question is incomplete.');
+          }
+          if (questions.some(q => /What was your responsibility for .* during that contract during that contract/i.test(q.question))) throw new Error('Duplicate contract context remains.');
+          if (questions.some(q => /What is the first action when .* occurs/i.test(q.question))) throw new Error('Awkward SAFETY first-action template remains.');
+          if (questions.some(q => /What safety precautions apply when working on the/i.test(q.question))) throw new Error('Awkward SHIP safety template remains.');
           console.log(JSON.stringify({records: questions.length, uniqueIds: ids.size, uniquePrompts: prompts.size, answerGuides: questions.length, version: bank.bank_version}, null, 2));
           NODE
