@@ -1,5 +1,5 @@
 {
-  "bank_version": "1.4.4",
+  "bank_version": "1.5.0",
   "question_records": 1205,
   "unique_ids": 1205,
   "unique_question_texts": 1205,
@@ -20,7 +20,7 @@
     "SAFETY": 150,
     "COMM": 100
   },
-  "editorial_status": "Editorial draft. Prompt uniqueness and required guide coverage are checked automatically. Selected bilingual prompt families have undergone editorial cleanup; full bilingual and technical validation of all records is still required before operational use.",
+  "editorial_status": "Controlled editorial rebuild required. The 1,205-record legacy bank is retained for traceability but is not approved as a professionally validated release. Repeated generic answer guidance and examples have been detected. Use only after question-level editorial and technical verification.",
   "last_expansion": {
     "date": "2026-12-17",
     "new_unique_questions": 45,
@@ -59,5 +59,57 @@
     ],
     "scope": "Natural English phrasing, faithful Russian translation, and alignment of answer examples and criteria.",
     "limitations": "This is not a full professional or technical validation of all 1,205 questions. Vessel-specific procedures and regulatory applicability must be checked against the vessel SMS, approved manuals and manufacturer documentation."
+  },
+  "methodology_sources": [
+    {
+      "name": "IMO Standard Marine Communication Phrases (SMCP), 2002",
+      "role": "Primary source for maritime communication functions, operational contexts and standard phraseology; do not treat as a generic interview question list."
+    },
+    {
+      "name": "IMO Multilingual Glossary on IMO SMCP",
+      "role": "Terminology and bilingual meaning control."
+    },
+    {
+      "name": "Interview Techniques (CK Futures)",
+      "role": "Competency-based interview design, evidence-based questioning and STAR (Situation, Task, Action, Result); pages 4–6 and 28–35."
+    },
+    {
+      "name": "Preparing for an Interview (Career Education Office, updated Summer 2025)",
+      "role": "Behavioural interviewing, STAR answer structure, clarity, completeness and clarification; pages 2–3."
+    }
+  ],
+  "quality_findings_2026_12_17": {
+    "status": "BLOCKED_FOR_FINAL_RELEASE",
+    "reviewed_records": 1205,
+    "finding": "Unique English wording does not establish question quality. Repeated and mismatched auditor guidance and candidate examples were detected across multiple categories.",
+    "examples": [
+      "PERSONAL-0001 to PERSONAL-0003 share the same generic criteria and an example that answers a different question.",
+      "GENERAL questions reuse a generic criteria paragraph and several candidate examples that do not answer the displayed prompt.",
+      "DECK, BRIDGE and SAFETY contain repeated answer criteria/examples across distinct questions, including examples that address a different operation.",
+      "Category-level auditor hints repeat across large groups and do not identify the specific competency being tested."
+    ],
+    "release_rule": "Do not present the legacy bank as fully validated. A question may be promoted only after English/Russian semantic review, competency mapping, role-scope review, question-specific auditor guidance, and technical source verification where applicable."
+  },
+  "rebuild_methodology": {
+    "interview_question_types": [
+      "Professional Knowledge",
+      "Practical Application",
+      "Situational Response",
+      "Experience and Competency",
+      "Leadership and Decision Making"
+    ],
+    "behavioral_answer_framework": "STAR: Situation, Task, Action, Result. Probe the candidate's personal contribution and outcome; do not mistake team results for individual evidence.",
+    "guidance_fields": [
+      "competency",
+      "question_type",
+      "auditor_hint",
+      "key_terms",
+      "correct_answer_criteria",
+      "candidate_answer_example",
+      "follow_up",
+      "source_basis",
+      "technical_validation_status"
+    ],
+    "safety_note": "Ship-specific procedures, limits, equipment arrangements and responsibilities must be checked against the vessel SMS, approved manuals, flag/class requirements where applicable, and manufacturer documentation."
   }
 }
