@@ -6,7 +6,7 @@
     "question": "en",
     "translation": "ru"
   },
-  "question_count": 990,
+  "question_count": 1035,
   "categories": [
     {
       "id": "PERSONAL",
@@ -92,7 +92,7 @@
     "Interaction, clarification and turn-taking",
     "Ability to use maritime English terminology in context"
   ],
-  "question_generation_note": "The 1,000 new prompts are generated from 40 language-skill interview patterns crossed with 25 maritime communication contexts. They are deliberately rank-neutral. Structural uniqueness is checked; professional review is still required before claiming CEFR calibration or formal linguistic validation.",
+  "question_generation_note": "1,000+ unique rank-neutral prompts across 10 language assessment categories. The question bank uses maritime terminology in communication contexts. Structural uniqueness is checked; editorial review and pilot testing remain required.",
   "questions": [
     {
       "id": "PERSONAL-001",
@@ -21793,6 +21793,906 @@
       "technical_validation_status": "not_applicable_language_assessment",
       "maritime_context": "a concern about a possible oil spill",
       "language_skill": "Could you explain what you understand by that term? I would then correct or clarify any misunderstanding."
+    },
+    {
+      "id": "COMMUNICATION-0101",
+      "category": "COMMUNICATION",
+      "question": "How would you introduce yourself during a radio or telephone call with a port agent?",
+      "translation_ru": "Как бы вы представились во время радио- или телефонного разговора с портовым агентом?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "port agent; identify yourself",
+      "level": "Intermediate",
+      "question_type": "Workplace Communication",
+      "primary_competency": "port agent; identify yourself",
+      "correct_answer_criteria": "Gives a concise introduction, identifies the purpose of the call and uses an appropriate opening.",
+      "candidate_answer_example": "Good morning. This is the vessel calling about our arrival arrangements. Could I speak to the port agent, please?",
+      "short_answer_examples": "Good morning. This is the vessel calling about our arrival arrangements. Could I speak to the port agent, please?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-0102",
+      "category": "COMMUNICATION",
+      "question": "How would you explain that you are calling on behalf of another crew member?",
+      "translation_ru": "Как бы вы объяснили, что звоните от имени другого члена экипажа?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "on behalf of; pass on",
+      "level": "Intermediate",
+      "question_type": "Workplace Communication",
+      "primary_competency": "on behalf of; pass on",
+      "correct_answer_criteria": "Clearly identifies the person represented and the reason for the message.",
+      "candidate_answer_example": "I am calling on behalf of the duty officer to pass on an update about the vessel's schedule.",
+      "short_answer_examples": "I am calling on behalf of the duty officer to pass on an update about the vessel's schedule.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-0103",
+      "category": "COMMUNICATION",
+      "question": "How would you politely interrupt a long discussion to clarify the vessel's ETA?",
+      "translation_ru": "Как бы вы вежливо прервали затянувшееся обсуждение, чтобы уточнить ETA судна?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "ETA; interrupt politely",
+      "level": "Intermediate",
+      "question_type": "Workplace Communication",
+      "primary_competency": "ETA; interrupt politely",
+      "correct_answer_criteria": "Uses polite interruption and a focused clarification question.",
+      "candidate_answer_example": "Excuse me for interrupting, but could we confirm the latest ETA before we continue?",
+      "short_answer_examples": "Excuse me for interrupting, but could we confirm the latest ETA before we continue?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-0104",
+      "category": "COMMUNICATION",
+      "question": "How would you explain the difference between an estimated time and a confirmed time?",
+      "translation_ru": "Как бы вы объяснили разницу между предварительным и подтверждённым временем?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "estimated; confirmed",
+      "level": "Intermediate",
+      "question_type": "Workplace Communication",
+      "primary_competency": "estimated; confirmed",
+      "correct_answer_criteria": "Explains a distinction in plain language and gives a relevant example.",
+      "candidate_answer_example": "An estimated time is our current expectation. A confirmed time has been checked and agreed by the relevant parties.",
+      "short_answer_examples": "An estimated time is our current expectation. A confirmed time has been checked and agreed by the relevant parties.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-0105",
+      "category": "COMMUNICATION",
+      "question": "How would you tell a port agent that you have received their message?",
+      "translation_ru": "Как бы вы сообщили портовому агенту, что получили его сообщение?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "message received; berthing time",
+      "level": "Intermediate",
+      "question_type": "Workplace Communication",
+      "primary_competency": "message received; berthing time",
+      "correct_answer_criteria": "Acknowledges receipt and, where appropriate, repeats the key point.",
+      "candidate_answer_example": "Thank you. Message received. I understand that the revised berthing time is 1600 hours.",
+      "short_answer_examples": "Thank you. Message received. I understand that the revised berthing time is 1600 hours.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "REPORTING-0551",
+      "category": "REPORTING",
+      "question": "How would you give a brief update when the vessel is waiting at anchorage?",
+      "translation_ru": "Как бы вы кратко сообщили обстановку, когда судно ожидает на якорной стоянке?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "anchorage; status update",
+      "level": "Intermediate",
+      "question_type": "Reporting and Handover",
+      "primary_competency": "anchorage; status update",
+      "correct_answer_criteria": "Gives status, relevant timing and next update without inventing operational details.",
+      "candidate_answer_example": "The vessel is currently at anchorage. We are waiting for further instructions and will provide another update when information is confirmed.",
+      "short_answer_examples": "The vessel is currently at anchorage. We are waiting for further instructions and will provide another update when information is confirmed.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "REPORTING-0552",
+      "category": "REPORTING",
+      "question": "What would you include in a short report about a change to the port call?",
+      "translation_ru": "Что бы вы включили в краткий отчёт об изменении захода в порт?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "port call; report",
+      "level": "Intermediate",
+      "question_type": "Reporting and Handover",
+      "primary_competency": "port call; report",
+      "correct_answer_criteria": "Identifies the change, timing, source and people who need the information.",
+      "candidate_answer_example": "I would state what has changed, who confirmed it, when it takes effect and which departments need to be informed.",
+      "short_answer_examples": "I would state what has changed, who confirmed it, when it takes effect and which departments need to be informed.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "REPORTING-0553",
+      "category": "REPORTING",
+      "question": "How would you summarise the main points of a pre-arrival briefing?",
+      "translation_ru": "Как бы вы кратко изложили основные пункты предрейсового инструктажа перед прибытием?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "pre-arrival briefing; summarise",
+      "level": "Intermediate",
+      "question_type": "Reporting and Handover",
+      "primary_competency": "pre-arrival briefing; summarise",
+      "correct_answer_criteria": "Summarises the purpose, key information and agreed actions in a logical order.",
+      "candidate_answer_example": "The briefing covered the arrival schedule, communication arrangements and the responsibilities of the people involved.",
+      "short_answer_examples": "The briefing covered the arrival schedule, communication arrangements and the responsibilities of the people involved.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "REPORTING-0554",
+      "category": "REPORTING",
+      "question": "How would you explain in a handover that an item is still outstanding?",
+      "translation_ru": "Как бы вы сообщили при передаче дел, что один вопрос ещё остаётся нерешённым?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "outstanding; follow up",
+      "level": "Intermediate",
+      "question_type": "Reporting and Handover",
+      "primary_competency": "outstanding; follow up",
+      "correct_answer_criteria": "Clearly distinguishes completed work from outstanding actions.",
+      "candidate_answer_example": "This item is still outstanding. No final confirmation has been received, so it needs to be followed up on the next watch.",
+      "short_answer_examples": "This item is still outstanding. No final confirmation has been received, so it needs to be followed up on the next watch.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "REPORTING-0555",
+      "category": "REPORTING",
+      "question": "How would you report that the vessel's departure has been postponed?",
+      "translation_ru": "Как бы вы сообщили, что отход судна отложен?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "departure; postponed",
+      "level": "Intermediate",
+      "question_type": "Reporting and Handover",
+      "primary_competency": "departure; postponed",
+      "correct_answer_criteria": "Uses accurate past/passive forms and communicates the revised status.",
+      "candidate_answer_example": "The vessel's departure has been postponed. We are waiting for a confirmed revised time and will update you as soon as we receive it.",
+      "short_answer_examples": "The vessel's departure has been postponed. We are waiting for a confirmed revised time and will update you as soon as we receive it.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "CLARIFICATION-0651",
+      "category": "CLARIFICATION",
+      "question": "What would you ask if a message mentioned a new berth but gave no berth number?",
+      "translation_ru": "Что бы вы спросили, если в сообщении упоминался новый причал, но не был указан его номер?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "berth; confirm",
+      "level": "Intermediate",
+      "question_type": "Clarification and Interaction",
+      "primary_competency": "berth; confirm",
+      "correct_answer_criteria": "Asks for the missing identifying detail directly and politely.",
+      "candidate_answer_example": "Could you please confirm the berth number and the location we should refer to?",
+      "short_answer_examples": "Could you please confirm the berth number and the location we should refer to?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "CLARIFICATION-0652",
+      "category": "CLARIFICATION",
+      "question": "How would you check whether a change to the ETD is final or still provisional?",
+      "translation_ru": "Как бы вы уточнили, является ли изменение ETD окончательным или предварительным?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "ETD; provisional",
+      "level": "Intermediate",
+      "question_type": "Clarification and Interaction",
+      "primary_competency": "ETD; provisional",
+      "correct_answer_criteria": "Uses precise questions to distinguish confirmed from provisional information.",
+      "candidate_answer_example": "Could you confirm whether this is the final ETD or only a provisional estimate?",
+      "short_answer_examples": "Could you confirm whether this is the final ETD or only a provisional estimate?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "CLARIFICATION-0653",
+      "category": "CLARIFICATION",
+      "question": "What would you say if two people used different names for the same location on board?",
+      "translation_ru": "Что бы вы сказали, если два человека использовали разные названия одного и того же места на борту?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "location; ambiguity",
+      "level": "Intermediate",
+      "question_type": "Clarification and Interaction",
+      "primary_competency": "location; ambiguity",
+      "correct_answer_criteria": "Identifies possible ambiguity and asks for a shared reference.",
+      "candidate_answer_example": "I think we may be referring to the same location. Could we confirm the exact name or describe where it is?",
+      "short_answer_examples": "I think we may be referring to the same location. Could we confirm the exact name or describe where it is?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "CLARIFICATION-0654",
+      "category": "CLARIFICATION",
+      "question": "How would you ask a speaker to spell an unfamiliar vessel or port name?",
+      "translation_ru": "Как бы вы попросили собеседника произнести по буквам незнакомое название судна или порта?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "spell; repeat back",
+      "level": "Intermediate",
+      "question_type": "Clarification and Interaction",
+      "primary_competency": "spell; repeat back",
+      "correct_answer_criteria": "Uses a natural request for spelling and repeats it back for confirmation.",
+      "candidate_answer_example": "Could you spell the vessel's name for me, please? I will repeat it to make sure I have it right.",
+      "short_answer_examples": "Could you spell the vessel's name for me, please? I will repeat it to make sure I have it right.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "CLARIFICATION-0655",
+      "category": "CLARIFICATION",
+      "question": "How would you clarify whether a message is intended for the whole crew or only one department?",
+      "translation_ru": "Как бы вы уточнили, предназначено ли сообщение всему экипажу или только одному подразделению?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "applies to; department",
+      "level": "Intermediate",
+      "question_type": "Clarification and Interaction",
+      "primary_competency": "applies to; department",
+      "correct_answer_criteria": "Asks a clear question about the intended audience.",
+      "candidate_answer_example": "Could you confirm whether this message applies to everyone on board or only to a particular department?",
+      "short_answer_examples": "Could you confirm whether this message applies to everyone on board or only to a particular department?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "LISTENING-0751",
+      "category": "LISTENING",
+      "question": "Which details would you write down when listening to a revised arrival message?",
+      "translation_ru": "Какие сведения вы бы записали, слушая обновлённое сообщение о прибытии?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "arrival message; revised ETA",
+      "level": "Intermediate",
+      "question_type": "Listening and Comprehension",
+      "primary_competency": "arrival message; revised ETA",
+      "correct_answer_criteria": "Identifies names, times, locations, changes and actions as key listening details.",
+      "candidate_answer_example": "I would note the vessel's name, the revised ETA, the berth information and any action requested.",
+      "short_answer_examples": "I would note the vessel's name, the revised ETA, the berth information and any action requested.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "LISTENING-0752",
+      "category": "LISTENING",
+      "question": "How would you make sure you have heard a time correctly over a noisy radio channel?",
+      "translation_ru": "Как бы вы убедились, что правильно расслышали время по радио при помехах?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "radio channel; read-back",
+      "level": "Intermediate",
+      "question_type": "Listening and Comprehension",
+      "primary_competency": "radio channel; read-back",
+      "correct_answer_criteria": "Requests repetition and uses read-back rather than guessing.",
+      "candidate_answer_example": "I would ask the speaker to repeat the time and then read it back for confirmation.",
+      "short_answer_examples": "I would ask the speaker to repeat the time and then read it back for confirmation.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "LISTENING-0753",
+      "category": "LISTENING",
+      "question": "What would you do if you heard only part of a message from the terminal?",
+      "translation_ru": "Что бы вы сделали, если услышали только часть сообщения от терминала?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "terminal; unclear message",
+      "level": "Intermediate",
+      "question_type": "Listening and Comprehension",
+      "primary_competency": "terminal; unclear message",
+      "correct_answer_criteria": "Acknowledges incomplete reception and asks for the missing information.",
+      "candidate_answer_example": "I would explain that part of the message was unclear and ask the terminal representative to repeat the missing details.",
+      "short_answer_examples": "I would explain that part of the message was unclear and ask the terminal representative to repeat the missing details.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "LISTENING-0754",
+      "category": "LISTENING",
+      "question": "How can you distinguish the main point from supporting details in a long briefing?",
+      "translation_ru": "Как отличить основную мысль от дополнительных подробностей в длинном инструктаже?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "briefing; main point",
+      "level": "Intermediate",
+      "question_type": "Listening and Comprehension",
+      "primary_competency": "briefing; main point",
+      "correct_answer_criteria": "Explains listening strategies such as identifying topic, emphasis and action points.",
+      "candidate_answer_example": "I listen for the purpose of the briefing first, then note the decisions, deadlines and actions that follow.",
+      "short_answer_examples": "I listen for the purpose of the briefing first, then note the decisions, deadlines and actions that follow.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "LISTENING-0755",
+      "category": "LISTENING",
+      "question": "How would you respond if you were unsure whether you heard 'fifteen' or 'fifty'?",
+      "translation_ru": "Как бы вы отреагировали, если не уверены, что услышали «пятнадцать» или «пятьдесят»?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "numbers; clarify",
+      "level": "Intermediate",
+      "question_type": "Listening and Comprehension",
+      "primary_competency": "numbers; clarify",
+      "correct_answer_criteria": "Recognises a potentially important listening ambiguity and requests explicit confirmation.",
+      "candidate_answer_example": "Sorry, was that fifteen or fifty? Could you please repeat the number clearly?",
+      "short_answer_examples": "Sorry, was that fifteen or fifty? Could you please repeat the number clearly?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-0851",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "How would you make a clear announcement asking people to keep an area clear?",
+      "translation_ru": "Как бы вы сделали понятное объявление с просьбой освободить проход или участок?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "keep clear; announcement",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "keep clear; announcement",
+      "correct_answer_criteria": "Uses direct, concise and unambiguous wording.",
+      "candidate_answer_example": "Attention, please. Keep this area clear and follow the instructions of the responsible crew member.",
+      "short_answer_examples": "Attention, please. Keep this area clear and follow the instructions of the responsible crew member.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-0852",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "How would you tell a colleague that you are not certain a safety message has reached everyone?",
+      "translation_ru": "Как бы вы сказали коллеге, что не уверены, дошло ли сообщение по безопасности до всех?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "safety message; informed",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "safety message; informed",
+      "correct_answer_criteria": "Communicates uncertainty and proposes confirmation.",
+      "candidate_answer_example": "I am not sure everyone has received the message. Could we check that all relevant crew members have been informed?",
+      "short_answer_examples": "I am not sure everyone has received the message. Could we check that all relevant crew members have been informed?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-0853",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "How would you describe an unsafe situation without blaming a person?",
+      "translation_ru": "Как бы вы описали небезопасную ситуацию, не обвиняя конкретного человека?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "unsafe condition; neutral language",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "unsafe condition; neutral language",
+      "correct_answer_criteria": "Uses neutral, factual language focused on observations and conditions.",
+      "candidate_answer_example": "I noticed that the access route was obstructed. I am reporting the condition so it can be checked and addressed.",
+      "short_answer_examples": "I noticed that the access route was obstructed. I am reporting the condition so it can be checked and addressed.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-0854",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "What would you say if a colleague dismissed a concern you considered important?",
+      "translation_ru": "Что бы вы сказали, если коллега не придал значения вопросу, который вы считаете важным?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "concern; review",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "concern; review",
+      "correct_answer_criteria": "Restates the concern calmly and requests appropriate attention.",
+      "candidate_answer_example": "I understand your point, but I am still concerned about what I observed. Could we ask the responsible person to review it?",
+      "short_answer_examples": "I understand your point, but I am still concerned about what I observed. Could we ask the responsible person to review it?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-0855",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "How would you explain why an accurate incident report should separate facts from opinions?",
+      "translation_ru": "Как бы вы объяснили, почему в точном отчёте о происшествии нужно отделять факты от мнений?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "incident report; facts",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "incident report; facts",
+      "correct_answer_criteria": "Explains objective reporting in clear language without testing regulations.",
+      "candidate_answer_example": "Facts describe what was actually observed. Opinions may be different, so it is important to identify them separately.",
+      "short_answer_examples": "Facts describe what was actually observed. Opinions may be different, so it is important to identify them separately.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "MARITIME_VOCABULARY-0951",
+      "category": "MARITIME_VOCABULARY",
+      "question": "How would you explain the phrase 'alongside the berth' to a person learning maritime English?",
+      "translation_ru": "Как бы вы объяснили выражение 'alongside the berth' человеку, изучающему морской английский?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "alongside; berth",
+      "level": "Intermediate",
+      "question_type": "Maritime Vocabulary in Context",
+      "primary_competency": "alongside; berth",
+      "correct_answer_criteria": "Explains a maritime expression in simple English and provides a natural usage example.",
+      "candidate_answer_example": "It means that the vessel is positioned next to the quay or berth. For example, the vessel is alongside the berth.",
+      "short_answer_examples": "It means that the vessel is positioned next to the quay or berth. For example, the vessel is alongside the berth.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "MARITIME_VOCABULARY-0952",
+      "category": "MARITIME_VOCABULARY",
+      "question": "How would you use the word 'anchorage' in a sentence about the vessel's current status?",
+      "translation_ru": "Как бы вы использовали слово 'anchorage' в предложении о текущем положении судна?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "anchorage; current status",
+      "level": "Intermediate",
+      "question_type": "Maritime Vocabulary in Context",
+      "primary_competency": "anchorage; current status",
+      "correct_answer_criteria": "Uses the term in a grammatically correct and meaningful sentence.",
+      "candidate_answer_example": "The vessel is currently at anchorage while waiting for further instructions.",
+      "short_answer_examples": "The vessel is currently at anchorage while waiting for further instructions.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "MARITIME_VOCABULARY-0953",
+      "category": "MARITIME_VOCABULARY",
+      "question": "How would you explain the difference between 'arrival' and 'berthing' in everyday maritime communication?",
+      "translation_ru": "Как бы вы объяснили разницу между словами 'arrival' и 'berthing' в повседневном морском общении?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "arrival; berthing",
+      "level": "Intermediate",
+      "question_type": "Maritime Vocabulary in Context",
+      "primary_competency": "arrival; berthing",
+      "correct_answer_criteria": "Explains a vocabulary distinction in plain English without detailed technical knowledge.",
+      "candidate_answer_example": "Arrival means reaching a place or port. Berthing refers to coming alongside or being assigned to a berth.",
+      "short_answer_examples": "Arrival means reaching a place or port. Berthing refers to coming alongside or being assigned to a berth.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "MARITIME_VOCABULARY-0954",
+      "category": "MARITIME_VOCABULARY",
+      "question": "How would you explain the phrase 'stand by' to a new crew member?",
+      "translation_ru": "Как бы вы объяснили выражение 'stand by' новому члену экипажа?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "stand by; instructions",
+      "level": "Intermediate",
+      "question_type": "Maritime Vocabulary in Context",
+      "primary_competency": "stand by; instructions",
+      "correct_answer_criteria": "Explains a common maritime phrase and gives an appropriate context.",
+      "candidate_answer_example": "It means to remain ready and wait for further instructions. For example, please stand by for an update.",
+      "short_answer_examples": "It means to remain ready and wait for further instructions. For example, please stand by for an update.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "MARITIME_VOCABULARY-0955",
+      "category": "MARITIME_VOCABULARY",
+      "question": "How would you explain the phrase 'keep clear' without using the same words?",
+      "translation_ru": "Как бы вы объяснили выражение 'keep clear', не используя те же слова?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "keep clear; paraphrase",
+      "level": "Intermediate",
+      "question_type": "Maritime Vocabulary in Context",
+      "primary_competency": "keep clear; paraphrase",
+      "correct_answer_criteria": "Paraphrases a standard phrase accurately in simpler English.",
+      "candidate_answer_example": "It means to stay away from a particular area or object and not obstruct it.",
+      "short_answer_examples": "It means to stay away from a particular area or object and not obstruct it.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-0201",
+      "category": "EXPERIENCE",
+      "question": "Tell me about a time when you had to explain an unfamiliar maritime term to someone.",
+      "translation_ru": "Расскажите о случае, когда вам пришлось объяснять кому-то незнакомый морской термин.",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "maritime term; explain",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "maritime term; explain",
+      "correct_answer_criteria": "Provides a specific past example and explains how meaning was made clear.",
+      "candidate_answer_example": "A new colleague did not understand a term used during a briefing. I explained it in simpler words and gave an example.",
+      "short_answer_examples": "A new colleague did not understand a term used during a briefing. I explained it in simpler words and gave an example.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-0202",
+      "category": "EXPERIENCE",
+      "question": "Describe a situation when clear communication helped avoid a misunderstanding during a port call.",
+      "translation_ru": "Опишите ситуацию, когда чёткое общение помогло избежать недопонимания во время захода в порт.",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "port call; misunderstanding",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "port call; misunderstanding",
+      "correct_answer_criteria": "Gives a coherent example with situation, action and outcome.",
+      "candidate_answer_example": "During a port call, two messages gave different times. I checked the latest information and shared the confirmed time with the team.",
+      "short_answer_examples": "During a port call, two messages gave different times. I checked the latest information and shared the confirmed time with the team.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-0203",
+      "category": "EXPERIENCE",
+      "question": "What is the most useful piece of feedback you have received about your communication?",
+      "translation_ru": "Какой самый полезный отзыв о вашем общении вы получали?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "feedback; communication",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "feedback; communication",
+      "correct_answer_criteria": "Describes feedback and reflects on its impact using connected speech.",
+      "candidate_answer_example": "I was advised to make my messages shorter and more direct. Since then, I have tried to put the main point first.",
+      "short_answer_examples": "I was advised to make my messages shorter and more direct. Since then, I have tried to put the main point first.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-0204",
+      "category": "EXPERIENCE",
+      "question": "Describe a time when you had to communicate with someone whose first language was different from yours.",
+      "translation_ru": "Опишите случай, когда вам пришлось общаться с человеком, для которого английский не был родным языком.",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "international crew; plain English",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "international crew; plain English",
+      "correct_answer_criteria": "Explains adaptation to an international interlocutor without stereotyping.",
+      "candidate_answer_example": "I used simple sentences, avoided slang and checked understanding by asking the person to repeat the key point.",
+      "short_answer_examples": "I used simple sentences, avoided slang and checked understanding by asking the person to repeat the key point.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-0205",
+      "category": "EXPERIENCE",
+      "question": "What communication skill have you improved most during your time at sea?",
+      "translation_ru": "Какой навык общения вы больше всего улучшили за время работы в море?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "handover; communication skill",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "handover; communication skill",
+      "correct_answer_criteria": "Identifies a skill and explains development with examples.",
+      "candidate_answer_example": "I have improved my ability to give clear handovers and ask questions when information is incomplete.",
+      "short_answer_examples": "I have improved my ability to give clear handovers and ask questions when information is incomplete.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-0326",
+      "category": "TEAMWORK",
+      "question": "How would you encourage a quiet crew member to contribute to a briefing?",
+      "translation_ru": "Как бы вы побудили молчаливого члена экипажа высказаться на инструктаже?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "briefing; contribute",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "briefing; contribute",
+      "correct_answer_criteria": "Uses inclusive and respectful language to invite participation.",
+      "candidate_answer_example": "I would ask for their view directly but politely and give them enough time to respond.",
+      "short_answer_examples": "I would ask for their view directly but politely and give them enough time to respond.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-0327",
+      "category": "TEAMWORK",
+      "question": "How would you explain a shared task so that everyone understands their part?",
+      "translation_ru": "Как бы вы объяснили общую задачу так, чтобы каждый понял свою роль?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "responsibility; task",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "responsibility; task",
+      "correct_answer_criteria": "Explains responsibilities, sequence and confirmation of understanding.",
+      "candidate_answer_example": "I would describe the overall task, explain each person's responsibility and ask whether anything needs clarification.",
+      "short_answer_examples": "I would describe the overall task, explain each person's responsibility and ask whether anything needs clarification.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-0328",
+      "category": "TEAMWORK",
+      "question": "What would you say to thank a colleague who provided a clear handover?",
+      "translation_ru": "Что бы вы сказали, чтобы поблагодарить коллегу за чёткую передачу вахты?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "handover; appreciation",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "handover; appreciation",
+      "correct_answer_criteria": "Uses natural expressions of appreciation and identifies what was helpful.",
+      "candidate_answer_example": "Thank you for the clear handover. Your explanation of the outstanding items made it easy to understand what needs attention.",
+      "short_answer_examples": "Thank you for the clear handover. Your explanation of the outstanding items made it easy to understand what needs attention.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-0329",
+      "category": "TEAMWORK",
+      "question": "How would you resolve a disagreement about who should contact the port agent?",
+      "translation_ru": "Как бы вы разрешили разногласие о том, кто должен связаться с портовым агентом?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "port agent; coordinate",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "port agent; coordinate",
+      "correct_answer_criteria": "Clarifies responsibilities and seeks agreement without assigning technical authority.",
+      "candidate_answer_example": "Could we confirm who is coordinating the communication with the port agent? I want to avoid sending conflicting messages.",
+      "short_answer_examples": "Could we confirm who is coordinating the communication with the port agent? I want to avoid sending conflicting messages.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-0330",
+      "category": "TEAMWORK",
+      "question": "How would you help a colleague who is struggling to follow a fast conversation in English?",
+      "translation_ru": "Как бы вы помогли коллеге, которому трудно следить за быстрым разговором на английском?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "speak slowly; rephrase",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "speak slowly; rephrase",
+      "correct_answer_criteria": "Uses supportive strategies: slower pace, rephrasing and checking comprehension.",
+      "candidate_answer_example": "I would slow down, use shorter sentences and explain unfamiliar words without making the person feel uncomfortable.",
+      "short_answer_examples": "I would slow down, use shorter sentences and explain unfamiliar words without making the person feel uncomfortable.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-0451",
+      "category": "SITUATIONAL",
+      "question": "What would you do if the port agent asked you to confirm information you had not yet checked?",
+      "translation_ru": "Что бы вы сделали, если портовый агент попросил подтвердить информацию, которую вы ещё не проверили?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "confirm; verify",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "confirm; verify",
+      "correct_answer_criteria": "Avoids guessing and communicates the need to verify.",
+      "candidate_answer_example": "I would explain that I cannot confirm it yet, check with the appropriate person and provide an update when the information is verified.",
+      "short_answer_examples": "I would explain that I cannot confirm it yet, check with the appropriate person and provide an update when the information is verified.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-0452",
+      "category": "SITUATIONAL",
+      "question": "How would you respond if a radio message was interrupted before the important detail was given?",
+      "translation_ru": "Как бы вы отреагировали, если радиосообщение прервалось до передачи важной детали?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "radio message; repeat",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "radio message; repeat",
+      "correct_answer_criteria": "Requests retransmission and confirms the missing detail.",
+      "candidate_answer_example": "Your last message was interrupted. Could you repeat the information about the time, please?",
+      "short_answer_examples": "Your last message was interrupted. Could you repeat the information about the time, please?",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-0453",
+      "category": "SITUATIONAL",
+      "question": "What would you say if a visitor misunderstood the instructions for using the gangway?",
+      "translation_ru": "Что бы вы сказали, если посетитель неправильно понял инструкции по использованию трапа?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "gangway; access",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "gangway; access",
+      "correct_answer_criteria": "Rephrases instructions in plain, courteous language and checks understanding.",
+      "candidate_answer_example": "Let me explain that again. Please use this access route and wait until a crew member is ready to assist you.",
+      "short_answer_examples": "Let me explain that again. Please use this access route and wait until a crew member is ready to assist you.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-0454",
+      "category": "SITUATIONAL",
+      "question": "How would you explain to a colleague that a message should not be forwarded until it is confirmed?",
+      "translation_ru": "Как бы вы объяснили коллеге, что сообщение не следует пересылать до его подтверждения?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "confirmed information; forward",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "confirmed information; forward",
+      "correct_answer_criteria": "Explains the risk of passing on unverified information in clear language.",
+      "candidate_answer_example": "We should wait for confirmation before forwarding it. Otherwise, people may act on information that is not correct.",
+      "short_answer_examples": "We should wait for confirmation before forwarding it. Otherwise, people may act on information that is not correct.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-0455",
+      "category": "SITUATIONAL",
+      "question": "How would you handle a conversation when you and the other person use different terms for the same thing?",
+      "translation_ru": "Как бы вы вели разговор, если вы и собеседник используете разные термины для одного и того же предмета?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary, intelligibility and interaction. Do not assess specialist technical competence.",
+      "key_terms": "terminology; shared meaning",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "terminology; shared meaning",
+      "correct_answer_criteria": "Uses paraphrasing, examples and clarification to establish shared meaning.",
+      "candidate_answer_example": "I would describe what I mean, ask how the other person refers to it and agree on a clear term for the conversation.",
+      "short_answer_examples": "I would describe what I mean, ask how the other person refers to it and agree on a clear term for the conversation.",
+      "follow_up": "Can you give me a specific example?",
+      "source_basis": "Original language-first interview prompt using maritime vocabulary and communication context; informed by IMO SMCP glossary and competency-based interview practice.",
+      "technical_validation_status": "not_applicable_language_assessment"
     }
   ]
 }
