@@ -1,5 +1,5 @@
 {
-  "bank_version": "1.4.2",
+  "bank_version": "1.4.3",
   "question_records": 1205,
   "unique_ids": 1205,
   "unique_question_texts": 1205,
@@ -28,8 +28,8 @@
   },
   "last_editorial_cleanup": {
     "date": "2026-12-17",
-    "records_corrected": 1,
-    "rule": "Removed an unsupported 'during your last contract' time reference from SAFETY-0013. The English prompt now matches the Russian meaning exactly."
+    "records_corrected": 21,
+    "rule": "Corrected SAFETY-0013 and rewrote 20 GENERAL prompts to remove awkward template constructions; English and Russian now express the same direct question without adding context."
   },
   "expansion_2026_12_17": {
     "date": "2026-12-17",
@@ -44,5 +44,10 @@
       "russian": "Что вы делаете, если человек упал за борт?",
       "forbidden_phrase_absent": true
     }
+  },
+  "editorial_findings": {
+    "date": "2026-12-17",
+    "reviewed_records": 1205,
+    "known_follow_up": "Further editorial review is still required for CONTRACTS, SHIP and SAFETY prompt families; no claim of full bilingual or technical validation is made."
   }
 }
