@@ -1,5 +1,5 @@
 {
-  "bank_version": "1.4.1",
+  "bank_version": "1.4.2",
   "question_records": 1205,
   "unique_ids": 1205,
   "unique_question_texts": 1205,
@@ -28,8 +28,8 @@
   },
   "last_editorial_cleanup": {
     "date": "2026-12-17",
-    "records_corrected": 39,
-    "rule": "Removed the redundant English phrase 'during your last contract' where the Russian translation did not contain that time reference. Kept it where the translation explicitly referred to the last contract."
+    "records_corrected": 1,
+    "rule": "Removed an unsupported 'during your last contract' time reference from SAFETY-0013. The English prompt now matches the Russian meaning exactly."
   },
   "expansion_2026_12_17": {
     "date": "2026-12-17",
@@ -37,5 +37,12 @@
     "unique_prompts_added": 890,
     "method": "Replaced duplicate records while preserving all existing Question IDs, role eligibility and category allocation. Each replacement addresses a distinct equipment, operation, emergency or communication task and includes a Russian translation, separate answer criteria and an English candidate-answer example."
   },
-  "answer_guide_quality_note": "For the 890 replacement prompts, correct-answer criteria are linked to the specific task and example answers explicitly refer to the equipment, operation or scenario. Examples are illustrative, not mandatory scripts."
+  "answer_guide_quality_note": "For the 890 replacement prompts, correct-answer criteria are linked to the specific task and example answers explicitly refer to the equipment, operation or scenario. Examples are illustrative, not mandatory scripts.",
+  "regression_checks": {
+    "SAFETY_0013": {
+      "english": "What do you do if a person falls overboard?",
+      "russian": "Что вы делаете, если человек упал за борт?",
+      "forbidden_phrase_absent": true
+    }
+  }
 }
