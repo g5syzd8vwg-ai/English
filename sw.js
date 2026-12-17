@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='maritime-english-interview-v1.4.1';
+const CACHE='maritime-english-interview-v1.4.2';
 const ASSETS=['./','./index.html','./app.js','./questions.json','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
