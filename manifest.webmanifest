@@ -1,8 +1,16 @@
 {
+  "id": "./",
   "name": "Maritime English Interview",
   "short_name": "Maritime Interview",
+  "description": "Maritime English interview question bank and auditor reference tool.",
+  "lang": "en",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f2f5f7",
-  "theme_color": "#10263d"
+  "orientation": "any",
+  "background_color": "#eef2f5",
+  "theme_color": "#10263d",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
 }
