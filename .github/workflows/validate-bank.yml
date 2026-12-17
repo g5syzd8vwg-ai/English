@@ -19,47 +19,20 @@ jobs:
         run: |
           node --check app.js
           node --check sw.js
-      - name: Validate question bank and Auditor Guide
+      - name: Validate active language bank
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          const bank = JSON.parse(fs.readFileSync('questions.json', 'utf8'));
-          const audit = JSON.parse(fs.readFileSync('BANK_AUDIT.json', 'utf8'));
-          const questions = bank.questions;
-          const norm = s => String(s ?? '').trim().toLowerCase().replace(/\s+/g, ' ');
-          const ids = new Set(questions.map(q => q.id));
-          const prompts = new Set(questions.map(q => norm(q.question)));
-          const required = ['id','category','question','translation_ru','roles','auditor_hint','key_terms','correct_answer_criteria','candidate_answer_example'];
-          if (questions.length < 1200) throw new Error('Expected at least 1,200 records.');
-          if (ids.size !== questions.length) throw new Error('Duplicate question IDs detected.');
-          if (prompts.size !== questions.length) throw new Error('Duplicate English prompts detected.');
-          for (const q of questions) {
-            for (const field of required) if (q[field] == null || q[field] === '') throw new Error(q.id + ': missing ' + field);
-          }
-          if (audit.question_records !== questions.length) throw new Error('Audit record count mismatch.');
-          if (audit.bank_version !== bank.bank_version) throw new Error('Question bank and audit versions do not match.');
-          if (audit.unique_question_texts !== prompts.size) throw new Error('Audit unique prompt count mismatch.');
-          if (questions.some(q => !Array.isArray(q.roles) || !q.roles.length)) throw new Error('Every question must have at least one eligible role.');
-          if (audit.duplicate_question_texts !== 0) throw new Error('Audit reports duplicate prompts.');
-          const overboard = questions.find(q => q.id === 'SAFETY-0013');
-          if (!overboard) throw new Error('SAFETY-0013 is missing.');
-          if (overboard.question !== 'What do you do if a person falls overboard?') throw new Error('SAFETY-0013 English wording mismatch.');
-          if (overboard.translation_ru !== 'Что вы делаете, если человек упал за борт?') throw new Error('SAFETY-0013 Russian wording mismatch.');
-          if (/during your last contract/i.test(overboard.question)) throw new Error('SAFETY-0013 contains an unsupported contract-time phrase.');
-          const generalIds = ["GENERAL-0022","GENERAL-0024","GENERAL-0026","GENERAL-0028","GENERAL-0030","GENERAL-0032","GENERAL-0034","GENERAL-0036","GENERAL-0038","GENERAL-0040","GENERAL-0042","GENERAL-0044","GENERAL-0046","GENERAL-0048","GENERAL-0050","GENERAL-0052","GENERAL-0054","GENERAL-0056","GENERAL-0058","GENERAL-0060"];
-          for (const id of generalIds) {
-            const q = questions.find(item => item.id === id);
-            if (!q || !q.question || !q.translation_ru) throw new Error(id + ': missing revised bilingual prompt.');
-            if (/when discussing|when dealing with/i.test(q.question)) throw new Error(id + ': obsolete awkward template remains.');
-          }
-
-          const editorialIds = ["CONTRACTS-0018","CONTRACTS-0027","CONTRACTS-0034","CONTRACTS-0040","CONTRACTS-0046","CONTRACTS-0052","CONTRACTS-0058","CONTRACTS-0064","CONTRACTS-0070","CONTRACTS-0076","CONTRACTS-0082","CONTRACTS-0089","CONTRACTS-0095","CONTRACTS-0101","CONTRACTS-0107","CONTRACTS-0113","CONTRACTS-0119","CONTRACTS-0125","CONTRACTS-0131","CONTRACTS-0137","CONTRACTS-0143","CONTRACTS-0149","SHIP-0024","SHIP-0030","SHIP-0036","SHIP-0042","SHIP-0048","SHIP-0054","SHIP-0060","SHIP-0066","SHIP-0072","SHIP-0078","SHIP-0085","SHIP-0092","SHIP-0098","SHIP-0104","SHIP-0110","SHIP-0116","SHIP-0122","SHIP-0128","SHIP-0134","SHIP-0140","SHIP-0146","SAFETY-0005","SAFETY-0016","SAFETY-0027","SAFETY-0033","SAFETY-0039","SAFETY-0045","SAFETY-0051","SAFETY-0057","SAFETY-0058","SAFETY-0063","SAFETY-0069","SAFETY-0075","SAFETY-0085","SAFETY-0093","SAFETY-0099","SAFETY-0105","SAFETY-0111","SAFETY-0117","SAFETY-0123","SAFETY-0129","SAFETY-0135","SAFETY-0141","SAFETY-0147"];
-          for (const id of editorialIds) {
-            const q = questions.find(item => item.id === id);
-            if (!q || !q.question.endsWith('?') || !q.translation_ru.endsWith('?')) throw new Error(id + ': revised bilingual question is incomplete.');
-          }
-          if (questions.some(q => /What was your responsibility for .* during that contract during that contract/i.test(q.question))) throw new Error('Duplicate contract context remains.');
-          if (questions.some(q => /What is the first action when .* occurs/i.test(q.question))) throw new Error('Awkward SAFETY first-action template remains.');
-          if (questions.some(q => /What safety precautions apply when working on the/i.test(q.question))) throw new Error('Awkward SHIP safety template remains.');
-          console.log(JSON.stringify({records: questions.length, uniqueIds: ids.size, uniquePrompts: prompts.size, answerGuides: questions.length, version: bank.bank_version}, null, 2));
+          const bank=JSON.parse(fs.readFileSync('language_questions.json','utf8'));
+          const q=bank.questions;
+          const norm=s=>String(s??'').trim().toLowerCase().replace(/\s+/g,' ');
+          if(bank.bank_version!=='2.0.0') throw Error('Unexpected bank version.');
+          if(q.length<40) throw Error('Active bank unexpectedly small.');
+          if(new Set(q.map(x=>x.id)).size!==q.length) throw Error('Duplicate IDs.');
+          if(new Set(q.map(x=>norm(x.question))).size!==q.length) throw Error('Duplicate prompts.');
+          const fields=['id','category','question','translation_ru','roles','auditor_hint','key_terms','correct_answer_criteria','candidate_answer_example','question_type','primary_competency'];
+          for(const x of q){for(const f of fields)if(x[f]==null||x[f]==='')throw Error(x.id+': missing '+f);if(!x.roles.includes('ALL'))throw Error(x.id+': not rank-neutral');}
+          const forbidden=/\b(mooring line|snap-back zone|under keel clearance|purifier|jacket cooling|steering gear|emergency generator|fire pump|cargo hold|passage plan)\b/i;
+          for(const x of q)if(forbidden.test(x.question))throw Error(x.id+': specialist technical prompt found');
+          console.log(JSON.stringify({version:bank.bank_version,questions:q.length,rankNeutral:true},null,2));
           NODE
