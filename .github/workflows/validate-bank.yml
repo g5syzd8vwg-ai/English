@@ -44,5 +44,11 @@ jobs:
           if (overboard.question !== 'What do you do if a person falls overboard?') throw new Error('SAFETY-0013 English wording mismatch.');
           if (overboard.translation_ru !== 'Что вы делаете, если человек упал за борт?') throw new Error('SAFETY-0013 Russian wording mismatch.');
           if (/during your last contract/i.test(overboard.question)) throw new Error('SAFETY-0013 contains an unsupported contract-time phrase.');
+          const generalIds = ["GENERAL-0022","GENERAL-0024","GENERAL-0026","GENERAL-0028","GENERAL-0030","GENERAL-0032","GENERAL-0034","GENERAL-0036","GENERAL-0038","GENERAL-0040","GENERAL-0042","GENERAL-0044","GENERAL-0046","GENERAL-0048","GENERAL-0050","GENERAL-0052","GENERAL-0054","GENERAL-0056","GENERAL-0058","GENERAL-0060"];
+          for (const id of generalIds) {
+            const q = questions.find(item => item.id === id);
+            if (!q || !q.question || !q.translation_ru) throw new Error(id + ': missing revised bilingual prompt.');
+            if (/when discussing|when dealing with/i.test(q.question)) throw new Error(id + ': obsolete awkward template remains.');
+          }
           console.log(JSON.stringify({records: questions.length, uniqueIds: ids.size, uniquePrompts: prompts.size, answerGuides: questions.length, version: bank.bank_version}, null, 2));
           NODE
