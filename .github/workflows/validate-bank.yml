@@ -1,0 +1,43 @@
+name: Validate Maritime Interview PWA
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check sw.js
+      - name: Validate question bank and Auditor Guide
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const bank = JSON.parse(fs.readFileSync('questions.json', 'utf8'));
+          const audit = JSON.parse(fs.readFileSync('BANK_AUDIT.json', 'utf8'));
+          const questions = bank.questions;
+          const norm = s => String(s ?? '').trim().toLowerCase().replace(/\s+/g, ' ');
+          const ids = new Set(questions.map(q => q.id));
+          const prompts = new Set(questions.map(q => norm(q.question)));
+          const required = ['id','category','question','translation_ru','roles','auditor_hint','key_terms','correct_answer_criteria','candidate_answer_example'];
+          if (questions.length < 1200) throw new Error('Expected at least 1,200 records.');
+          if (ids.size !== questions.length) throw new Error('Duplicate question IDs detected.');
+          if (prompts.size !== questions.length) throw new Error('Duplicate English prompts detected.');
+          for (const q of questions) {
+            for (const field of required) if (q[field] == null || q[field] === '') throw new Error(q.id + ': missing ' + field);
+          }
+          if (audit.question_records !== questions.length) throw new Error('Audit record count mismatch.');
+          if (audit.unique_question_texts !== prompts.size) throw new Error('Audit unique prompt count mismatch.');
+          if (audit.duplicate_question_texts !== 0) throw new Error('Audit reports duplicate prompts.');
+          console.log(JSON.stringify({records: questions.length, uniqueIds: ids.size, uniquePrompts: prompts.size, answerGuides: questions.length, version: bank.bank_version}, null, 2));
+          NODE
