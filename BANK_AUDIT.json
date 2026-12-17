@@ -1,0 +1,16 @@
+{
+  "question_count": 1200,
+  "unique_ids": 1200,
+  "unique_question_texts": 1200,
+  "counts_by_category": {
+    "PERSONAL": 20,
+    "GENERAL": 60,
+    "CONTRACTS": 170,
+    "SHIP": 150,
+    "DECK": 200,
+    "BRIDGE": 200,
+    "ENGINE": 150,
+    "SAFETY": 150,
+    "COMM": 100
+  }
+}
