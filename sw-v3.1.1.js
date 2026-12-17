@@ -1,0 +1,6 @@
+'use strict';
+const CACHE='maritime-english-interview-v3.1.1';
+const ASSETS=['./','./index.html','./app-v3.1.1.js','./language_questions.v3.1.1.json','./LANGUAGE_ASSESSMENT_STANDARD.md','./manifest.webmanifest','./icon.svg'];
+self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()))});
+self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',event=>{if(event.request.method!=='GET'||new URL(event.request.url).origin!==self.location.origin)return;const url=new URL(event.request.url);const fresh=['/language_questions.v3.1.1.json','/LANGUAGE_ASSESSMENT_STANDARD.md','/app-v3.1.1.js','/index.html','/English/'].some(p=>url.pathname.endsWith(p));event.respondWith((async()=>{const c=await caches.open(CACHE);if(fresh){try{const r=await fetch(event.request,{cache:'no-store'});if(r&&r.ok)await c.put(event.request,r.clone());return r}catch(e){const x=await c.match(event.request);if(x)return x;throw e}}const x=await c.match(event.request);if(x)return x;const r=await fetch(event.request);if(r&&r.ok)await c.put(event.request,r.clone());return r})())});
