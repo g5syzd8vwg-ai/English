@@ -17,13 +17,13 @@ jobs:
           node-version: 20
       - name: Check JavaScript syntax
         run: |
-          node --check app.js
-          node --check sw.js
+          node --check app-v2.0.1.js
+          node --check sw-v2.0.1.js
       - name: Validate active language bank
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          const bank=JSON.parse(fs.readFileSync('language_questions.json','utf8'));
+          const bank=JSON.parse(fs.readFileSync('language_questions.v2.0.1.json','utf8'));
           const q=bank.questions;
           const norm=s=>String(s??'').trim().toLowerCase().replace(/\s+/g,' ');
           if(bank.bank_version!=='2.0.0') throw Error('Unexpected bank version.');
