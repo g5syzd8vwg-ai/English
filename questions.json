@@ -5,7 +5,7 @@
     "question": "en",
     "translation": "ru"
   },
-  "question_count": 1200,
+  "question_count": 1205,
   "categories": [
     {
       "id": "PERSONAL",
@@ -23767,6 +23767,96 @@
       "candidate_answer_example": "I follow the approved checklist and risk assessment, inspect the equipment, confirm the area is safe, use the required PPE and report any defect before starting work.",
       "correct_answer_ru": "Для практического вопроса правильный ответ должен описывать безопасный порядок действий, ключевые проверки и меры предотвращения риска. Ищите в ответе конкретные действия, а не только название оборудования. Если процедура зависит от судна, кандидат должен сослаться на SMS, risk assessment, checklist или permit to work.",
       "candidate_answer_example_ru": "Это пример формулировки, а не обязательный текст. Кандидат может ответить иначе, если смысл и ключевые действия правильные."
+    },
+    {
+      "id": "PERSONAL-0021",
+      "category": "PERSONAL",
+      "question": "What additional training have you completed for your current rank?",
+      "translation_ru": "Какую дополнительную подготовку вы прошли для своей текущей должности?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Listen for factual and verifiable information. Do not request unnecessary sensitive personal details.",
+      "key_terms": "additional training; course; certificate",
+      "short_answer_examples": "I completed advanced fire-fighting and medical first-aid training. My certificates are available.",
+      "level": "Basic",
+      "follow_up": "Can you provide the relevant details or document?",
+      "correct_answer_criteria": "Кандидат называет только фактически пройденные курсы, тренинги или специализации, относящиеся к его должности; при необходимости указывает даты и документы.",
+      "candidate_answer_example": "I completed advanced fire-fighting and medical first-aid training. My certificates are available.",
+      "correct_answer_ru": "Кандидат называет только фактически пройденные курсы, тренинги или специализации, относящиеся к его должности; при необходимости указывает даты и документы.",
+      "candidate_answer_example_ru": "Пример иллюстрирует возможную формулировку на английском языке. Это не обязательный дословный ответ."
+    },
+    {
+      "id": "PERSONAL-0022",
+      "category": "PERSONAL",
+      "question": "Have you worked with crew members from different nationalities?",
+      "translation_ru": "Работали ли вы с членами экипажа разных национальностей?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Listen for factual and verifiable information. Do not request unnecessary sensitive personal details.",
+      "key_terms": "multinational crew; communication; teamwork",
+      "short_answer_examples": "Yes. I have worked with multinational crews and used clear, simple communication.",
+      "level": "Basic",
+      "follow_up": "Can you provide the relevant details or document?",
+      "correct_answer_criteria": "Кандидат описывает реальный опыт многонационального экипажа и способы поддерживать рабочую коммуникацию и уважительное взаимодействие.",
+      "candidate_answer_example": "Yes. I have worked with multinational crews and used clear, simple communication.",
+      "correct_answer_ru": "Кандидат описывает реальный опыт многонационального экипажа и способы поддерживать рабочую коммуникацию и уважительное взаимодействие.",
+      "candidate_answer_example_ru": "Пример иллюстрирует возможную формулировку на английском языке. Это не обязательный дословный ответ."
+    },
+    {
+      "id": "PERSONAL-0023",
+      "category": "PERSONAL",
+      "question": "What was your longest period of service at sea without a crew change?",
+      "translation_ru": "Каков был ваш самый длительный период работы в море без смены экипажа?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Listen for factual and verifiable information. Do not request unnecessary sensitive personal details.",
+      "key_terms": "period of service; crew change",
+      "short_answer_examples": "My longest period on board without a crew change was about [number] months.",
+      "level": "Basic",
+      "follow_up": "Can you provide the relevant details or document?",
+      "correct_answer_criteria": "Называет фактический период и контекст; не оценивается как хороший или плохой сам по себе.",
+      "candidate_answer_example": "My longest period on board without a crew change was about [number] months.",
+      "correct_answer_ru": "Называет фактический период и контекст; не оценивается как хороший или плохой сам по себе.",
+      "candidate_answer_example_ru": "Пример иллюстрирует возможную формулировку на английском языке. Это не обязательный дословный ответ."
+    },
+    {
+      "id": "PERSONAL-0024",
+      "category": "PERSONAL",
+      "question": "Which onboard position did you hold before your current rank?",
+      "translation_ru": "Какую должность на борту вы занимали до нынешней?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Listen for factual and verifiable information. Do not request unnecessary sensitive personal details.",
+      "key_terms": "previous rank; sea service; contract",
+      "short_answer_examples": "Before my current rank, I worked as a Second Officer for three contracts.",
+      "level": "Basic",
+      "follow_up": "Can you provide the relevant details or document?",
+      "correct_answer_criteria": "Последовательно называет предыдущую должность и период; ответ должен быть согласован с sea service records и CV.",
+      "candidate_answer_example": "Before my current rank, I worked as a Second Officer for three contracts.",
+      "correct_answer_ru": "Последовательно называет предыдущую должность и период; ответ должен быть согласован с sea service records и CV.",
+      "candidate_answer_example_ru": "Пример иллюстрирует возможную формулировку на английском языке. Это не обязательный дословный ответ."
+    },
+    {
+      "id": "PERSONAL-0025",
+      "category": "PERSONAL",
+      "question": "Are there any limitations or conditions on your certificates that we should know about?",
+      "translation_ru": "Есть ли ограничения или условия в ваших дипломах, о которых нам следует знать?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Listen for factual and verifiable information. Do not request unnecessary sensitive personal details.",
+      "key_terms": "certificate limitation; endorsement; disclosure",
+      "short_answer_examples": "There are no additional limitations on my current certificates.",
+      "level": "Basic",
+      "follow_up": "Can you provide the relevant details or document?",
+      "correct_answer_criteria": "Кандидат честно сообщает действующие ограничения/условия, если они есть, либо подтверждает их отсутствие; данные проверяются по документам.",
+      "candidate_answer_example": "There are no additional limitations on my current certificates.",
+      "correct_answer_ru": "Кандидат честно сообщает действующие ограничения/условия, если они есть, либо подтверждает их отсутствие; данные проверяются по документам.",
+      "candidate_answer_example_ru": "Пример иллюстрирует возможную формулировку на английском языке. Это не обязательный дословный ответ."
     }
   ]
 }
