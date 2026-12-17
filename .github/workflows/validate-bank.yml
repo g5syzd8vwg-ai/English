@@ -39,5 +39,10 @@ jobs:
           if (audit.question_records !== questions.length) throw new Error('Audit record count mismatch.');
           if (audit.unique_question_texts !== prompts.size) throw new Error('Audit unique prompt count mismatch.');
           if (audit.duplicate_question_texts !== 0) throw new Error('Audit reports duplicate prompts.');
+          const overboard = questions.find(q => q.id === 'SAFETY-0013');
+          if (!overboard) throw new Error('SAFETY-0013 is missing.');
+          if (overboard.question !== 'What do you do if a person falls overboard?') throw new Error('SAFETY-0013 English wording mismatch.');
+          if (overboard.translation_ru !== 'Что вы делаете, если человек упал за борт?') throw new Error('SAFETY-0013 Russian wording mismatch.');
+          if (/during your last contract/i.test(overboard.question)) throw new Error('SAFETY-0013 contains an unsupported contract-time phrase.');
           console.log(JSON.stringify({records: questions.length, uniqueIds: ids.size, uniquePrompts: prompts.size, answerGuides: questions.length, version: bank.bank_version}, null, 2));
           NODE
