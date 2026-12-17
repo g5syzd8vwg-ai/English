@@ -1,33 +1,55 @@
-# Maritime English Interview PWA — v1.4.1
+# Maritime English Interview PWA — v1.5.0 (controlled editorial rebuild)
 
-A browser-based question navigator and auditor reference tool. It is an interview aid, not a candidate test or automated assessment system.
+A browser-based maritime interview aid for auditors and recruiters. It is not an automated English exam, candidate scoring system or speech assessment tool.
 
-## Included
-- 1,205 question records with 1,205 distinct English prompts, Russian translations, role/category metadata and auditor-only guidance.
-- Separate correct-answer criteria and illustrative candidate-answer examples for every question.
-- Rank and category filters, full-text search across English, Russian, IDs and key terms.
-- Random sessions without repeats within the active session.
-- Manual auditor selection, select-visible, clear-selection and selected-question sessions.
-- Previous / next / skip / shuffle remaining.
-- Local persistence of filters, selections and active session using browser localStorage.
-- JSON backup and restore for local preferences, selected IDs, active session and history.
-- Installable PWA manifest and versioned service-worker cache with offline app shell.
-- Responsive desktop and mobile layouts.
+## Current release status
+
+**The application shell is operational; the legacy question bank is not approved as a professionally validated final bank.** Version 1.5.0 makes this status explicit and records the editorial standard and quality findings. Do not treat 1,205 unique English prompts as proof of 1,205 sound interview questions.
+
+A full-bank review found repeated generic answer criteria and candidate examples that do not answer the corresponding question in several categories. Examples include early PERSONAL records, GENERAL prompts and repeated guidance in DECK, BRIDGE and SAFETY. The original records are retained for traceability; they must be reviewed and promoted question by question.
+
+## Methodological source roles
+
+- **IMO Standard Marine Communication Phrases (SMCP), 2002:** operational communication situations, communicative functions and standard phraseology.
+- **IMO Multilingual Glossary on IMO SMCP:** maritime terminology and bilingual meaning control.
+- **Interview Techniques (CK Futures):** competency-based interview design and STAR evidence gathering (Situation, Task, Action, Result).
+- **Preparing for an Interview (Career Education Office, Summer 2025):** behavioural interviewing, clear and complete answers, and clarification of ambiguous questions.
+
+The IMO sources establish maritime content and terminology. The interview-method sources establish how to elicit evidence of a candidate's knowledge, actions, judgement and personal contribution. None of these sources should be used as a reason to invent a question or technical answer.
+
+## Editorial standard for promotion
+
+Each approved question must have:
+1. A clear professional purpose and one primary competency.
+2. A defined type: Professional Knowledge, Practical Application, Situational Response, Experience and Competency, or Leadership and Decision Making.
+3. Natural English and a Russian translation with exactly the same meaning.
+4. Role eligibility consistent with actual duties and authority.
+5. Question-specific auditor guidance, key terms, answer criteria and a relevant illustrative answer.
+6. Optional behavioural follow-up using STAR where relevant; explicitly identify the candidate's own actions and outcome.
+7. Source basis and technical validation status where the answer depends on regulations, equipment or shipboard procedures.
+
+A model answer is illustrative, never a memorised script or the only acceptable answer. Do not infer a candidate's authority from rank alone. Ship-specific procedures and limits must be checked against the vessel SMS, approved manuals and manufacturer documentation.
+
+## Included application features
+
+- Rank and category filters, bilingual search, manual selection and random sessions.
+- Auditor-only guidance panel.
+- Previous / next / skip / shuffle.
+- Local persistence of selections and session state.
+- JSON export/import of local app state.
+- Installable PWA and versioned service-worker cache.
 
 ## Deploy
-The repository is configured for GitHub Pages at https://g5syzd8vwg-ai.github.io/English/.
-After a commit to main, allow GitHub Pages to complete deployment, then reload the page. If an older version remains cached, close the installed app and reload once online.
 
-## Run locally
-Run `python3 -m http.server 8000` from this directory and open `http://localhost:8000`.
+GitHub Pages: https://g5syzd8vwg-ai.github.io/English/
 
-## Data and privacy
-No candidate personal data, answers, grades, audio or speech transcripts are collected. Selections and current session are stored locally in the browser. Backup JSON contains local app state and question IDs, not encrypted content.
+## Privacy and limitations
 
-## Question bank and Auditor Guide
-The bank contains 1,205 records with distinct English prompts. Each prompt has a Russian translation, auditor hint, key terms, separate correct-answer criteria and an illustrative English candidate answer. The example is not a mandatory script; accept any answer that covers the required points. Rank eligibility is preserved from the existing bank.
+No candidate answers, personal interview notes, grades, audio or speech transcripts are collected. Selection and session state are stored in the browser. JSON backup contains local app state and question IDs; it is not encrypted.
 
-For the 890 replacement prompts, answer criteria are linked to the task and example answers refer to the relevant equipment, operation or scenario. These are structured editorial prompts, not a substitute for professional review. The complete question bank remains an editorial draft and requires review by qualified maritime subject-matter experts before operational use. Technical details, limits and procedures must be checked against the vessel's SMS, approved manuals, maker instructions and applicable regulations.
+## Files
 
-## Interviewer-only scope
-The PWA is a navigator and reference tool for the interviewer. It does not score candidates, generate pass/fail decisions, analyse speech, record audio or transcribe answers.
+- `questions.json` — retained legacy working bank.
+- `BANK_AUDIT.json` — bank counts, quality status and methodology metadata.
+- `EDITORIAL_STANDARD.md` — question-level editorial and validation rules.
+- `BANK_QUALITY_AUDIT.md` — findings from the current bank review.
