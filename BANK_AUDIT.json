@@ -1,7 +1,10 @@
 {
+  "bank_version": "1.0.1",
   "question_count": 1200,
   "unique_ids": 1200,
-  "unique_question_texts": 1200,
+  "unique_question_texts": 736,
+  "duplicate_question_texts": 464,
+  "numbered_suffixes_remaining": 0,
   "counts_by_category": {
     "PERSONAL": 20,
     "GENERAL": 60,
@@ -12,5 +15,6 @@
     "ENGINE": 150,
     "SAFETY": 150,
     "COMM": 100
-  }
+  },
+  "editorial_status": "Draft; professional maritime subject-matter review required."
 }
