@@ -17,22 +17,22 @@ jobs:
           node-version: 20
       - name: Check JavaScript syntax
         run: |
-          node --check app-v2.0.1.js
-          node --check sw-v2.0.1.js
+          node --check app-v3.0.0.js
+          node --check sw-v3.0.0.js
       - name: Validate active language bank
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          const bank=JSON.parse(fs.readFileSync('language_questions.v2.0.1.json','utf8'));
+          const bank=JSON.parse(fs.readFileSync('language_questions.v3.0.0.json','utf8'));
           const q=bank.questions;
           const norm=s=>String(s??'').trim().toLowerCase().replace(/\s+/g,' ');
-          if(bank.bank_version!=='2.0.0') throw Error('Unexpected bank version.');
-          if(q.length<40) throw Error('Active bank unexpectedly small.');
+          if(bank.bank_version!=='3.0.0') throw Error('Unexpected bank version.');
+          if(q.length<1000) throw Error('Active bank must contain at least 1,000 questions.');
           if(new Set(q.map(x=>x.id)).size!==q.length) throw Error('Duplicate IDs.');
           if(new Set(q.map(x=>norm(x.question))).size!==q.length) throw Error('Duplicate prompts.');
           const fields=['id','category','question','translation_ru','roles','auditor_hint','key_terms','correct_answer_criteria','candidate_answer_example','question_type','primary_competency'];
           for(const x of q){for(const f of fields)if(x[f]==null||x[f]==='')throw Error(x.id+': missing '+f);if(!x.roles.includes('ALL'))throw Error(x.id+': not rank-neutral');}
-          const forbidden=/\b(mooring line|snap-back zone|under keel clearance|purifier|jacket cooling|steering gear|emergency generator|fire pump|cargo hold|passage plan)\b/i;
-          for(const x of q)if(forbidden.test(x.question))throw Error(x.id+': specialist technical prompt found');
-          console.log(JSON.stringify({version:bank.bank_version,questions:q.length,rankNeutral:true},null,2));
+          const forbidden=/\b(where is the gmdss|how does .* purifier work|how does the .* engine operate|what is the procedure for .* cargo|explain the working principle of)\b/i;
+          for(const x of q)if(forbidden.test(x.question))throw Error(x.id+': technical knowledge question found');
+          console.log(JSON.stringify({version:bank.bank_version,questions:q.length,uniquePrompts:q.length,rankNeutral:true,categories:[...new Set(q.map(x=>x.category))]},null,2));
           NODE

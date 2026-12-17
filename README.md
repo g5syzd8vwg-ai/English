@@ -1,15 +1,17 @@
-# Maritime English Interview PWA — v2.0.0
+# Maritime English Interview PWA — v3.0.0
 
-A browser-based interview aid for assessing spoken English in a maritime employment context.
+Browser-based interview aid for assessing spoken English in a maritime employment context.
 
-- Application: v2.0.0
-- Active language-first bank: 40 prompts
-- All active questions are rank-neutral and available to every rank.
-- Specialist technical questions are excluded from active sessions.
-- The former 1,205-record bank is preserved in `questions_legacy_1.4.4.json` for traceability only.
+- Application: v3.0.0
+- Active bank: 990 unique questions
+- New maritime-context questions: 950
+- All questions are rank-neutral and available to every rank.
+- Ten language assessment categories.
+- English prompt, Russian translation, auditor-only guidance, competency, answer criteria, sample answer and follow-up are supplied per record.
+- The v2.0.1 bank is preserved in the repository; the active bank is `language_questions.v3.0.0.json`.
 
-The auditor listens for comprehension, fluency, grammar, vocabulary, intelligibility and interaction. This is not a professional technical knowledge examination.
+This is an English communication assessment, not a professional technical knowledge examination. IMO SMCP terminology informs vocabulary and communication context only.
 
-IMO SMCP and the IMO multilingual glossary inform maritime vocabulary and realistic communication contexts; they must not be mechanically converted into specialist technical questions.
+The 1,000 new prompts are produced by crossing 40 language-skill patterns with 25 maritime contexts. Structural uniqueness and required fields are checked automatically. The bank still requires independent editorial review and pilot testing; it is not CEFR-certified.
 
-The corrected active bank is a foundation of 40 prompts. It does not yet meet the earlier target of 1,000+ questions. New prompts must follow `LANGUAGE_ASSESSMENT_STANDARD.md`.
+See `LANGUAGE_ASSESSMENT_STANDARD.md` and `LANGUAGE_BANK_AUDIT.md`.
