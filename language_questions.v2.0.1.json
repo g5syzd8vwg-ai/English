@@ -1,0 +1,880 @@
+{
+  "schema_version": 2,
+  "bank_version": "2.0.0",
+  "purpose": "Assess spoken English in a maritime employment context, not professional technical knowledge.",
+  "language": {
+    "question": "en",
+    "translation": "ru"
+  },
+  "question_count": 40,
+  "categories": [
+    {
+      "id": "PERSONAL",
+      "name": "Personal Background"
+    },
+    {
+      "id": "EXPERIENCE",
+      "name": "Work Experience"
+    },
+    {
+      "id": "COMMUNICATION",
+      "name": "Workplace Communication"
+    },
+    {
+      "id": "TEAMWORK",
+      "name": "Teamwork"
+    },
+    {
+      "id": "SITUATIONAL",
+      "name": "Situational Communication"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION",
+      "name": "Safety Communication"
+    }
+  ],
+  "roles": [
+    {
+      "id": "ALL",
+      "name": "All ranks"
+    },
+    {
+      "id": "MASTER",
+      "name": "Master"
+    },
+    {
+      "id": "CHIEF_OFFICER",
+      "name": "Chief Officer"
+    },
+    {
+      "id": "OOW",
+      "name": "OOW"
+    },
+    {
+      "id": "CHIEF_ENGINEER",
+      "name": "Chief Engineer"
+    },
+    {
+      "id": "SECOND_ENGINEER",
+      "name": "Second Engineer"
+    },
+    {
+      "id": "ENGINE_OFFICER",
+      "name": "Engine Officer"
+    },
+    {
+      "id": "RATING",
+      "name": "Rating"
+    }
+  ],
+  "assessment_focus": [
+    "Comprehension",
+    "Fluency",
+    "Grammar",
+    "Vocabulary",
+    "Intelligibility",
+    "Interaction and clarification"
+  ],
+  "questions": [
+    {
+      "id": "PERSONAL-001",
+      "category": "PERSONAL",
+      "question": "Where are you from?",
+      "translation_ru": "Откуда вы родом?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "hometown; background",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "A direct, understandable answer with a place name.",
+      "candidate_answer_example": "I am from Odesa, in the south of Ukraine.",
+      "short_answer_examples": "I am from Odesa, in the south of Ukraine.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "PERSONAL-002",
+      "category": "PERSONAL",
+      "question": "How long have you been working at sea?",
+      "translation_ru": "Как долго вы работаете в море?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "sea service; experience",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "A clear duration using an appropriate tense.",
+      "candidate_answer_example": "I have been working at sea for about twelve years.",
+      "short_answer_examples": "I have been working at sea for about twelve years.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "PERSONAL-003",
+      "category": "PERSONAL",
+      "question": "What made you choose a career at sea?",
+      "translation_ru": "Почему вы выбрали морскую профессию?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "career; motivation",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "A relevant reason explained in connected sentences.",
+      "candidate_answer_example": "I chose this career because I enjoy travelling and working with different people.",
+      "short_answer_examples": "I chose this career because I enjoy travelling and working with different people.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "PERSONAL-004",
+      "category": "PERSONAL",
+      "question": "How would you describe yourself?",
+      "translation_ru": "Как бы вы описали себя?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "personality; strengths",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "A concise self-description with relevant vocabulary.",
+      "candidate_answer_example": "I would describe myself as calm, reliable and willing to learn.",
+      "short_answer_examples": "I would describe myself as calm, reliable and willing to learn.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "PERSONAL-005",
+      "category": "PERSONAL",
+      "question": "What do you enjoy doing in your free time?",
+      "translation_ru": "Чем вы любите заниматься в свободное время?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "free time; hobbies",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Natural description of interests and frequency.",
+      "candidate_answer_example": "I usually go swimming and read when I have free time.",
+      "short_answer_examples": "I usually go swimming and read when I have free time.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "PERSONAL-006",
+      "category": "PERSONAL",
+      "question": "What are your main strengths?",
+      "translation_ru": "Каковы ваши основные сильные стороны?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "strengths; organised",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "One or two strengths explained clearly.",
+      "candidate_answer_example": "I am organised and I communicate clearly, especially when work becomes busy.",
+      "short_answer_examples": "I am organised and I communicate clearly, especially when work becomes busy.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "PERSONAL-007",
+      "category": "PERSONAL",
+      "question": "What would you like to improve about yourself?",
+      "translation_ru": "Что вы хотели бы в себе улучшить?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "improve; develop",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "A realistic development area, expressed clearly.",
+      "candidate_answer_example": "I would like to become more confident when speaking to a large group.",
+      "short_answer_examples": "I would like to become more confident when speaking to a large group.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "PERSONAL-008",
+      "category": "PERSONAL",
+      "question": "What are your plans for the next few years?",
+      "translation_ru": "Каковы ваши планы на ближайшие несколько лет?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "plans; future",
+      "level": "Basic",
+      "question_type": "General Conversation",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "A coherent description of future intentions.",
+      "candidate_answer_example": "I plan to gain more experience and continue improving my English.",
+      "short_answer_examples": "I plan to gain more experience and continue improving my English.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-009",
+      "category": "EXPERIENCE",
+      "question": "Can you describe your last vessel?",
+      "translation_ru": "Можете описать ваше последнее судно?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "describe; vessel; type",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "A general description using connected sentences; no technical facts required.",
+      "candidate_answer_example": "My last vessel was a large container ship trading between Europe and Asia.",
+      "short_answer_examples": "My last vessel was a large container ship trading between Europe and Asia.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-010",
+      "category": "EXPERIENCE",
+      "question": "What did a typical working day look like for you?",
+      "translation_ru": "Как обычно проходил ваш рабочий день?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "typical day; routine",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "A clear sequence using appropriate past or present tenses.",
+      "candidate_answer_example": "My day usually started with a handover. Then I checked the work plan and coordinated tasks with the team.",
+      "short_answer_examples": "My day usually started with a handover. Then I checked the work plan and coordinated tasks with the team.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-011",
+      "category": "EXPERIENCE",
+      "question": "What was the most interesting part of your last contract?",
+      "translation_ru": "Что было самым интересным в вашем последнем контракте?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "interesting; experience",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "A relevant event explained in the past tense.",
+      "candidate_answer_example": "The most interesting part was working with an international team during a long voyage.",
+      "short_answer_examples": "The most interesting part was working with an international team during a long voyage.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-012",
+      "category": "EXPERIENCE",
+      "question": "What was the most challenging part of your last contract?",
+      "translation_ru": "Что было самым сложным в вашем последнем контракте?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "challenging; manage",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "A challenge described clearly, with a personal response.",
+      "candidate_answer_example": "The biggest challenge was adapting to a new team and a demanding schedule.",
+      "short_answer_examples": "The biggest challenge was adapting to a new team and a demanding schedule.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-013",
+      "category": "EXPERIENCE",
+      "question": "What did you learn from your last contract?",
+      "translation_ru": "Чему вы научились во время последнего контракта?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "learn; experience",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "A specific lesson expressed in clear language.",
+      "candidate_answer_example": "I learned to communicate earlier when I noticed a problem.",
+      "short_answer_examples": "I learned to communicate earlier when I noticed a problem.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-014",
+      "category": "EXPERIENCE",
+      "question": "Can you tell me about a mistake you made at work and what you learned?",
+      "translation_ru": "Расскажите об ошибке на работе и о том, чему вы научились.",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "mistake; lesson",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "An understandable example focused on learning and responsibility.",
+      "candidate_answer_example": "I once misunderstood an instruction. I asked for clarification and learned to repeat important details back.",
+      "short_answer_examples": "I once misunderstood an instruction. I asked for clarification and learned to repeat important details back.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-015",
+      "category": "EXPERIENCE",
+      "question": "Can you describe a time when you had to learn something quickly?",
+      "translation_ru": "Расскажите о случае, когда вам пришлось быстро чему-то научиться.",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "learn quickly; adapt",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "A past example with a clear personal action.",
+      "candidate_answer_example": "I asked questions, practised the new routine and became confident within a few days.",
+      "short_answer_examples": "I asked questions, practised the new routine and became confident within a few days.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "EXPERIENCE-016",
+      "category": "EXPERIENCE",
+      "question": "Which part of your work requires the most communication?",
+      "translation_ru": "Какая часть вашей работы требует больше всего общения?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "handover; coordinate",
+      "level": "Intermediate",
+      "question_type": "Experience and Competency",
+      "primary_competency": "Narrative fluency",
+      "correct_answer_criteria": "A clear explanation of a work situation and communication purpose.",
+      "candidate_answer_example": "Handover and coordination require the most communication because everyone needs the same information.",
+      "short_answer_examples": "Handover and coordination require the most communication because everyone needs the same information.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-017",
+      "category": "COMMUNICATION",
+      "question": "How do you make sure that you have understood an instruction correctly?",
+      "translation_ru": "Как вы убеждаетесь, что правильно поняли инструкцию?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "confirm; repeat; clarify",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "Explains a clear confirmation or clarification technique.",
+      "candidate_answer_example": "I repeat the important points in my own words and ask the speaker to confirm them.",
+      "short_answer_examples": "I repeat the important points in my own words and ask the speaker to confirm them.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-018",
+      "category": "COMMUNICATION",
+      "question": "What do you say when you do not understand someone?",
+      "translation_ru": "Что вы говорите, если не понимаете собеседника?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "clarify; repeat",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "Uses a polite, natural request for repetition or clarification.",
+      "candidate_answer_example": "Could you please repeat that more slowly? I did not understand the last part.",
+      "short_answer_examples": "Could you please repeat that more slowly? I did not understand the last part.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-019",
+      "category": "COMMUNICATION",
+      "question": "How would you explain a problem to a colleague over the phone?",
+      "translation_ru": "Как бы вы объяснили проблему коллеге по телефону?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "describe; explain",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "A logical explanation with relevant details.",
+      "candidate_answer_example": "I would explain what happened, where it happened and what information I need.",
+      "short_answer_examples": "I would explain what happened, where it happened and what information I need.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-020",
+      "category": "COMMUNICATION",
+      "question": "How do you give a clear handover to another person?",
+      "translation_ru": "Как вы передаёте дела другому человеку?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "handover; update",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "A logical sequence and concise, relevant information.",
+      "candidate_answer_example": "I explain the current situation, completed work and outstanding tasks.",
+      "short_answer_examples": "I explain the current situation, completed work and outstanding tasks.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-021",
+      "category": "COMMUNICATION",
+      "question": "How would you politely disagree with a colleague?",
+      "translation_ru": "Как бы вы вежливо не согласились с коллегой?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "disagree; respectfully",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "Respectful language and a reason without confrontation.",
+      "candidate_answer_example": "I understand your point, but I see it differently because we may be missing some information.",
+      "short_answer_examples": "I understand your point, but I see it differently because we may be missing some information.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-022",
+      "category": "COMMUNICATION",
+      "question": "How do you ask someone to speak more slowly?",
+      "translation_ru": "Как попросить собеседника говорить медленнее?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "slowly; please",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "A natural and polite phrase.",
+      "candidate_answer_example": "Could you speak a little more slowly, please?",
+      "short_answer_examples": "Could you speak a little more slowly, please?",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-023",
+      "category": "COMMUNICATION",
+      "question": "How would you describe the location of something to a colleague?",
+      "translation_ru": "Как бы вы объяснили коллеге, где что-либо находится?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "location; direction",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "Understandable location and direction expressions.",
+      "candidate_answer_example": "It is near the main entrance, opposite the office.",
+      "short_answer_examples": "It is near the main entrance, opposite the office.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "COMMUNICATION-024",
+      "category": "COMMUNICATION",
+      "question": "How do you check that everyone has received an important message?",
+      "translation_ru": "Как убедиться, что все получили важное сообщение?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "acknowledge; confirm",
+      "level": "Intermediate",
+      "question_type": "General Conversation",
+      "primary_competency": "Clarifying and conveying information",
+      "correct_answer_criteria": "An appropriate confirmation approach.",
+      "candidate_answer_example": "I ask each person to acknowledge the message and clarify anything that is unclear.",
+      "short_answer_examples": "I ask each person to acknowledge the message and clarify anything that is unclear.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-025",
+      "category": "TEAMWORK",
+      "question": "What makes a good team?",
+      "translation_ru": "Что делает команду хорошей?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "teamwork; trust",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "Interpersonal communication",
+      "correct_answer_criteria": "Relevant qualities with a brief explanation.",
+      "candidate_answer_example": "A good team communicates openly, respects each other and works towards the same goal.",
+      "short_answer_examples": "A good team communicates openly, respects each other and works towards the same goal.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-026",
+      "category": "TEAMWORK",
+      "question": "How do you work with people from different countries?",
+      "translation_ru": "Как вы работаете с людьми из разных стран?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "different cultures; respect",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "Interpersonal communication",
+      "correct_answer_criteria": "Respectful communication and adaptation.",
+      "candidate_answer_example": "I speak clearly, avoid slang and make sure everyone can ask questions.",
+      "short_answer_examples": "I speak clearly, avoid slang and make sure everyone can ask questions.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-027",
+      "category": "TEAMWORK",
+      "question": "Can you describe a time when you helped a colleague?",
+      "translation_ru": "Расскажите о случае, когда вы помогли коллеге.",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "help; support",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "Interpersonal communication",
+      "correct_answer_criteria": "A relevant personal example and clear actions.",
+      "candidate_answer_example": "I explained the routine to a new colleague and worked alongside him until he felt confident.",
+      "short_answer_examples": "I explained the routine to a new colleague and worked alongside him until he felt confident.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-028",
+      "category": "TEAMWORK",
+      "question": "How do you deal with a disagreement within a team?",
+      "translation_ru": "Как вы решаете разногласия внутри команды?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "disagreement; listen",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "Interpersonal communication",
+      "correct_answer_criteria": "Listening, respectful discussion and a workable solution.",
+      "candidate_answer_example": "I listen to both sides, explain my view calmly and look for a practical solution.",
+      "short_answer_examples": "I listen to both sides, explain my view calmly and look for a practical solution.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-029",
+      "category": "TEAMWORK",
+      "question": "How do you support a new member of the crew?",
+      "translation_ru": "Как вы помогаете новому члену экипажа?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "welcome; explain",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "Interpersonal communication",
+      "correct_answer_criteria": "Clear communication and support.",
+      "candidate_answer_example": "I introduce the person to the team, explain the daily routine and encourage questions.",
+      "short_answer_examples": "I introduce the person to the team, explain the daily routine and encourage questions.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "TEAMWORK-030",
+      "category": "TEAMWORK",
+      "question": "How do you give constructive feedback?",
+      "translation_ru": "Как вы даёте конструктивную обратную связь?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "feedback; improve",
+      "level": "Intermediate",
+      "question_type": "Teamwork and Interaction",
+      "primary_competency": "Interpersonal communication",
+      "correct_answer_criteria": "Respectful, specific and constructive language.",
+      "candidate_answer_example": "I describe what I noticed, explain why it matters and suggest an improvement.",
+      "short_answer_examples": "I describe what I noticed, explain why it matters and suggest an improvement.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-031",
+      "category": "SITUATIONAL",
+      "question": "What would you do if you received two instructions that seemed to conflict?",
+      "translation_ru": "Что бы вы сделали, если получили две противоречащие друг другу инструкции?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "conflict; clarify",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Clear language for identifying and resolving a misunderstanding.",
+      "candidate_answer_example": "I would explain that the instructions seem different, ask for clarification and confirm what I should follow.",
+      "short_answer_examples": "I would explain that the instructions seem different, ask for clarification and confirm what I should follow.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-032",
+      "category": "SITUATIONAL",
+      "question": "How would you respond if you were asked a question and did not know the answer?",
+      "translation_ru": "Как бы вы ответили, если вам задали вопрос, на который вы не знаете ответа?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "honest; confirm",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "States uncertainty honestly and explains the next communication step.",
+      "candidate_answer_example": "I am not sure about that. Let me check the information and get back to you.",
+      "short_answer_examples": "I am not sure about that. Let me check the information and get back to you.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-033",
+      "category": "SITUATIONAL",
+      "question": "What would you say if you needed more time to complete a task?",
+      "translation_ru": "Что бы вы сказали, если вам нужно больше времени для выполнения задачи?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "more time; explain",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Communicates the need and next update clearly.",
+      "candidate_answer_example": "I need a little more time to complete this properly. I will update you shortly.",
+      "short_answer_examples": "I need a little more time to complete this properly. I will update you shortly.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-034",
+      "category": "SITUATIONAL",
+      "question": "How would you explain an unexpected change to your team?",
+      "translation_ru": "Как бы вы объяснили команде неожиданное изменение?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "change; update",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Calm, logical explanation and check for understanding.",
+      "candidate_answer_example": "I would explain what has changed, what is known and what everyone needs to know next.",
+      "short_answer_examples": "I would explain what has changed, what is known and what everyone needs to know next.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-035",
+      "category": "SITUATIONAL",
+      "question": "What would you say if you noticed that someone had misunderstood you?",
+      "translation_ru": "Что бы вы сказали, если заметили, что кто-то вас неправильно понял?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "misunderstanding; rephrase",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Recognises misunderstanding and rephrases without blame.",
+      "candidate_answer_example": "Let me explain that in a different way. What I mean is that we should check the information first.",
+      "short_answer_examples": "Let me explain that in a different way. What I mean is that we should check the information first.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SITUATIONAL-036",
+      "category": "SITUATIONAL",
+      "question": "How would you ask for help when you are under pressure?",
+      "translation_ru": "Как бы вы попросили о помощи, если испытываете сильную нагрузку?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "ask for help; priority",
+      "level": "Intermediate",
+      "question_type": "Situational Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Direct, polite request with an understandable explanation.",
+      "candidate_answer_example": "I have several tasks to complete. Could you help me decide what needs attention first?",
+      "short_answer_examples": "I have several tasks to complete. Could you help me decide what needs attention first?",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-037",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "How would you raise a concern about something you believe may be unsafe?",
+      "translation_ru": "Как бы вы сообщили о том, что считаете потенциально небезопасным?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "concern; report",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Clear reporting of observations and concern; not a technical procedure test.",
+      "candidate_answer_example": "I would explain what I observed, where it happened and why I am concerned.",
+      "short_answer_examples": "I would explain what I observed, where it happened and why I am concerned.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-038",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "What words would you use to warn someone about a possible danger?",
+      "translation_ru": "Какие слова вы использовали бы, чтобы предупредить человека о возможной опасности?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "warning; danger",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Direct, unambiguous warning language.",
+      "candidate_answer_example": "Stop, please. There may be a danger ahead. Keep clear until we have checked it.",
+      "short_answer_examples": "Stop, please. There may be a danger ahead. Keep clear until we have checked it.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-039",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "How would you explain an incident to someone who was not present?",
+      "translation_ru": "Как бы вы объяснили происшествие человеку, который при нём не присутствовал?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "incident; sequence",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Factual sequence; distinguish observation from assumption.",
+      "candidate_answer_example": "I would explain when and where it happened, what I saw and what happened afterwards.",
+      "short_answer_examples": "I would explain when and where it happened, what I saw and what happened afterwards.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    },
+    {
+      "id": "SAFETY_COMMUNICATION-040",
+      "category": "SAFETY_COMMUNICATION",
+      "question": "How would you report that a person needs assistance?",
+      "translation_ru": "Как сообщить, что человеку требуется помощь?",
+      "roles": [
+        "ALL"
+      ],
+      "auditor_hint": "Assess spoken English only: comprehension, fluency, grammar, vocabulary and clear expression. Do not judge specialist technical knowledge.",
+      "key_terms": "assistance; location",
+      "level": "Intermediate",
+      "question_type": "Safety Communication",
+      "primary_competency": "Spoken English",
+      "correct_answer_criteria": "Communicates need, location and known facts clearly.",
+      "candidate_answer_example": "A person needs assistance near the entrance. Please send someone to check the situation.",
+      "short_answer_examples": "A person needs assistance near the entrance. Please send someone to check the situation.",
+      "follow_up": "Can you give me an example?",
+      "source_basis": "Language-first maritime employment interview; SMCP informs vocabulary and context only.",
+      "technical_validation_status": "not_applicable_language_assessment"
+    }
+  ]
+}
