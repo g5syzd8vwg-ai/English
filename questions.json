@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "bank_version": "1.4.3",
+  "bank_version": "1.4.4",
   "language": {
     "question": "en",
     "translation": "ru"
@@ -1837,19 +1837,19 @@
     {
       "id": "CONTRACTS-0018",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's trading area during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «район эксплуатации судна» во время этого контракта?",
+      "question": "In which trading areas did the vessel operate during your last contract?",
+      "translation_ru": "В каких районах эксплуатации работало судно во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's trading area; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's trading area, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «район эксплуатации судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's trading area, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «район эксплуатации судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -1999,19 +1999,19 @@
     {
       "id": "CONTRACTS-0027",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's cargo profile during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «характер перевозимых судном грузов» во время этого контракта?",
+      "question": "What types of cargo did the vessel carry during your last contract?",
+      "translation_ru": "Какие типы грузов перевозило судно во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's cargo profile; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's cargo profile, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «характер перевозимых судном грузов»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's cargo profile, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «характер перевозимых судном грузов»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2125,19 +2125,19 @@
     {
       "id": "CONTRACTS-0034",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's propulsion arrangement during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «тип пропульсивной установки судна» во время этого контракта?",
+      "question": "What type of propulsion system did the vessel have during your last contract?",
+      "translation_ru": "Какая пропульсивная установка была на судне во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's propulsion arrangement; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's propulsion arrangement, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «тип пропульсивной установки судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's propulsion arrangement, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «тип пропульсивной установки судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2233,19 +2233,19 @@
     {
       "id": "CONTRACTS-0040",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's principal dimensions during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «главные размерения судна» во время этого контракта?",
+      "question": "What were the vessel's principal dimensions during your last contract?",
+      "translation_ru": "Каковы были главные размерения судна во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's principal dimensions; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's principal dimensions, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «главные размерения судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's principal dimensions, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «главные размерения судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2341,19 +2341,19 @@
     {
       "id": "CONTRACTS-0046",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's navigation equipment during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «навигационное оборудование судна» во время этого контракта?",
+      "question": "What navigation equipment was fitted on the vessel during your last contract?",
+      "translation_ru": "Каким навигационным оборудованием было оснащено судно во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's navigation equipment; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's navigation equipment, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «навигационное оборудование судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's navigation equipment, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «навигационное оборудование судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2449,19 +2449,19 @@
     {
       "id": "CONTRACTS-0052",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's cargo-handling equipment during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «грузовое оборудование судна» во время этого контракта?",
+      "question": "What cargo-handling equipment did the vessel have during your last contract?",
+      "translation_ru": "Каким грузовым оборудованием было оснащено судно во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's cargo-handling equipment; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's cargo-handling equipment, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «грузовое оборудование судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's cargo-handling equipment, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «грузовое оборудование судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2557,19 +2557,19 @@
     {
       "id": "CONTRACTS-0058",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's mooring arrangement during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «швартовное устройство судна» во время этого контракта?",
+      "question": "What mooring arrangements did the vessel have during your last contract?",
+      "translation_ru": "Каким швартовным устройством было оборудовано судно во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's mooring arrangement; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's mooring arrangement, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «швартовное устройство судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's mooring arrangement, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «швартовное устройство судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2665,19 +2665,19 @@
     {
       "id": "CONTRACTS-0064",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for the vessel's planned maintenance system during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «система планового технического обслуживания судна» во время этого контракта?",
+      "question": "Which planned maintenance system did the vessel use during your last contract?",
+      "translation_ru": "Какую систему планового технического обслуживания использовали на судне во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "the vessel's planned maintenance system; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the vessel's planned maintenance system, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «система планового технического обслуживания судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to the vessel's planned maintenance system, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «система планового технического обслуживания судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2773,19 +2773,19 @@
     {
       "id": "CONTRACTS-0070",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a major repair during the contract during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «крупный ремонт во время контракта» во время этого контракта?",
+      "question": "What was your role during a major repair on your last contract?",
+      "translation_ru": "Какова была ваша роль при проведении крупного ремонта во время вашего последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a major repair during the contract; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a major repair during the contract, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «крупный ремонт во время контракта»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a major repair during the contract, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «крупный ремонт во время контракта»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2881,19 +2881,19 @@
     {
       "id": "CONTRACTS-0076",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a port State control inspection during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «инспекция портового государства» во время этого контракта?",
+      "question": "What was your role during a Port State Control inspection on your last contract?",
+      "translation_ru": "Какова была ваша роль во время инспекции Port State Control в последнем контракте?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a port State control inspection; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a port State control inspection, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «инспекция портового государства»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a port State control inspection, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «инспекция портового государства»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -2989,19 +2989,19 @@
     {
       "id": "CONTRACTS-0082",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a flag State inspection during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «инспекция государства флага» во время этого контракта?",
+      "question": "What was your role during a Flag State inspection on your last contract?",
+      "translation_ru": "Какова была ваша роль во время инспекции государства флага в последнем контракте?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a flag State inspection; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a flag State inspection, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «инспекция государства флага»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a flag State inspection, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «инспекция государства флага»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3115,19 +3115,19 @@
     {
       "id": "CONTRACTS-0089",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a classification society survey during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «освидетельствование классификационного общества» во время этого контракта?",
+      "question": "What was your role during a classification society survey on your last contract?",
+      "translation_ru": "Какова была ваша роль во время освидетельствования классификационным обществом в последнем контракте?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a classification society survey; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a classification society survey, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «освидетельствование классификационного общества»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a classification society survey, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «освидетельствование классификационного общества»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3223,19 +3223,19 @@
     {
       "id": "CONTRACTS-0095",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a dry-docking period during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «период докования» во время этого контракта?",
+      "question": "What was your role during the vessel's dry-docking on your last contract?",
+      "translation_ru": "Какова была ваша роль во время докования судна в последнем контракте?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a dry-docking period; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a dry-docking period, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «период докования»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a dry-docking period, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «период докования»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3331,19 +3331,19 @@
     {
       "id": "CONTRACTS-0101",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a cargo operation in adverse weather during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «грузовые операции при неблагоприятной погоде» во время этого контракта?",
+      "question": "What was your role in cargo operations conducted in adverse weather on your last contract?",
+      "translation_ru": "Какова была ваша роль при проведении грузовых операций в неблагоприятных погодных условиях в последнем контракте?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a cargo operation in adverse weather; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a cargo operation in adverse weather, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «грузовые операции при неблагоприятной погоде»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a cargo operation in adverse weather, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «грузовые операции при неблагоприятной погоде»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3439,19 +3439,19 @@
     {
       "id": "CONTRACTS-0107",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a voyage through a restricted area during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «переход через район с ограничениями» во время этого контракта?",
+      "question": "What was your role during a voyage through a restricted area on your last contract?",
+      "translation_ru": "Какова была ваша роль при проходе через район с ограничениями во время последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a voyage through a restricted area; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a voyage through a restricted area, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «переход через район с ограничениями»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a voyage through a restricted area, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «переход через район с ограничениями»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3547,19 +3547,19 @@
     {
       "id": "CONTRACTS-0113",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a machinery breakdown at sea during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «отказ механизма в море» во время этого контракта?",
+      "question": "What was your role when machinery broke down at sea on your last contract?",
+      "translation_ru": "Какова была ваша роль при отказе механизма в море во время последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a machinery breakdown at sea; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a machinery breakdown at sea, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «отказ механизма в море»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a machinery breakdown at sea, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «отказ механизма в море»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3655,19 +3655,19 @@
     {
       "id": "CONTRACTS-0119",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a serious near miss on board during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «серьёзное потенциально опасное происшествие на борту» во время этого контракта?",
+      "question": "What was your role in dealing with a serious near miss on board during your last contract?",
+      "translation_ru": "Какова была ваша роль при разборе серьёзного потенциально опасного происшествия на борту во время последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a serious near miss on board; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a serious near miss on board, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «серьёзное потенциально опасное происшествие на борту»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a serious near miss on board, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «серьёзное потенциально опасное происшествие на борту»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3763,19 +3763,19 @@
     {
       "id": "CONTRACTS-0125",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a crew change in a remote port during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «смена экипажа в удалённом порту» во время этого контракта?",
+      "question": "What was your role during a crew change in a remote port on your last contract?",
+      "translation_ru": "Какова была ваша роль при смене экипажа в удалённом порту во время последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a crew change in a remote port; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a crew change in a remote port, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «смена экипажа в удалённом порту»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a crew change in a remote port, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «смена экипажа в удалённом порту»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3871,19 +3871,19 @@
     {
       "id": "CONTRACTS-0131",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a change of vessel manager during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «смена управляющей компании судна» во время этого контракта?",
+      "question": "Were you involved in a change of vessel manager during your last contract? If so, what was your role?",
+      "translation_ru": "Происходила ли смена управляющей компании судна во время вашего последнего контракта? Если да, какова была ваша роль?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a change of vessel manager; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a change of vessel manager, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «смена управляющей компании судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a change of vessel manager, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «смена управляющей компании судна»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -3979,19 +3979,19 @@
     {
       "id": "CONTRACTS-0137",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for an emergency drill observed by an inspector during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «аварийная тренировка под наблюдением инспектора» во время этого контракта?",
+      "question": "What was your role during an emergency drill observed by an inspector on your last contract?",
+      "translation_ru": "Какова была ваша роль во время аварийной тренировки, которую наблюдал инспектор, в последнем контракте?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "an emergency drill observed by an inspector; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to an emergency drill observed by an inspector, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «аварийная тренировка под наблюдением инспектора»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to an emergency drill observed by an inspector, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «аварийная тренировка под наблюдением инспектора»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -4087,19 +4087,19 @@
     {
       "id": "CONTRACTS-0143",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a cargo claim raised by a charterer during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «претензия фрахтователя по грузу» во время этого контракта?",
+      "question": "What was your role in handling a cargo claim from a charterer on your last contract?",
+      "translation_ru": "Какова была ваша роль при рассмотрении претензии фрахтователя по грузу во время последнего контракта?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a cargo claim raised by a charterer; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a cargo claim raised by a charterer, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «претензия фрахтователя по грузу»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a cargo claim raised by a charterer, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «претензия фрахтователя по грузу»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -4195,19 +4195,19 @@
     {
       "id": "CONTRACTS-0149",
       "category": "CONTRACTS",
-      "question": "What was your responsibility for a deficiency recorded during an audit during that contract?",
-      "translation_ru": "За что вы отвечали в отношении «несоответствие, выявленное во время аудита» во время этого контракта?",
+      "question": "What was your role in correcting a deficiency identified during an audit on your last contract?",
+      "translation_ru": "Какова была ваша роль в устранении несоответствия, выявленного во время аудита в последнем контракте?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Verify the candidate's actual sea-service experience. Distinguish personal responsibility from the actions of the Master, Chief Officer, Chief Engineer or shore management.",
       "key_terms": "a deficiency recorded during an audit; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a deficiency recorded during an audit, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
+      "short_answer_examples": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
       "level": "Basic",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «несоответствие, выявленное во время аудита»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
-      "candidate_answer_example": "In relation to a deficiency recorded during an audit, i was responsible for my assigned duties, followed the vessel's procedures and reported any issue to the responsible officer.",
-      "correct_answer_ru": "По вопросу «несоответствие, выявленное во время аудита»: The candidate should distinguish personal duties from the duties of other ranks and give a specific example from sea service.",
+      "correct_answer_criteria": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
+      "candidate_answer_example": "On my last contract, I carried out my assigned duties and supported the operation in accordance with the vessel's procedures.",
+      "correct_answer_ru": "Кандидат должен чётко описать собственную роль и обязанности, не приписывая себе полномочия других должностных лиц. Ответ должен соответствовать его должности и реальному опыту.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -5131,8 +5131,8 @@
     {
       "id": "SHIP-0024",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the main engine installation?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «установка главного двигателя»?",
+      "question": "What safety precautions should you take when working on the main engine?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе с главным двигателем?",
       "roles": [
         "ALL",
         "MASTER",
@@ -5145,12 +5145,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the main engine installation; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the main engine installation, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «установка главного двигателя»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the main engine installation, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «установка главного двигателя»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -5281,8 +5281,8 @@
     {
       "id": "SHIP-0030",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the auxiliary engine room arrangement?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «компоновка вспомогательного машинного отделения»?",
+      "question": "What safety precautions should you take when working in the auxiliary engine room?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе во вспомогательном машинном отделении?",
       "roles": [
         "ALL",
         "MASTER",
@@ -5295,12 +5295,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the auxiliary engine room arrangement; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the auxiliary engine room arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «компоновка вспомогательного машинного отделения»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the auxiliary engine room arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «компоновка вспомогательного машинного отделения»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -5431,8 +5431,8 @@
     {
       "id": "SHIP-0036",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the bridge console?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «консоль ходового мостика»?",
+      "question": "What safety precautions should you take when working at the bridge console?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе за пультом ходового мостика?",
       "roles": [
         "ALL",
         "MASTER",
@@ -5445,12 +5445,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the bridge console; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the bridge console, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «консоль ходового мостика»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the bridge console, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «консоль ходового мостика»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -5581,8 +5581,8 @@
     {
       "id": "SHIP-0042",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the steering gear compartment?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «румпельное отделение»?",
+      "question": "What safety precautions should you take when working in the steering gear compartment?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе в румпельном отделении?",
       "roles": [
         "ALL",
         "MASTER",
@@ -5595,12 +5595,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the steering gear compartment; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the steering gear compartment, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «румпельное отделение»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the steering gear compartment, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «румпельное отделение»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -5731,8 +5731,8 @@
     {
       "id": "SHIP-0048",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the emergency generator room?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «помещение аварийного генератора»?",
+      "question": "What safety precautions should you take when working in the emergency generator room?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе в помещении аварийного генератора?",
       "roles": [
         "ALL",
         "MASTER",
@@ -5745,12 +5745,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the emergency generator room; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the emergency generator room, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «помещение аварийного генератора»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the emergency generator room, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «помещение аварийного генератора»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -5881,8 +5881,8 @@
     {
       "id": "SHIP-0054",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the fire main system?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «система пожарной магистрали»?",
+      "question": "What safety precautions should you take when working on the fire main system?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе с пожарной магистралью?",
       "roles": [
         "ALL",
         "MASTER",
@@ -5895,12 +5895,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the fire main system; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the fire main system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «система пожарной магистрали»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the fire main system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «система пожарной магистрали»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -6031,8 +6031,8 @@
     {
       "id": "SHIP-0060",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the fixed fire-extinguishing system?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «стационарная система пожаротушения»?",
+      "question": "What safety precautions should you take when working on the fixed fire-extinguishing system?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе со стационарной системой пожаротушения?",
       "roles": [
         "ALL",
         "MASTER",
@@ -6045,12 +6045,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the fixed fire-extinguishing system; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the fixed fire-extinguishing system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «стационарная система пожаротушения»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the fixed fire-extinguishing system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «стационарная система пожаротушения»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -6181,8 +6181,8 @@
     {
       "id": "SHIP-0066",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the lifeboat and launching arrangement?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «шлюпка и устройство её спуска»?",
+      "question": "What safety precautions should you take when preparing or operating a lifeboat and its launching appliance?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при подготовке и эксплуатации шлюпки и устройства её спуска?",
       "roles": [
         "ALL",
         "MASTER",
@@ -6195,12 +6195,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the lifeboat and launching arrangement; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the lifeboat and launching arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «шлюпка и устройство её спуска»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the lifeboat and launching arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «шлюпка и устройство её спуска»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -6331,8 +6331,8 @@
     {
       "id": "SHIP-0072",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the rescue boat arrangement?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «устройство дежурной шлюпки»?",
+      "question": "What safety precautions should you take when working with the rescue boat and its launching appliance?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе с дежурной шлюпкой и устройством её спуска?",
       "roles": [
         "ALL",
         "MASTER",
@@ -6345,12 +6345,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the rescue boat arrangement; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the rescue boat arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «устройство дежурной шлюпки»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the rescue boat arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «устройство дежурной шлюпки»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -6481,8 +6481,8 @@
     {
       "id": "SHIP-0078",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the mooring deck layout?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «планировка швартовной палубы»?",
+      "question": "What safety precautions should you take when working on the mooring deck?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе на швартовной палубе?",
       "roles": [
         "ALL",
         "MASTER",
@@ -6495,12 +6495,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the mooring deck layout; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the mooring deck layout, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «планировка швартовной палубы»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the mooring deck layout, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «планировка швартовной палубы»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -6656,8 +6656,8 @@
     {
       "id": "SHIP-0085",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the cargo manifold area?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «район грузового манифольда»?",
+      "question": "What safety precautions should you take when working in the cargo manifold area?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе в районе грузового манифольда?",
       "roles": [
         "ALL",
         "MASTER",
@@ -6670,12 +6670,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the cargo manifold area; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the cargo manifold area, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «район грузового манифольда»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the cargo manifold area, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «район грузового манифольда»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -6831,8 +6831,8 @@
     {
       "id": "SHIP-0092",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the ballast water treatment system?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «система обработки балластных вод»?",
+      "question": "What safety precautions should you take when operating or maintaining the ballast water treatment system?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при эксплуатации и техническом обслуживании системы обработки балластных вод?",
       "roles": [
         "ALL",
         "MASTER",
@@ -6845,12 +6845,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the ballast water treatment system; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the ballast water treatment system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «система обработки балластных вод»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the ballast water treatment system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «система обработки балластных вод»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -6981,8 +6981,8 @@
     {
       "id": "SHIP-0098",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the sewage treatment plant?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «установка очистки сточных вод»?",
+      "question": "What safety precautions should you take when operating or maintaining the sewage treatment plant?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при эксплуатации и техническом обслуживании установки очистки сточных вод?",
       "roles": [
         "ALL",
         "MASTER",
@@ -6995,12 +6995,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the sewage treatment plant; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the sewage treatment plant, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «установка очистки сточных вод»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the sewage treatment plant, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «установка очистки сточных вод»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -7131,8 +7131,8 @@
     {
       "id": "SHIP-0104",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the oily water separator?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «сепаратор льяльных вод»?",
+      "question": "What safety precautions should you take when operating or maintaining the oily water separator?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при эксплуатации и техническом обслуживании сепаратора льяльных вод?",
       "roles": [
         "ALL",
         "MASTER",
@@ -7145,12 +7145,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the oily water separator; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the oily water separator, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «сепаратор льяльных вод»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the oily water separator, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «сепаратор льяльных вод»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -7281,8 +7281,8 @@
     {
       "id": "SHIP-0110",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the incinerator installation?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «установка инсинератора»?",
+      "question": "What safety precautions should you take when operating or maintaining the incinerator?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при эксплуатации и техническом обслуживании инсинератора?",
       "roles": [
         "ALL",
         "MASTER",
@@ -7295,12 +7295,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the incinerator installation; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the incinerator installation, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «установка инсинератора»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the incinerator installation, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «установка инсинератора»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -7431,8 +7431,8 @@
     {
       "id": "SHIP-0116",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the ventilation system for cargo spaces?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «система вентиляции грузовых помещений»?",
+      "question": "What safety precautions should you take when working on the ventilation system for cargo spaces?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе с системой вентиляции грузовых помещений?",
       "roles": [
         "ALL",
         "MASTER",
@@ -7445,12 +7445,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the ventilation system for cargo spaces; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the ventilation system for cargo spaces, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «система вентиляции грузовых помещений»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the ventilation system for cargo spaces, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «система вентиляции грузовых помещений»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -7581,8 +7581,8 @@
     {
       "id": "SHIP-0122",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the inert gas system?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «система инертного газа»?",
+      "question": "What safety precautions should you take when operating or maintaining the inert gas system?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при эксплуатации и техническом обслуживании системы инертного газа?",
       "roles": [
         "ALL",
         "MASTER",
@@ -7595,12 +7595,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the inert gas system; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the inert gas system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «система инертного газа»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the inert gas system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «система инертного газа»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -7731,8 +7731,8 @@
     {
       "id": "SHIP-0128",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the gas detection system?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «система обнаружения газа»?",
+      "question": "What safety precautions should you take when working on the gas detection system?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе с системой обнаружения газа?",
       "roles": [
         "ALL",
         "MASTER",
@@ -7745,12 +7745,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the gas detection system; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the gas detection system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «система обнаружения газа»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the gas detection system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «система обнаружения газа»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -7881,8 +7881,8 @@
     {
       "id": "SHIP-0134",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the emergency towing arrangement?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «устройство аварийной буксировки»?",
+      "question": "What safety precautions should you take when preparing or using the emergency towing arrangement?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при подготовке и использовании устройства аварийной буксировки?",
       "roles": [
         "ALL",
         "MASTER",
@@ -7895,12 +7895,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the emergency towing arrangement; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the emergency towing arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «устройство аварийной буксировки»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the emergency towing arrangement, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «устройство аварийной буксировки»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -8031,8 +8031,8 @@
     {
       "id": "SHIP-0140",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the anchor windlass?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «якорный брашпиль»?",
+      "question": "What safety precautions should you take when operating or maintaining the anchor windlass?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при эксплуатации и техническом обслуживании якорного брашпиля?",
       "roles": [
         "ALL",
         "MASTER",
@@ -8045,12 +8045,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the anchor windlass; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the anchor windlass, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «якорный брашпиль»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the anchor windlass, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «якорный брашпиль»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -8181,8 +8181,8 @@
     {
       "id": "SHIP-0146",
       "category": "SHIP",
-      "question": "What safety precautions apply when working on the accommodation HVAC system?",
-      "translation_ru": "Какие меры безопасности применяются при работах с «система отопления, вентиляции и кондиционирования жилых помещений»?",
+      "question": "What safety precautions should you take when working on the accommodation HVAC system?",
+      "translation_ru": "Какие меры безопасности необходимо соблюдать при работе с системой отопления, вентиляции и кондиционирования жилых помещений?",
       "roles": [
         "ALL",
         "MASTER",
@@ -8195,12 +8195,12 @@
       ],
       "auditor_hint": "Check understanding of the vessel-specific arrangement, purpose, operating limits and approved documentation. Accept differences between vessel types.",
       "key_terms": "the accommodation HVAC system; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to the accommodation HVAC system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
+      "short_answer_examples": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «система отопления, вентиляции и кондиционирования жилых помещений»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
-      "candidate_answer_example": "In relation to the accommodation HVAC system, i assess the risks, obtain the required permit, isolate the system where necessary and use the specified PPE.",
-      "correct_answer_ru": "По вопросу «система отопления, вентиляции и кондиционирования жилых помещений»: The candidate should mention task risk assessment, isolation where required, permits, PPE and the manufacturer's and SMS instructions.",
+      "correct_answer_criteria": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
+      "candidate_answer_example": "I assess the risks, follow the vessel's permit-to-work and isolation procedures where applicable, use the required PPE and follow the manufacturer's instructions and the SMS.",
+      "correct_answer_ru": "Кандидат должен назвать меры, относящиеся к конкретному оборудованию или помещению: оценку рисков, необходимые разрешения и изоляцию, СИЗ, безопасные методы работы и инструкции изготовителя/SMS. Конкретные требования зависят от судна и задачи.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -17543,19 +17543,19 @@
     {
       "id": "SAFETY-0005",
       "category": "SAFETY",
-      "question": "What is the first action when you discover a fire?",
-      "translation_ru": "Каково первое действие при обнаружении пожара?",
+      "question": "What should you do first if you discover a fire?",
+      "translation_ru": "Что следует сделать в первую очередь, если вы обнаружили пожар?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check knowledge of the vessel's emergency procedures and the candidate's assigned duties. Vessel-specific details must be confirmed.",
       "key_terms": "raise alarm; inform bridge; do not take unsafe risks",
-      "short_answer_examples": "A short action or definition.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Which section of the muster list covers this duty?",
-      "correct_answer_criteria": "При обнаружении пожара: поднять тревогу и сообщить мосту/ответственному; если безопасно — применить подходящее средство на начальной стадии; закрыть двери/вентиляцию или изолировать топливо/электричество по процедуре; выполнять muster list. Приоритет — люди и безопасная эвакуация. Для тушения кандидат должен выбрать средство по классу пожара и не использовать воду на электрооборудовании/горящих маслах.",
-      "candidate_answer_example": "I raise the alarm, inform the bridge and follow the muster list. If the fire is small and it is safe, I use the correct extinguisher. I keep an escape route and never take unnecessary risks.",
-      "correct_answer_ru": "При обнаружении пожара: поднять тревогу и сообщить мосту/ответственному; если безопасно — применить подходящее средство на начальной стадии; закрыть двери/вентиляцию или изолировать топливо/электричество по процедуре; выполнять muster list. Приоритет — люди и безопасная эвакуация. Для тушения кандидат должен выбрать средство по классу пожара и не использовать воду на электрооборудовании/горящих маслах.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример формулировки, а не обязательный текст. Кандидат может ответить иначе, если смысл и ключевые действия правильные."
     },
     {
@@ -17741,19 +17741,19 @@
     {
       "id": "SAFETY-0016",
       "category": "SAFETY",
-      "question": "What is the first action when a person falling overboard occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «падение человека за борт»?",
+      "question": "What should you do first if someone falls overboard?",
+      "translation_ru": "Что следует сделать в первую очередь, если человек упал за борт?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a person falling overboard; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a person falling overboard, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «падение человека за борт»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a person falling overboard, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «падение человека за борт»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -17939,19 +17939,19 @@
     {
       "id": "SAFETY-0027",
       "category": "SAFETY",
-      "question": "What is the first action when a fire in the engine room occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «пожар в машинном отделении»?",
+      "question": "What should you do first if a fire breaks out in the engine room?",
+      "translation_ru": "Что следует сделать в первую очередь, если в машинном отделении возник пожар?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a fire in the engine room; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a fire in the engine room, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «пожар в машинном отделении»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a fire in the engine room, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «пожар в машинном отделении»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18047,19 +18047,19 @@
     {
       "id": "SAFETY-0033",
       "category": "SAFETY",
-      "question": "What is the first action when a fire in a cargo space occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «пожар в грузовом помещении»?",
+      "question": "What should you do first if a fire breaks out in a cargo space?",
+      "translation_ru": "Что следует сделать в первую очередь, если в грузовом помещении возник пожар?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a fire in a cargo space; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a fire in a cargo space, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «пожар в грузовом помещении»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a fire in a cargo space, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «пожар в грузовом помещении»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18155,19 +18155,19 @@
     {
       "id": "SAFETY-0039",
       "category": "SAFETY",
-      "question": "What is the first action when a loss of steering occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «отказ рулевого управления»?",
+      "question": "What should you do first if the vessel loses steering?",
+      "translation_ru": "Что следует сделать в первую очередь, если судно потеряло управление рулём?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a loss of steering; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a loss of steering, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «отказ рулевого управления»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a loss of steering, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «отказ рулевого управления»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18263,19 +18263,19 @@
     {
       "id": "SAFETY-0045",
       "category": "SAFETY",
-      "question": "What is the first action when a blackout at sea occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «обесточивание судна в море»?",
+      "question": "What should you do first if there is a blackout at sea?",
+      "translation_ru": "Что следует сделать в первую очередь при полном обесточивании судна в море?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a blackout at sea; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a blackout at sea, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «обесточивание судна в море»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a blackout at sea, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «обесточивание судна в море»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18371,19 +18371,19 @@
     {
       "id": "SAFETY-0051",
       "category": "SAFETY",
-      "question": "What is the first action when an enclosed-space rescue occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «спасение из замкнутого пространства»?",
+      "question": "What should you do first if someone needs to be rescued from an enclosed space?",
+      "translation_ru": "Что следует сделать в первую очередь, если необходимо спасти человека из замкнутого пространства?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "an enclosed-space rescue; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to an enclosed-space rescue, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «спасение из замкнутого пространства»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to an enclosed-space rescue, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «спасение из замкнутого пространства»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18479,37 +18479,37 @@
     {
       "id": "SAFETY-0057",
       "category": "SAFETY",
-      "question": "What is the first action when a serious injury during maintenance occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «серьёзная травма во время технического обслуживания»?",
+      "question": "What should you do first if someone is seriously injured during maintenance work?",
+      "translation_ru": "Что следует сделать в первую очередь, если кто-либо получил серьёзную травму во время технического обслуживания?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a serious injury during maintenance; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a serious injury during maintenance, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «серьёзная травма во время технического обслуживания»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a serious injury during maintenance, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «серьёзная травма во время технического обслуживания»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
       "id": "SAFETY-0058",
       "category": "SAFETY",
-      "question": "Which immediate risks must be controlled during a serious injury during maintenance?",
-      "translation_ru": "Какие непосредственные риски необходимо контролировать при ситуации «серьёзная травма во время технического обслуживания»?",
+      "question": "Which immediate hazards should be controlled if someone is seriously injured during maintenance work?",
+      "translation_ru": "Какие непосредственные опасности необходимо устранить или контролировать, если кто-либо получил серьёзную травму во время технического обслуживания?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a serious injury during maintenance; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a serious injury during maintenance, i identify the danger to people, keep others clear, prevent escalation where safe and request the appropriate response team.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «серьёзная травма во время технического обслуживания»: The candidate should identify threats to life, escalation, secondary hazards and the need to establish a safe area.",
-      "candidate_answer_example": "In relation to a serious injury during maintenance, i identify the danger to people, keep others clear, prevent escalation where safe and request the appropriate response team.",
-      "correct_answer_ru": "По вопросу «серьёзная травма во время технического обслуживания»: The candidate should identify threats to life, escalation, secondary hazards and the need to establish a safe area.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18587,19 +18587,19 @@
     {
       "id": "SAFETY-0063",
       "category": "SAFETY",
-      "question": "What is the first action when a chemical spill on deck occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «разлив химического вещества на палубе»?",
+      "question": "What should you do first if a chemical is spilled on deck?",
+      "translation_ru": "Что следует сделать в первую очередь при разливе химического вещества на палубе?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a chemical spill on deck; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a chemical spill on deck, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «разлив химического вещества на палубе»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a chemical spill on deck, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «разлив химического вещества на палубе»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18695,19 +18695,19 @@
     {
       "id": "SAFETY-0069",
       "category": "SAFETY",
-      "question": "What is the first action when a fuel oil leak near hot surfaces occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «утечка топлива рядом с горячими поверхностями»?",
+      "question": "What should you do first if fuel oil leaks near hot surfaces?",
+      "translation_ru": "Что следует сделать в первую очередь при утечке топлива рядом с горячими поверхностями?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a fuel oil leak near hot surfaces; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a fuel oil leak near hot surfaces, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «утечка топлива рядом с горячими поверхностями»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a fuel oil leak near hot surfaces, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «утечка топлива рядом с горячими поверхностями»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18803,19 +18803,19 @@
     {
       "id": "SAFETY-0075",
       "category": "SAFETY",
-      "question": "What is the first action when a collision risk in restricted visibility occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «риск столкновения в условиях ограниченной видимости»?",
+      "question": "What should you do first if there is a risk of collision in restricted visibility?",
+      "translation_ru": "Что следует сделать в первую очередь при риске столкновения в условиях ограниченной видимости?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a collision risk in restricted visibility; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a collision risk in restricted visibility, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «риск столкновения в условиях ограниченной видимости»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a collision risk in restricted visibility, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «риск столкновения в условиях ограниченной видимости»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -18983,19 +18983,19 @@
     {
       "id": "SAFETY-0085",
       "category": "SAFETY",
-      "question": "What is the first action when a grounding incident occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «посадка судна на мель»?",
+      "question": "What should you do first if the vessel runs aground?",
+      "translation_ru": "Что следует сделать в первую очередь, если судно село на мель?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a grounding incident; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a grounding incident, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «посадка судна на мель»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a grounding incident, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «посадка судна на мель»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19127,19 +19127,19 @@
     {
       "id": "SAFETY-0093",
       "category": "SAFETY",
-      "question": "What is the first action when a cargo shift in heavy weather occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «смещение груза в штормовую погоду»?",
+      "question": "What should you do first if cargo shifts in heavy weather?",
+      "translation_ru": "Что следует сделать в первую очередь, если груз сместился в штормовую погоду?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a cargo shift in heavy weather; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a cargo shift in heavy weather, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «смещение груза в штормовую погоду»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a cargo shift in heavy weather, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «смещение груза в штормовую погоду»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19235,19 +19235,19 @@
     {
       "id": "SAFETY-0099",
       "category": "SAFETY",
-      "question": "What is the first action when a failure of the emergency generator occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «отказ аварийного генератора»?",
+      "question": "What should you do first if the emergency generator fails?",
+      "translation_ru": "Что следует сделать в первую очередь при отказе аварийного генератора?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a failure of the emergency generator; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a failure of the emergency generator, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «отказ аварийного генератора»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a failure of the emergency generator, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «отказ аварийного генератора»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19343,19 +19343,19 @@
     {
       "id": "SAFETY-0105",
       "category": "SAFETY",
-      "question": "What is the first action when a lifeboat launching emergency occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «аварийная ситуация при спуске шлюпки»?",
+      "question": "What should you do first if an emergency occurs during lifeboat launching?",
+      "translation_ru": "Что следует сделать в первую очередь, если во время спуска шлюпки возникла аварийная ситуация?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a lifeboat launching emergency; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a lifeboat launching emergency, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «аварийная ситуация при спуске шлюпки»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a lifeboat launching emergency, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «аварийная ситуация при спуске шлюпки»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19451,19 +19451,19 @@
     {
       "id": "SAFETY-0111",
       "category": "SAFETY",
-      "question": "What is the first action when a failure of the fire main occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «отказ пожарной магистрали»?",
+      "question": "What should you do first if the fire main fails?",
+      "translation_ru": "Что следует сделать в первую очередь при отказе пожарной магистрали?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a failure of the fire main; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a failure of the fire main, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «отказ пожарной магистрали»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a failure of the fire main, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «отказ пожарной магистрали»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19559,19 +19559,19 @@
     {
       "id": "SAFETY-0117",
       "category": "SAFETY",
-      "question": "What is the first action when a hydraulic hose failure occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «разрыв гидравлического шланга»?",
+      "question": "What should you do first if a hydraulic hose bursts?",
+      "translation_ru": "Что следует сделать в первую очередь при разрыве гидравлического шланга?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a hydraulic hose failure; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a hydraulic hose failure, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «разрыв гидравлического шланга»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a hydraulic hose failure, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «разрыв гидравлического шланга»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19667,19 +19667,19 @@
     {
       "id": "SAFETY-0123",
       "category": "SAFETY",
-      "question": "What is the first action when an unexpected release of pressure occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «неожиданное высвобождение давления»?",
+      "question": "What should you do first if pressure is released unexpectedly?",
+      "translation_ru": "Что следует сделать в первую очередь при неожиданном сбросе давления?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "an unexpected release of pressure; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to an unexpected release of pressure, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «неожиданное высвобождение давления»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to an unexpected release of pressure, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «неожиданное высвобождение давления»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19775,19 +19775,19 @@
     {
       "id": "SAFETY-0129",
       "category": "SAFETY",
-      "question": "What is the first action when a fall from height occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «падение с высоты»?",
+      "question": "What should you do first if someone falls from height?",
+      "translation_ru": "Что следует сделать в первую очередь, если человек упал с высоты?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a fall from height; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a fall from height, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «падение с высоты»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a fall from height, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «падение с высоты»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19883,19 +19883,19 @@
     {
       "id": "SAFETY-0135",
       "category": "SAFETY",
-      "question": "What is the first action when a machinery entanglement hazard occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «опасность захвата движущимися частями механизма»?",
+      "question": "What should you do first if someone is at risk of being caught in moving machinery?",
+      "translation_ru": "Что следует сделать в первую очередь, если человеку угрожает захват движущимися частями механизма?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a machinery entanglement hazard; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a machinery entanglement hazard, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «опасность захвата движущимися частями механизма»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a machinery entanglement hazard, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «опасность захвата движущимися частями механизма»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -19991,19 +19991,19 @@
     {
       "id": "SAFETY-0141",
       "category": "SAFETY",
-      "question": "What is the first action when an electrical shock incident occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «поражение электрическим током»?",
+      "question": "What should you do first if someone receives an electric shock?",
+      "translation_ru": "Что следует сделать в первую очередь, если человека ударило электрическим током?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "an electrical shock incident; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to an electrical shock incident, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «поражение электрическим током»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to an electrical shock incident, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «поражение электрическим током»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
@@ -20099,19 +20099,19 @@
     {
       "id": "SAFETY-0147",
       "category": "SAFETY",
-      "question": "What is the first action when a man-down alarm in an unmanned space occurs?",
-      "translation_ru": "Каково первое действие при возникновении ситуации «сигнал тревоги о человеке в помещении без постоянной вахты»?",
+      "question": "What should you do first if a man-down alarm sounds in an unmanned space?",
+      "translation_ru": "Что следует сделать в первую очередь, если в помещении без постоянной вахты сработала сигнализация о нахождении человека в опасности?",
       "roles": [
         "ALL"
       ],
       "auditor_hint": "Check protection of life, alarm/reporting, assigned emergency duties and compliance with the vessel's muster list and SMS. Do not reward unsafe improvisation.",
       "key_terms": "a man-down alarm in an unmanned space; inspection; operating limits; reporting; SMS",
-      "short_answer_examples": "In relation to a man-down alarm in an unmanned space, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
+      "short_answer_examples": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
       "level": "Intermediate",
       "follow_up": "Can you describe a practical example from your sea service?",
-      "correct_answer_criteria": "По вопросу «сигнал тревоги о человеке в помещении без постоянной вахты»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
-      "candidate_answer_example": "In relation to a man-down alarm in an unmanned space, i raise the alarm, inform the responsible officer, protect people from immediate danger and follow the vessel's emergency procedure.",
-      "correct_answer_ru": "По вопросу «сигнал тревоги о человеке в помещении без постоянной вахты»: Expect immediate alarm/reporting, protection of life, safe positioning and use of the vessel's emergency procedure; details depend on the scenario.",
+      "correct_answer_criteria": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
+      "candidate_answer_example": "I raise the alarm, inform the responsible officer and follow the vessel's emergency procedures. I do not take action that could put myself or others at further risk.",
+      "correct_answer_ru": "Кандидат должен назвать безопасное первоочередное действие, своевременное оповещение и выполнение своих обязанностей по Muster List и SMS. Конкретные действия зависят от обстоятельств, должности и судовых процедур; нельзя поощрять опасную импровизацию.",
       "candidate_answer_example_ru": "Это пример возможного ответа на английском языке. Допускается другая формулировка, если кандидат правильно раскрывает требуемые действия и смысл."
     },
     {
