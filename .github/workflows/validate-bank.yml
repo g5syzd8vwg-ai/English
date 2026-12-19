@@ -27,7 +27,7 @@ jobs:
           const bank=JSON.parse(fs.readFileSync('language_questions.v3.1.1.json','utf8'));
           const study=JSON.parse(fs.readFileSync('study-library.json','utf8'));
           const q=bank.questions;
-          const norm=s=>String(s??'').trim().toLowerCase().replace(/\\s+/g,' ');
+          const norm=s=>String(s??'').trim().toLowerCase().replace(/\s+/g,' ');
           if(bank.bank_version!=='3.1.1') throw Error('Unexpected active bank version.');
           if(q.length!==1044) throw Error('Active bank must contain exactly 1,044 questions.');
           if(new Set(q.map(x=>x.id)).size!==q.length) throw Error('Duplicate question IDs.');
