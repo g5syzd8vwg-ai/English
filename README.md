@@ -4,7 +4,7 @@
 A practical auditor tool for interviewing seafarers in English and recording evidence of spoken-English ability. It supports both everyday conversation and professional maritime workplace topics.
 
 ## Active question bank
-- **52 curated questions** across six categories: everyday conversation, work/vessel experience, bridge/navigation, deck/cargo/mooring, engine department, and safety/emergency communication.
+- **64 curated questions** across six categories: everyday conversation, work/vessel experience, bridge/navigation, deck/cargo/mooring, engine department, and safety/emergency communication.
 - Each active question has a concise English prompt, Russian translation, question-specific answer focus, illustrative model answer, follow-up prompt and auditor instruction.
 - Questions are short and direct, one communication purpose at a time. Near-duplicate yes/no variants and artificial context suffixes are excluded.
 - Rank filters apply to professional topics; everyday questions are available to all ranks.
@@ -32,7 +32,7 @@ The app provides descriptors for each dimension and an indicative CEFR estimate.
 ## Technical and source boundaries
 Questions are interview prompts, not operational instructions or a complete technical examination. IMO SMCP informs maritime communication terminology and functions; the IMO multilingual glossary supports terminology control. Interview-technique and interview-preparation sources inform direct questioning, follow-up and evidence-based answer structure. Technical answer expectations must be checked against current applicable requirements, the vessel SMS, approved manuals and manufacturer documentation.
 
-The original source files and historical question banks are retained separately. The active 52-question set is a controlled editorial release, not a claim that every historical question has been validated.
+The original source files and historical question banks are retained separately. The active 64-question set is a controlled editorial release, not a claim that every historical question has been validated.
 
 ## Active files
 - `index.html`
