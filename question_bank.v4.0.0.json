@@ -1,0 +1,1109 @@
+{
+  "schema_version": 1,
+  "bank_version": "4.0.0",
+  "title": "Maritime English Auditor Interview Bank",
+  "purpose": "A concise, reviewed question set for assessing spoken English in everyday and maritime workplace conversations. Model answers guide the auditor; they are not scripts candidates must reproduce.",
+  "language": "English",
+  "translation_language": "Russian",
+  "question_count": 52,
+  "assessment_focus": [
+    "comprehension",
+    "grammar",
+    "vocabulary",
+    "fluency",
+    "intelligibility",
+    "interaction"
+  ],
+  "categories": [
+    {
+      "id": "GENERAL",
+      "name": "Everyday conversation",
+      "count": 10
+    },
+    {
+      "id": "EXPERIENCE",
+      "name": "Work and vessel experience",
+      "count": 10
+    },
+    {
+      "id": "BRIDGE",
+      "name": "Bridge and navigation",
+      "count": 8
+    },
+    {
+      "id": "DECK",
+      "name": "Deck, cargo and mooring",
+      "count": 8
+    },
+    {
+      "id": "ENGINE",
+      "name": "Engine department",
+      "count": 8
+    },
+    {
+      "id": "SAFETY",
+      "name": "Safety, emergencies and communication",
+      "count": 8
+    }
+  ],
+  "roles": [
+    "MASTER",
+    "CHIEF_OFFICER",
+    "OOW",
+    "CHIEF_ENGINEER",
+    "SECOND_ENGINEER",
+    "ENGINE_OFFICER",
+    "RATING"
+  ],
+  "questions": [
+    {
+      "id": "GENERAL-001",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "How are you today?",
+      "translation_ru": "Как вы сегодня?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A natural greeting and a short, understandable reply.",
+      "candidate_answer_example": "I’m fine, thank you. I’m ready for the interview.",
+      "follow_up": "How was your journey here?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-002",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "Where do you live?",
+      "translation_ru": "Где вы живёте?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A clear place name or location, using a simple present-tense sentence.",
+      "candidate_answer_example": "I live in Constanța, Romania.",
+      "follow_up": "Do you live there with your family?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-003",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "What do you usually do in your free time?",
+      "translation_ru": "Чем вы обычно занимаетесь в свободное время?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "One or two relevant activities and a frequency expression.",
+      "candidate_answer_example": "I usually go swimming and spend time with my family.",
+      "follow_up": "How often do you do that?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-004",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "How did you spend your last holiday?",
+      "translation_ru": "Как вы провели последний отпуск?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A past-tense description of an activity or trip.",
+      "candidate_answer_example": "I spent my holiday with my family. We visited the mountains.",
+      "follow_up": "Where did you go?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-005",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "What kind of food do you like?",
+      "translation_ru": "Какую еду вы любите?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A direct preference and a simple reason if possible.",
+      "candidate_answer_example": "I like fish and vegetables because they are healthy.",
+      "follow_up": "Can you cook?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-006",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "What languages do you speak?",
+      "translation_ru": "На каких языках вы говорите?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Names of languages and a realistic description of ability.",
+      "candidate_answer_example": "I speak Romanian and Russian. I also speak English at work.",
+      "follow_up": "Which language do you use on board?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-007",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "How do you keep in touch with your family when you are at sea?",
+      "translation_ru": "Как вы поддерживаете связь с семьёй, когда находитесь в море?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A clear description of usual communication methods.",
+      "candidate_answer_example": "I usually call my family when the internet connection is available.",
+      "follow_up": "How often can you call them?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-008",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "What do you find difficult about working at sea?",
+      "translation_ru": "Что вам кажется трудным в работе в море?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A relevant difficulty with a simple explanation.",
+      "candidate_answer_example": "The long time away from home is difficult, but I stay in contact with my family.",
+      "follow_up": "How do you deal with that?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-009",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "What are your plans for your next leave?",
+      "translation_ru": "Какие у вас планы на следующий отпуск?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A future plan using an appropriate future form.",
+      "candidate_answer_example": "I’m going to visit my parents and rest at home.",
+      "follow_up": "How long will your leave be?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "GENERAL-010",
+      "category": "GENERAL",
+      "category_label": "Everyday conversation",
+      "question": "Could you describe your daily routine on board?",
+      "translation_ru": "Можете описать свой обычный распорядок дня на борту?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Everyday conversation",
+      "competency": "Everyday conversation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A short sequence using routine verbs and time expressions.",
+      "candidate_answer_example": "I start work at eight, check my duties and attend the daily meeting.",
+      "follow_up": "What do you do after work?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-001",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "What type of vessel did you work on most recently?",
+      "translation_ru": "На каком типе судна вы работали в последний раз?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Vessel type and a clear past-tense answer.",
+      "candidate_answer_example": "I most recently worked on a bulk carrier.",
+      "follow_up": "What was the vessel’s deadweight?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-002",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "How long was your last contract?",
+      "translation_ru": "Сколько длился ваш последний контракт?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A duration expressed clearly and accurately.",
+      "candidate_answer_example": "My last contract lasted six months.",
+      "follow_up": "When did it finish?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-003",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "What was your position on your last vessel?",
+      "translation_ru": "Какую должность вы занимали на последнем судне?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Rank and a concise description of responsibility.",
+      "candidate_answer_example": "I was the Second Officer. I was responsible for passage planning and navigational watches.",
+      "follow_up": "What were your main duties?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-004",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "How many crew members worked on your last vessel?",
+      "translation_ru": "Сколько членов экипажа работало на вашем последнем судне?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A number and correct count construction.",
+      "candidate_answer_example": "There were twenty-two crew members on board.",
+      "follow_up": "How many officers were there?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-005",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "Which ports did you visit during your last contract?",
+      "translation_ru": "Какие порты вы посещали во время последнего контракта?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "One or more port names and past-tense phrasing.",
+      "candidate_answer_example": "We called at Singapore, Rotterdam and Gdańsk.",
+      "follow_up": "Which port was the busiest?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-006",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "What cargoes have you handled?",
+      "translation_ru": "С какими грузами вы работали?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Relevant cargo names and experience expressed clearly.",
+      "candidate_answer_example": "I have handled grain, coal and iron ore.",
+      "follow_up": "Which cargo was the most difficult to handle?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-007",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "Have you worked with a multinational crew?",
+      "translation_ru": "Вы работали в многонациональном экипаже?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A direct yes/no answer followed by a brief example.",
+      "candidate_answer_example": "Yes. My last crew included seafarers from five countries.",
+      "follow_up": "Which languages did you use at work?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-008",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "When was your last vessel in dry dock?",
+      "translation_ru": "Когда ваше последнее судно в последний раз находилось в сухом доке?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A clear time reference, preferably with a year.",
+      "candidate_answer_example": "The vessel was in dry dock in 2024.",
+      "follow_up": "How long did the docking last?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-009",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "What was the most challenging situation during your last contract?",
+      "translation_ru": "Какая ситуация была самой сложной во время вашего последнего контракта?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A concise real example; personal role and outcome should be clear.",
+      "candidate_answer_example": "We had a cargo delay. I coordinated with the terminal and kept the Master informed.",
+      "follow_up": "What did you do personally?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "EXPERIENCE-010",
+      "category": "EXPERIENCE",
+      "category_label": "Work and vessel experience",
+      "question": "Why are you interested in this position?",
+      "translation_ru": "Почему вас заинтересовала эта должность?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Work experience",
+      "competency": "Work and vessel experience",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A relevant reason connected to experience or career development.",
+      "candidate_answer_example": "I’m interested because the position matches my experience and gives me more responsibility.",
+      "follow_up": "What experience is most relevant?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-001",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "What equipment do you normally check before taking over a navigational watch?",
+      "translation_ru": "Какое оборудование вы обычно проверяете перед приёмом навигационной вахты?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "A relevant selection such as radar, ECDIS, compass, alarms, communications and current status; not a fixed exhaustive list.",
+      "candidate_answer_example": "I check the radar, ECDIS, compass repeaters, alarms and communication equipment. I also review the vessel’s position and the Master’s standing orders.",
+      "follow_up": "What would you do if any equipment were defective?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-002",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "How do you make sure the passage plan is understood by the bridge team?",
+      "translation_ru": "Как вы убеждаетесь, что план перехода понятен командному составу мостика?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Briefing, review of critical points, duties and opportunity to ask questions.",
+      "candidate_answer_example": "I brief the bridge team, review critical points and confirm everyone understands their duties.",
+      "follow_up": "How do you record the briefing?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-003",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "What information do you exchange during a watch handover?",
+      "translation_ru": "Какую информацию вы передаёте при смене вахты?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Position, course, speed, traffic, weather, hazards, equipment status and ongoing orders as relevant.",
+      "candidate_answer_example": "I report the position, course, speed, traffic, weather, nearby hazards and any equipment problems.",
+      "follow_up": "What would make you delay the handover?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-004",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "What would you do if you were unsure about another vessel’s intentions?",
+      "translation_ru": "Что бы вы сделали, если бы не были уверены в намерениях другого судна?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Maintain effective lookout, assess situation, communicate clearly and seek assistance in accordance with COLREG and vessel procedures.",
+      "candidate_answer_example": "I would continue to assess the situation, maintain a proper lookout and take action in accordance with COLREG. I would call the Master if necessary.",
+      "follow_up": "How would you communicate your concern?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-005",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "How do you check that the vessel is following the planned route?",
+      "translation_ru": "Как вы проверяете, что судно следует запланированным маршрутом?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Position fixing and cross-checking using available independent means, monitoring track and safety limits.",
+      "candidate_answer_example": "I regularly fix the position and compare it with the planned track and safety limits.",
+      "follow_up": "What would you do if the vessel deviated from the route?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-006",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "When should the Master be called to the bridge?",
+      "translation_ru": "В каких случаях следует вызвать капитана на мостик?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "The Master’s standing orders, restricted visibility, traffic or weather concerns, doubt, emergencies and other defined call criteria.",
+      "candidate_answer_example": "I call the Master whenever required by standing orders, or if I am in doubt or the situation may affect safety.",
+      "follow_up": "What are the call criteria on your vessel?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-007",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "How do you use radar to monitor nearby traffic?",
+      "translation_ru": "Как вы используете РЛС для наблюдения за окружающими судами?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Appropriate range and settings, target acquisition/tracking, CPA/TCPA assessment and cross-checking visually or by other means.",
+      "candidate_answer_example": "I acquire relevant targets, monitor CPA and TCPA, and cross-check radar information with visual observations and AIS where appropriate.",
+      "follow_up": "What are the limitations of AIS?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "BRIDGE-008",
+      "category": "BRIDGE",
+      "category_label": "Bridge and navigation",
+      "question": "What information should be included in a navigational warning?",
+      "translation_ru": "Какая информация должна содержаться в навигационном предупреждении?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Bridge and navigation",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Clear identification, position, nature of hazard, time/validity and action or caution required.",
+      "candidate_answer_example": "It should identify the hazard, give its position and explain the risk and any required caution.",
+      "follow_up": "How would you pass it to the next watch?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-001",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "What checks do you make before cargo operations start?",
+      "translation_ru": "Какие проверки вы выполняете перед началом грузовых операций?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Relevant checks of plan, cargo spaces/equipment, communications, personnel, safety controls and agreed ship/shore arrangements.",
+      "candidate_answer_example": "I check the cargo plan, equipment condition, communications, safety arrangements and that the ship and terminal teams understand the plan.",
+      "follow_up": "Who confirms the ship/shore agreement?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-002",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "How do you monitor cargo operations during a watch?",
+      "translation_ru": "Как вы контролируете грузовые операции во время вахты?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Monitoring rates, condition, stability/stress as applicable, equipment, personnel and communications; reporting deviations.",
+      "candidate_answer_example": "I monitor the operation, check the agreed limits and report any abnormal condition or delay.",
+      "follow_up": "What would you do if the operation did not follow the plan?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-003",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "What information do you discuss at a pre-mooring briefing?",
+      "translation_ru": "Какую информацию вы обсуждаете на инструктаже перед швартовкой?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Mooring plan, roles, communications, hazards, snap-back zones, environmental conditions and stop-work arrangements.",
+      "candidate_answer_example": "We discuss the mooring plan, each person’s role, communication signals, hazards and snap-back zones.",
+      "follow_up": "How do you make sure everyone understands the plan?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-004",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "What is the purpose of a snap-back zone?",
+      "translation_ru": "Для чего нужна зона возможного обратного удара швартовного троса?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "It identifies an area that may be exposed to a recoiling line if it parts; personnel should stay clear in accordance with risk assessment and procedures.",
+      "candidate_answer_example": "It marks an area that may be struck if a mooring line parts and recoils. Personnel must keep clear.",
+      "follow_up": "How is the hazard explained to new crew?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-005",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "What would you do if you noticed damage to a mooring line?",
+      "translation_ru": "Что бы вы сделали, если бы заметили повреждение швартовного троса?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Report, prevent unsafe use, assess and replace/repair under approved procedures; do not continue with unsafe equipment.",
+      "candidate_answer_example": "I would report it, stop using the damaged line and arrange an assessment and replacement in accordance with the vessel’s procedures.",
+      "follow_up": "Who must be informed?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-006",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "How do you check that cargo spaces are ready for loading?",
+      "translation_ru": "Как вы проверяете готовность грузовых помещений к погрузке?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Cleanliness, dryness, condition, suitability and survey/terminal requirements for the specific cargo.",
+      "candidate_answer_example": "I check that the holds are clean, dry and suitable for the cargo, and that any required inspection has been completed.",
+      "follow_up": "What records are kept?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-007",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "What would you do if cargo damage were discovered?",
+      "translation_ru": "Что бы вы сделали, если бы обнаружили повреждение груза?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Protect evidence, report promptly, record facts, notify responsible parties and follow company/ship procedures.",
+      "candidate_answer_example": "I would report it immediately, record the condition, take evidence and inform the responsible officer and company.",
+      "follow_up": "What details should be recorded?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "DECK-008",
+      "category": "DECK",
+      "category_label": "Deck, cargo and mooring",
+      "question": "How do you ensure safe access to a working area on deck?",
+      "translation_ru": "Как вы обеспечиваете безопасный доступ к рабочей зоне на палубе?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Deck, cargo and mooring",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Risk assessment, safe route, lighting, barriers/signage, PPE and control of simultaneous operations as applicable.",
+      "candidate_answer_example": "I check the access route, lighting and barriers, and make sure the required PPE and risk controls are in place.",
+      "follow_up": "What would you do if the access became unsafe?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-001",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "What checks do you make during a routine engine-room round?",
+      "translation_ru": "Какие проверки вы выполняете во время обычного обхода машинного отделения?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Check operating parameters, leaks, abnormal noise/vibration, temperatures, pressures, levels and alarms within assigned duties.",
+      "candidate_answer_example": "I check operating readings, leaks, temperatures, pressures and any unusual noise or vibration.",
+      "follow_up": "What would you do if you found an abnormal reading?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-002",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "How do you report a machinery defect?",
+      "translation_ru": "Как вы докладываете о неисправности механизма?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Identify equipment, describe symptoms and readings, time, operational impact and actions already taken; notify responsible engineer.",
+      "candidate_answer_example": "I identify the equipment, describe the symptoms and readings, and inform the duty engineer or Chief Engineer.",
+      "follow_up": "What information should be included in the defect report?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-003",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "What is the purpose of a planned maintenance system?",
+      "translation_ru": "Для чего нужна система планового технического обслуживания?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Schedule and record maintenance, support reliability, traceability and defect management; not a substitute for condition monitoring or procedures.",
+      "candidate_answer_example": "It schedules and records maintenance, helps prevent failures and provides a maintenance history.",
+      "follow_up": "How do you deal with overdue maintenance?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-004",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "What would you do if you noticed an oil leak?",
+      "translation_ru": "Что бы вы сделали, если бы заметили утечку масла?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER",
+        "RATING"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Make the area safe, identify source if safe, prevent pollution/fire risk, report and follow shipboard procedures.",
+      "candidate_answer_example": "I would report it, make the area safe and follow the vessel’s procedures to contain and control the leak.",
+      "follow_up": "Who should be informed?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-005",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "How do you prepare machinery for maintenance?",
+      "translation_ru": "Как вы подготавливаете механизм к техническому обслуживанию?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Work planning, permit/risk assessment as applicable, isolation, lockout/tagout, verification of zero energy and communication.",
+      "candidate_answer_example": "I follow the work plan, isolate the equipment, apply the required lockout/tagout and verify it is safe before work starts.",
+      "follow_up": "How do you confirm the isolation?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-006",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "What information do you record in the engine-room logbook?",
+      "translation_ru": "Какую информацию вы вносите в машинный журнал?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Required operational data, machinery status, events, defects, tests and actions in line with company and statutory requirements.",
+      "candidate_answer_example": "I record machinery operation, important readings, defects, tests and significant events as required.",
+      "follow_up": "Who checks the entries?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-007",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "What would you do if a machinery alarm kept recurring?",
+      "translation_ru": "Что бы вы сделали, если бы сигнализация механизма срабатывала повторно?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Treat as unresolved defect, verify conditions, investigate with responsible engineer, record and escalate; do not simply silence/reset repeatedly.",
+      "candidate_answer_example": "I would report the recurring alarm, check the operating condition and help investigate the cause. I would record the event and follow the Chief Engineer’s instructions.",
+      "follow_up": "What details would you include in the report?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENGINE-008",
+      "category": "ENGINE",
+      "category_label": "Engine department",
+      "question": "How do you communicate with the bridge during a machinery problem?",
+      "translation_ru": "Как вы взаимодействуете с мостиком при неисправности механизма?",
+      "roles": [
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Engine department",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Prompt, clear report of problem, effect on propulsion/power/operations, limitations, expected duration and updates.",
+      "candidate_answer_example": "I inform the bridge promptly, explain the effect on the vessel and provide updates as the situation develops.",
+      "follow_up": "What information is most urgent?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-001",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "What would you do if you saw a person fall overboard?",
+      "translation_ru": "Что бы вы сделали, если бы увидели, как человек упал за борт?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Raise the alarm immediately, maintain visual contact, inform the bridge and follow the vessel’s MOB procedure and assigned duties.",
+      "candidate_answer_example": "I would shout “Man overboard”, raise the alarm, keep the person in sight and inform the bridge immediately.",
+      "follow_up": "What is your assigned role during a man-overboard response?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-002",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "What would you do if you discovered a fire?",
+      "translation_ru": "Что бы вы сделали, если бы обнаружили пожар?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Raise alarm, report location/type if known, protect people, follow muster/emergency duties and only fight fire if trained and safe.",
+      "candidate_answer_example": "I would raise the alarm, report the location and follow the vessel’s fire response procedure and my assigned duties.",
+      "follow_up": "Where is your muster station?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-003",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "What should you do if you do not understand an order in English?",
+      "translation_ru": "Что следует сделать, если вы не поняли приказ на английском?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Ask for repetition or clarification; repeat back critical information; never guess when safety is involved.",
+      "candidate_answer_example": "I would ask the speaker to repeat or explain the order. I would repeat the important details to confirm my understanding.",
+      "follow_up": "What phrase could you use to ask for clarification?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-004",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "How do you report an unsafe condition?",
+      "translation_ru": "Как вы сообщаете об опасном состоянии?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Make the area safe if possible, report promptly through the vessel’s reporting line and provide location, hazard and immediate controls.",
+      "candidate_answer_example": "I report the location and nature of the hazard, explain the risk and state what action has been taken.",
+      "follow_up": "Who do you report it to?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-005",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "What is the purpose of a toolbox talk?",
+      "translation_ru": "Для чего проводится целевой инструктаж перед работой?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Ensure workers understand task, hazards, controls, roles, communication and stop-work conditions.",
+      "candidate_answer_example": "It makes sure everyone understands the job, the hazards, the safety measures and their responsibilities.",
+      "follow_up": "What would you do if the task changed?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-006",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "What would you do if a colleague started an unsafe job?",
+      "translation_ru": "Что бы вы сделали, если бы коллега начал небезопасную работу?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Intervene safely, stop or pause the work, warn the person and report/escalate according to stop-work procedure.",
+      "candidate_answer_example": "I would stop the work if it was unsafe, explain the hazard and inform the responsible supervisor.",
+      "follow_up": "How would you explain the risk?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-007",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "How do you prepare for an enclosed-space entry?",
+      "translation_ru": "Как вы готовитесь к входу в замкнутое пространство?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Follow permit and risk assessment, isolate, test atmosphere, ventilate, standby/rescue arrangements, communication and authorization; refer to ship procedures.",
+      "candidate_answer_example": "I follow the enclosed-space entry procedure, including the permit, isolation, atmosphere testing, ventilation and rescue arrangements.",
+      "follow_up": "Who authorizes the entry?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SAFETY-008",
+      "category": "SAFETY",
+      "category_label": "Safety, emergencies and communication",
+      "question": "What information should you give when making an emergency call?",
+      "translation_ru": "Какую информацию следует передать при аварийном вызове?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Safety, emergencies and communication",
+      "auditor_hint": "Ask the question exactly as written. Allow the candidate time to answer. Do not read the model answer aloud before the response. If the candidate does not understand, repeat once at a natural pace; record this support.",
+      "answer_focus": "Who is calling, location, nature of emergency, persons at risk, immediate action and assistance required; concise and confirmed.",
+      "candidate_answer_example": "I state my name and location, describe the emergency, say who is at risk and explain what assistance is needed.",
+      "follow_up": "How do you confirm that the message was understood?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    }
+  ],
+  "editorial_policy": {
+    "active_bank": "Curated question set; legacy 1,044 and 1,205 question banks are retained separately for traceability and are not mixed into the active session.",
+    "deduplication": "One question per distinct communication purpose; paraphrase variants and repetitive yes/no variants excluded.",
+    "language": "Short, direct, natural English; one question at a time; Russian translation must preserve the exact meaning.",
+    "answer_guides": "Every active question has a question-specific answer focus and an illustrative sample answer. Answers are not mandatory scripts.",
+    "technical_scope": "Prompts are interview conversation aids. Technical criteria must be checked against vessel SMS, approved manuals and applicable current requirements before using the interview to assess professional competence."
+  }
+}
