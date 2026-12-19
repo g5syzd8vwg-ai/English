@@ -27,7 +27,7 @@ jobs:
           const html=fs.readFileSync('index.html','utf8');
           const app=fs.readFileSync('app-v4.0.0.js','utf8');
           const sw=fs.readFileSync('sw-v4.0.0.js','utf8');
-          if(bank.bank_version!=='4.0.0'||bank.questions.length!==64||bank.question_count!==64)throw Error('Expected 52 curated v4.0.0 questions.');
+          if(bank.bank_version!=='4.0.0'||bank.questions.length!==64||bank.question_count!==64)throw Error('Expected 64 curated v4.0.0 questions.');
           const ids=bank.questions.map(q=>q.id);
           const prompts=bank.questions.map(q=>q.question.trim().toLowerCase().replace(/\\s+/g,' '));
           if(new Set(ids).size!==ids.length)throw Error('Duplicate question IDs.');
