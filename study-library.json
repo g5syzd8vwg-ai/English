@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "library_version": "1.0.0",
+  "title": "Maritime Study Library",
+  "purpose": "Source-linked study support kept separate from the employment interview question bank.",
+  "sources": [
+    {
+      "id": "BOBROVSKY_1984",
+      "title": "Business English for Seafarers",
+      "author": "V. I. Bobrovsky",
+      "edition": "3rd revised and expanded edition",
+      "year": 1984,
+      "pages": 184,
+      "source_file": "189_1.pdf",
+      "status": "source_available",
+      "note": "Historical language-learning material. Operational, regulatory and technical statements must be checked against current IMO instruments, applicable law, vessel SMS and approved manuals."
+    },
+    {
+      "id": "MUSAGULOVA_2019",
+      "title": "English Language: Tests and Assessment Tasks for the Textbook English for Seafarers",
+      "authors": [
+        "R. E. Musagulova",
+        "I. A. Chernichenko"
+      ],
+      "year": 2019,
+      "pages": 49,
+      "source_file": null,
+      "status": "source_file_not_available",
+      "note": "The PDF is not currently present in the accessible Library. Original tests and answer keys will not be reconstructed from a bibliographic description."
+    },
+    {
+      "id": "IMO_SMCP",
+      "title": "IMO Standard Marine Communication Phrases",
+      "year": 2002,
+      "source_file": "imo-standard-marine-communication-phrases(1).pdf",
+      "status": "source_available",
+      "note": "Reference for standard maritime communication functions and phraseology; not a generic interview question bank."
+    },
+    {
+      "id": "INTERVIEW_TECHNIQUES",
+      "title": "Interview Techniques",
+      "author": "CK Futures",
+      "source_file": "Interview-Techniques-Book.pdf",
+      "status": "source_available",
+      "note": "Reference for interview structure, competency evidence and behavioural questioning. Does not establish maritime technical facts."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "BOB-L01",
+      "number": 1,
+      "title": "Taking a Pilot Aboard",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 6,
+      "end_page": 12,
+      "summary": "Pilot station communication, pilot transfer, ladder arrangements, bridge reception and the Master's responsibility.",
+      "practice": "Role-play a call between the Master and a pilot station. Confirm the vessel's position, expected boarding arrangements and any instructions. Keep the exchange concise and use closed-loop confirmation.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L02",
+      "number": 2,
+      "title": "Passing Through Narrow Channels and Canals",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 13,
+      "end_page": 19,
+      "summary": "Narrow-channel vocabulary, traffic separation, soundings, lookout and communication about traffic constraints.",
+      "practice": "Give a short bridge-team briefing for a passage through a narrow channel. Identify the information that must be confirmed from current charts, passage plan and applicable rules.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L03",
+      "number": 3,
+      "title": "Anchoring",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 20,
+      "end_page": 25,
+      "summary": "Anchoring terminology, anchor position, cable, windlass and communication during anchoring.",
+      "practice": "Prepare a short exchange between the bridge and forecastle during an anchoring operation. Use clear reports and read-backs; verify operational details against the vessel's procedures.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L04",
+      "number": 4,
+      "title": "Mooring",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 26,
+      "end_page": 31,
+      "summary": "Mooring stations, lines, winches, shore arrangements and communication between ship and shore.",
+      "practice": "Role-play a pre-arrival exchange between the deck officer and mooring team. Practise reporting readiness, hazards and changes without inventing a universal sequence.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L05",
+      "number": 5,
+      "title": "Towing",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 32,
+      "end_page": 39,
+      "summary": "Tug assistance, towing arrangements, connection points, signals and coordination.",
+      "practice": "Discuss a proposed tug assistance arrangement. Ask for clarification about responsibilities, communications and the approved towing plan.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L06",
+      "number": 6,
+      "title": "Medical Inspection of the Ship",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 40,
+      "end_page": 44,
+      "summary": "Port health inspection, crew health declarations, certificates and communication with inspectors.",
+      "practice": "Role-play a factual exchange with a port health inspector. Practise explaining where requested documents are kept and referring uncertain matters to the responsible officer.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L07",
+      "number": 7,
+      "title": "Examining the Ship by the Customs",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 45,
+      "end_page": 49,
+      "summary": "Customs inspection, declarations, stores, cargo documentation and answering inspection questions.",
+      "practice": "Act as the ship's representative during a customs inspection. Answer direct questions about declarations and documents; distinguish confirmed facts from information that needs checking.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L08",
+      "number": 8,
+      "title": "Clearing the Ship In",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 50,
+      "end_page": 54,
+      "summary": "Arrival formalities, port documents, clearance, agent coordination and ship particulars.",
+      "practice": "Prepare a concise arrival-information exchange with the agent. Confirm which documents are required by the port and which details remain outstanding.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L09",
+      "number": 9,
+      "title": "The Agent's Arrangements for Discharging and Loading",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 55,
+      "end_page": 61,
+      "summary": "Agent coordination, berth and cargo arrangements, stevedores, schedules and port services.",
+      "practice": "Role-play a meeting with the agent about a revised cargo-operation schedule. Clarify the reason for the change, its impact and the next update.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L10",
+      "number": 10,
+      "title": "Cargo Work",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 62,
+      "end_page": 68,
+      "summary": "Cargo operations, shipboard roles, cargo gear, stevedores and operational reporting.",
+      "practice": "Give a short handover about the status of cargo operations. State what is complete, what is delayed and what needs confirmation.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L11",
+      "number": 11,
+      "title": "Reception of Cargo (Loading)",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 69,
+      "end_page": 77,
+      "summary": "Cargo acceptance, condition checks, cargo documents, tallying and remarks.",
+      "practice": "Discuss a discrepancy found during cargo reception. Explain the observed condition and identify which records or reports should be checked before making a claim.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L12",
+      "number": 12,
+      "title": "Delivery of Cargo (Discharging)",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 78,
+      "end_page": 89,
+      "summary": "Cargo delivery, discharge records, shortages, damage reports and consignee communication.",
+      "practice": "Role-play a discussion with a consignee's representative about a reported shortage. Separate documented facts, observations and unresolved points.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L13",
+      "number": 13,
+      "title": "Buying Provisions",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 90,
+      "end_page": 98,
+      "summary": "Provision orders, quantities, quality, delivery arrangements and supplier communication.",
+      "practice": "Prepare a short order clarification with a supplier. Confirm item descriptions, quantities, delivery time and any substitutions before acceptance.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L14",
+      "number": 14,
+      "title": "Ordering Fuel Oil and Other Technical Supplies",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 99,
+      "end_page": 108,
+      "summary": "Bunker and technical-supply requests, specifications, quantities, delivery coordination and documentation.",
+      "practice": "Role-play a clarification call about a technical-supply request. Identify which specifications must come from approved vessel documents and the responsible engineer.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L15",
+      "number": 15,
+      "title": "Dry-Docking and Repairs",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 109,
+      "end_page": 118,
+      "summary": "Docking arrangements, repair work, defects, estimates, schedules and shipyard coordination.",
+      "practice": "Discuss a repair item with a shipyard representative. Describe the defect, ask for the proposed scope and clarify what requires approval by the company or superintendent.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L16",
+      "number": 16,
+      "title": "Cargo Claims",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 119,
+      "end_page": 127,
+      "summary": "Cargo damage and shortage claims, evidence, reports, records and correspondence.",
+      "practice": "Prepare a factual first report of a cargo claim. Include what was observed, when it was identified, which records exist and what remains unverified.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L17",
+      "number": 17,
+      "title": "Claims on Collisions",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 128,
+      "end_page": 137,
+      "summary": "Collision-related claims, factual statements, records, evidence and formal correspondence.",
+      "practice": "Practise answering questions about a past incident using a clear chronology. Distinguish personal observation from information received from others.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L18",
+      "number": 18,
+      "title": "Evidence on Collisions",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 138,
+      "end_page": 146,
+      "summary": "Witness statements, logbook references, chronology and consistency of factual accounts.",
+      "practice": "Conduct a mock interview with a witness. Ask neutral questions and record only what the witness actually observed; do not suggest answers.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L19",
+      "number": 19,
+      "title": "Transporting Cargoes in Containers by Sea",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 147,
+      "end_page": 153,
+      "summary": "Container terminology, condition reports, inspection records, securing and ship/shore coordination.",
+      "practice": "Discuss a container found with visible damage. Describe its location and condition and identify the relevant inspection and cargo records for verification.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L20",
+      "number": 20,
+      "title": "Transportation of Cargoes by Ro-Ro Vessels",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 154,
+      "end_page": 158,
+      "summary": "Ro-Ro operations, ramps, trailers, vehicle movements and cargo-condition records.",
+      "practice": "Role-play a coordination exchange before a Ro-Ro operation. Confirm the current traffic plan, communication arrangements and any reported obstruction.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L21",
+      "number": 21,
+      "title": "Transportation of Dangerous Cargoes by Sea",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 159,
+      "end_page": 165,
+      "summary": "Dangerous-goods terminology, classification language, segregation, marking, documentation and precautions.",
+      "practice": "Explain what information must be checked before accepting a dangerous-goods consignment. Use current IMDG Code requirements and vessel procedures; treat the 1984 text as historical language material only.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L22",
+      "number": 22,
+      "title": "Carrying out IMCO's Convention Requirements",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 166,
+      "end_page": 173,
+      "summary": "Historical terminology for international maritime conventions, requirements and compliance discussions.",
+      "practice": "Summarise the lesson's historical discussion and identify outdated institutional terminology. Verify all present-day requirements against current IMO instruments and applicable rules.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    },
+    {
+      "id": "BOB-L23",
+      "number": 23,
+      "title": "Business Radiotelephone Talks by Ships' VHF",
+      "category": "Maritime English",
+      "source_id": "BOBROVSKY_1984",
+      "start_page": 174,
+      "end_page": 184,
+      "summary": "Radiotelephone exchanges, concise messages, call signs, read-back and communication clarity.",
+      "practice": "Practise a short ship-to-ship or ship-to-shore radio exchange using current applicable radio procedures and authorised phraseology. Do not treat historical expressions as a substitute for current SMCP/GMDSS requirements.",
+      "learning_sequence": [
+        "Review the lesson vocabulary and expressions in the source.",
+        "Read the source text and identify its main operational context.",
+        "Rehearse the dialogue or scenario in pairs, changing roles.",
+        "Give a short spoken summary using your own words."
+      ],
+      "validation": "historical_source_language_material"
+    }
+  ]
+}
