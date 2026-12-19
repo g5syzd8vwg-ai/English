@@ -5,7 +5,7 @@
   "purpose": "A concise, reviewed question set for assessing spoken English in everyday and maritime workplace conversations. Model answers guide the auditor; they are not scripts candidates must reproduce.",
   "language": "English",
   "translation_language": "Russian",
-  "question_count": 52,
+  "question_count": 64,
   "assessment_focus": [
     "comprehension",
     "grammar",
@@ -44,6 +44,41 @@
       "id": "SAFETY",
       "name": "Safety, emergencies and communication",
       "count": 8
+    },
+    {
+      "id": "COMPLIANCE",
+      "name": "Compliance and reporting",
+      "count": 2
+    },
+    {
+      "id": "MANAGEMENT",
+      "name": "Leadership and safety culture",
+      "count": 3
+    },
+    {
+      "id": "ENVIRONMENT",
+      "name": "Environmental protection",
+      "count": 2
+    },
+    {
+      "id": "SECURITY",
+      "name": "Ship security",
+      "count": 1
+    },
+    {
+      "id": "CARGO",
+      "name": "Cargo and stability",
+      "count": 2
+    },
+    {
+      "id": "ICE",
+      "name": "Ice navigation",
+      "count": 1
+    },
+    {
+      "id": "INSPECTION",
+      "name": "Inspections and audits",
+      "count": 1
     }
   ],
   "roles": [
@@ -1094,6 +1129,256 @@
       "answer_focus": "Who is calling, location, nature of emergency, persons at risk, immediate action and assistance required; concise and confirmed.",
       "candidate_answer_example": "I state my name and location, describe the emergency, say who is at risk and explain what assistance is needed.",
       "follow_up": "How do you confirm that the message was understood?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "COMPLIANCE-001",
+      "category": "COMPLIANCE",
+      "category_label": "Compliance and reporting",
+      "question": "What regulations or company procedures are most relevant to your daily duties?",
+      "translation_ru": "Какие нормативные требования или процедуры компании наиболее важны для ваших повседневных обязанностей?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Compliance and reporting",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Name relevant requirements for the role and explain briefly how they affect daily work. Avoid expecting a memorised list without context.",
+      "candidate_answer_example": "I follow the applicable international requirements, the company procedures and the vessel’s SMS. I check the instructions relevant to each task.",
+      "follow_up": "Can you give an example from your last contract?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "COMPLIANCE-002",
+      "category": "COMPLIANCE",
+      "category_label": "Compliance and reporting",
+      "question": "How do you report a serious defect or non-conformity?",
+      "translation_ru": "Как вы докладываете о серьёзной неисправности или несоответствии?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Compliance and reporting",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Prompt reporting, factual description, immediate risk/control, responsible person and follow-up record.",
+      "candidate_answer_example": "I report it promptly, describe the facts and the risk, inform the responsible officer and record the corrective action.",
+      "follow_up": "How do you make sure the issue is closed out?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "MANAGEMENT-003",
+      "category": "MANAGEMENT",
+      "category_label": "Leadership and safety culture",
+      "question": "How do you encourage crew members to report hazards?",
+      "translation_ru": "Как вы поощряете членов экипажа сообщать об опасностях?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Leadership and safety culture",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Open reporting culture, no-blame learning, accessible reporting route and feedback after reports.",
+      "candidate_answer_example": "I encourage open reporting, listen to the crew and make sure reported hazards are followed up. I also explain what action was taken.",
+      "follow_up": "What would you do if a crew member was afraid to report a mistake?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "MANAGEMENT-004",
+      "category": "MANAGEMENT",
+      "category_label": "Leadership and safety culture",
+      "question": "How do you conduct a toolbox talk before a job?",
+      "translation_ru": "Как вы проводите целевой инструктаж перед началом работы?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Leadership and safety culture",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Explain task, hazards, controls, roles, communication, stop-work conditions and confirm understanding.",
+      "candidate_answer_example": "I explain the job, the main hazards, the control measures and each person’s role. I ask the team to confirm that the plan is clear.",
+      "follow_up": "How do you check that everyone has understood?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "MANAGEMENT-005",
+      "category": "MANAGEMENT",
+      "category_label": "Leadership and safety culture",
+      "question": "How do you handle a disagreement between two crew members?",
+      "translation_ru": "Как вы разрешаете разногласия между двумя членами экипажа?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Leadership and safety culture",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Listen to both sides, establish facts, remain impartial, resolve professionally and escalate if safety or conduct is affected.",
+      "candidate_answer_example": "I listen to both people, establish what happened and try to resolve the issue fairly. If safety is affected, I inform the appropriate senior officer.",
+      "follow_up": "Can you describe a real example?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENVIRONMENT-006",
+      "category": "ENVIRONMENT",
+      "category_label": "Environmental protection",
+      "question": "What precautions do you take to prevent pollution during bunkering?",
+      "translation_ru": "Какие меры предосторожности вы принимаете для предотвращения загрязнения во время бункеровки?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER",
+        "ENGINE_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Environmental protection",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Follow the ship/shore plan and checklist, communication, scupper control, monitoring, emergency readiness and reporting under vessel procedures.",
+      "candidate_answer_example": "We follow the bunkering plan and checklist, maintain communication, monitor the operation and keep pollution response equipment ready.",
+      "follow_up": "What would you do if you noticed a spill?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ENVIRONMENT-007",
+      "category": "ENVIRONMENT",
+      "category_label": "Environmental protection",
+      "question": "How do you make sure garbage is handled correctly on board?",
+      "translation_ru": "Как вы обеспечиваете правильное обращение с мусором на борту?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Environmental protection",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Segregation, designated storage, correct disposal/recording and compliance with vessel procedures and applicable MARPOL requirements.",
+      "candidate_answer_example": "I make sure garbage is separated, stored and recorded correctly, and disposed of only in accordance with the vessel’s procedures and applicable requirements.",
+      "follow_up": "Who is responsible for checking the records?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "SECURITY-008",
+      "category": "SECURITY",
+      "category_label": "Ship security",
+      "question": "What would you do if you noticed an unauthorized person on board?",
+      "translation_ru": "Что бы вы сделали, если бы заметили на борту постороннего человека?",
+      "roles": [
+        "ALL"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Ship security",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Do not confront unnecessarily; notify responsible personnel, follow SSP/access-control procedures and maintain personal safety.",
+      "candidate_answer_example": "I would inform the responsible officer or duty officer immediately and follow the ship security procedures. I would not take unnecessary risks.",
+      "follow_up": "What information would you report?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "CARGO-009",
+      "category": "CARGO",
+      "category_label": "Cargo and stability",
+      "question": "How do you monitor the vessel’s stability during cargo operations?",
+      "translation_ru": "Как вы контролируете остойчивость судна во время грузовых операций?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Cargo and stability",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Use approved loading computer/stability information, monitor loading sequence and limits, communicate changes and follow approved loading plan.",
+      "candidate_answer_example": "I monitor the loading sequence and stability information using the approved tools and make sure the operation stays within the agreed limits.",
+      "follow_up": "What would you do if the calculated condition was outside the limits?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "CARGO-010",
+      "category": "CARGO",
+      "category_label": "Cargo and stability",
+      "question": "What would you check before accepting a change to the cargo plan?",
+      "translation_ru": "Что вы проверите перед согласованием изменений в грузовом плане?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Cargo and stability",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Assess effects on safety, stability, stress, cargo compatibility, equipment and ship/shore agreement; obtain authorization and update documents.",
+      "candidate_answer_example": "I would assess the effect on safety, stability and the loading sequence, discuss it with the responsible parties and obtain approval before the plan is changed.",
+      "follow_up": "Who must approve the revised plan?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "ICE-011",
+      "category": "ICE",
+      "category_label": "Ice navigation",
+      "question": "What additional information do you need before operating in ice?",
+      "translation_ru": "Какая дополнительная информация нужна перед работой в ледовых условиях?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "OOW"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Ice navigation",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Ice charts/reports, weather, route/ice conditions, vessel capability, company/ice advisor instructions and applicable procedures.",
+      "candidate_answer_example": "I review the latest ice information and weather, check the vessel’s limitations and follow the Master’s and company’s ice-navigation procedures.",
+      "follow_up": "Who provides updates on ice conditions?",
+      "answer_is_illustrative": true,
+      "english_assessment_only": true,
+      "technical_validation": "general_interview_prompt_not_operational_instruction"
+    },
+    {
+      "id": "INSPECTION-012",
+      "category": "INSPECTION",
+      "category_label": "Inspections and audits",
+      "question": "How do you prepare your department for an external inspection?",
+      "translation_ru": "Как вы готовите свой отдел к внешней инспекции?",
+      "roles": [
+        "MASTER",
+        "CHIEF_OFFICER",
+        "CHIEF_ENGINEER",
+        "SECOND_ENGINEER"
+      ],
+      "question_type": "Professional communication",
+      "competency": "Inspections and audits",
+      "auditor_hint": "Ask the question as written. Let the candidate answer independently. Use the follow-up only to obtain clearer evidence; do not lead the candidate to the model answer.",
+      "answer_focus": "Ensure records and equipment are in order, deficiencies are known and reported, crew understand their duties, and evidence is accurate; no concealment.",
+      "candidate_answer_example": "I check the relevant records and equipment, review outstanding deficiencies and make sure the crew understand their duties. I report any problem honestly.",
+      "follow_up": "What would you do if you found a deficiency before the inspection?",
       "answer_is_illustrative": true,
       "english_assessment_only": true,
       "technical_validation": "general_interview_prompt_not_operational_instruction"
