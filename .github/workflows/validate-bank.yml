@@ -17,28 +17,28 @@ jobs:
           node-version: 20
       - name: Check active JavaScript syntax
         run: |
-          node --check app-v4.0.0.js
-          node --check sw-v4.0.0.js
+          node --check app-v5.0.0.js
+          node --check sw-v5.0.0.js
       - name: Validate active question bank and application wiring
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          const bank=JSON.parse(fs.readFileSync('question_bank.v4.0.0.json','utf8'));
+          const bank=JSON.parse(fs.readFileSync('question_bank.v5.0.0.json','utf8'));
           const html=fs.readFileSync('index.html','utf8');
-          const app=fs.readFileSync('app-v4.0.0.js','utf8');
-          const sw=fs.readFileSync('sw-v4.0.0.js','utf8');
-          if(bank.bank_version!=='4.0.0'||bank.questions.length!==64||bank.question_count!==64)throw Error('Expected 64 curated v4.0.0 questions.');
-          const ids=bank.questions.map(q=>q.id);
-          const prompts=bank.questions.map(q=>q.question.trim().toLowerCase().replace(/\\s+/g,' '));
+          const app=fs.readFileSync('app-v5.0.0.js','utf8');
+          const sw=fs.readFileSync('sw-v5.0.0.js','utf8');
+          if(bank.bank_version!=='5.0.0'||bank.questions.length!==1000||bank.question_count!==1000)throw Error('Expected 1,000 active v5.0.0 questions.');
+          const ids=bank.questions.map(q=>q.id),prompts=bank.questions.map(q=>q.question.trim().toLowerCase().replace(/\\s+/g,' '));
           if(new Set(ids).size!==ids.length)throw Error('Duplicate question IDs.');
           if(new Set(prompts).size!==prompts.length)throw Error('Duplicate English prompts.');
           const required=['question','translation_ru','answer_focus','candidate_answer_example','follow_up','auditor_hint','category'];
-          for(const q of bank.questions){for(const f of required)if(!q[f]||!String(q[f]).trim())throw Error(q.id+' missing '+f);if(q.question.length>150)throw Error(q.id+' prompt too long');if(!Array.isArray(q.roles)||!q.roles.length)throw Error(q.id+' missing rank scope');}
-          for(const c of bank.categories){const n=bank.questions.filter(q=>q.category===c.id).length;if(n!==c.count)throw Error('Category count mismatch: '+c.id);}
-          if(!html.includes('app-v4.0.0.js'))throw Error('Entry point does not load v4 app.');
+          for(const q of bank.questions){for(const f of required)if(!q[f]||!String(q[f]).trim())throw Error(q.id+' missing '+f);if(q.question.length>220)throw Error(q.id+' prompt too long');if(!Array.isArray(q.roles)||!q.roles.length)throw Error(q.id+' missing rank scope');}
+          for(const c of bank.categories){const n=bank.questions.filter(q=>q.category===c.id).length;if(n!==c.count)throw Error('Category count mismatch: '+c.id+' expected '+c.count+' got '+n);}
+          if(!html.includes('app-v5.0.0.js'))throw Error('Entry point does not load v5 app.');
+          if(!html.includes('<option>1000</option>'))throw Error('1,000-question session option missing.');
           for(const el of ['candidate','rank','category','answer','technical','scores','exportBtn','backupBtn','importBtn'])if(!html.includes('id="'+el+'"'))throw Error('Missing UI element '+el);
-          for(const asset of ['app-v4.0.0.js','question_bank.v4.0.0.json','LANGUAGE_ASSESSMENT_STANDARD_v4.0.0.md'])if(!sw.includes(asset))throw Error('Service worker missing '+asset);
+          for(const asset of ['app-v5.0.0.js','question_bank.v5.0.0.json'])if(!sw.includes(asset))throw Error('Service worker missing '+asset);
           for(const dim of ['comprehension','grammar','vocabulary','fluency','intelligibility','interaction'])if(!app.includes(dim))throw Error('Missing assessment dimension '+dim);
           if(!app.includes('indicative interview estimate'))throw Error('CEFR estimate limitation not disclosed.');
-          console.log(JSON.stringify({version:bank.bank_version,questions:bank.questions.length,categories:bank.categories.map(c=>({id:c.id,count:c.count})),assessmentDimensions:6,duplicatePrompts:0,offlineAssets:true},null,2));
+          console.log(JSON.stringify({version:bank.bank_version,questions:bank.questions.length,categories:bank.categories.length,duplicatePrompts:0,assessmentDimensions:6},null,2));
           NODE
