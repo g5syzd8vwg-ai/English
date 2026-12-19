@@ -17,8 +17,8 @@ jobs:
           node-version: 20
       - name: Check active JavaScript syntax
         run: |
-          node --check app-v3.2.0.js
-          node --check sw-v3.2.0.js
+          node --check app-v3.3.0.js
+          node --check sw-v3.3.0.js
           node --check study-library.js
       - name: Validate active question bank and study catalogue
         run: |
@@ -34,14 +34,17 @@ jobs:
           if(new Set(q.map(x=>norm(x.question))).size!==q.length) throw Error('Duplicate question prompts.');
           const fields=['id','category','question','translation_ru','roles','auditor_hint','key_terms','correct_answer_criteria','candidate_answer_example','question_type','primary_competency'];
           for(const x of q){for(const f of fields)if(x[f]==null||x[f]==='')throw Error(x.id+': missing '+f);if(!Array.isArray(x.roles)||!x.roles.includes('ALL'))throw Error(x.id+': invalid rank eligibility');}
-          if(study.schema_version!==1||study.lessons.length!==23) throw Error('Study catalogue must contain 23 source lessons.');
-          const lessonIds=study.lessons.map(x=>x.id);
-          if(new Set(lessonIds).size!==lessonIds.length) throw Error('Duplicate study lesson IDs.');
-          for(const x of study.lessons){if(!x.title||!x.practice||!x.source_id||!Number.isInteger(x.start_page)||!Number.isInteger(x.end_page)||x.end_page<x.start_page)throw Error('Invalid study lesson: '+x.id);}
-          if(!study.sources.some(x=>x.id==='MUSAGULOVA_2019'&&x.status==='source_file_not_available'))throw Error('Missing explicit source availability status for 2019 test collection.');
+          if(study.schema_version!==1||study.lessons.length!==23) throw Error('Study catalogue must contain 23 maritime lessons.');
+          if(!Array.isArray(study.general_english_activities)||study.general_english_activities.length!==19) throw Error('Expected 19 source-based General English activities.');
+          const ids=[...study.lessons,...study.general_english_activities].map(x=>x.id);
+          if(new Set(ids).size!==ids.length) throw Error('Duplicate study activity IDs.');
+          for(const x of [...study.lessons,...study.general_english_activities]){if(!x.title||!x.practice||!x.source_id||!Number.isInteger(x.start_page)||!Number.isInteger(x.end_page)||x.end_page<x.start_page)throw Error('Invalid study activity: '+x.id);}
+          const musa=study.sources.find(x=>x.id==='MUSAGULOVA_2019');
+          if(!musa||musa.status!=='source_available'||musa.source_file!=='dokumen.pub_e05eee81344ceb7aa9c4cee07b0ae897.pdf')throw Error('2019 source metadata is not updated.');
+          if(study.general_english_activities.some(x=>x.answer_key_status!=='not_provided'))throw Error('Do not claim an answer key absent from the source.');
           const html=fs.readFileSync('index.html','utf8');
-          if(!html.includes('app-v3.2.0.js')||!html.includes('study-library.js'))throw Error('Entry point does not load the active app and study library.');
-          const sw=fs.readFileSync('sw-v3.2.0.js','utf8');
-          for(const asset of ['study-library.js','study-library.json','app-v3.2.0.js','language_questions.v3.1.1.json'])if(!sw.includes(asset))throw Error('Service worker cache is missing '+asset);
-          console.log(JSON.stringify({app:'3.2.0',bank:bank.bank_version,questions:q.length,studyLessons:study.lessons.length,sourceRecords:study.sources.length,offlineAssetsChecked:true},null,2));
+          if(!html.includes('app-v3.3.0.js')||!html.includes('study-library.js'))throw Error('Entry point does not load active app and study library.');
+          const sw=fs.readFileSync('sw-v3.3.0.js','utf8');
+          for(const asset of ['study-library.js','study-library.json','app-v3.3.0.js','language_questions.v3.1.1.json'])if(!sw.includes(asset))throw Error('Service worker cache is missing '+asset);
+          console.log(JSON.stringify({app:'3.3.0',bank:bank.bank_version,questions:q.length,maritimeLessons:study.lessons.length,generalEnglishActivities:study.general_english_activities.length,sourceRecords:study.sources.length,offlineAssetsChecked:true},null,2));
           NODE
