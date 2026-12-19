@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "library_version": "1.0.0",
+  "library_version": "2.0.0",
   "title": "Maritime Study Library",
   "purpose": "Source-linked study support kept separate from the employment interview question bank.",
   "sources": [
@@ -17,16 +17,16 @@
     },
     {
       "id": "MUSAGULOVA_2019",
-      "title": "English Language: Tests and Assessment Tasks for the Textbook English for Seafarers",
+      "title": "English Language: Collection of Tests and Assessment Tasks for the Textbook English for Seafarers",
       "authors": [
         "R. E. Musagulova",
         "I. A. Chernichenko"
       ],
       "year": 2019,
       "pages": 49,
-      "source_file": null,
-      "status": "source_file_not_available",
-      "note": "The PDF is not currently present in the accessible Library. Original tests and answer keys will not be reconstructed from a bibliographic description."
+      "source_file": "dokumen.pub_e05eee81344ceb7aa9c4cee07b0ae897.pdf",
+      "status": "source_available",
+      "note": "Scanned 49-page source. Original task structure and printed-page references have been transcribed from the scan. OCR-derived exercise wording must be checked against the page image before being treated as an authoritative verbatim transcription; no answer key is supplied in this source."
     },
     {
       "id": "IMO_SMCP",
@@ -460,5 +460,355 @@
       ],
       "validation": "historical_source_language_material"
     }
+  ],
+  "general_english_activities": [
+    {
+      "id": "MUS-UNIT-01-08",
+      "title": "Choose the correct answer — Units 1–8",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 5,
+      "end_page": 9,
+      "activity_type": "multiple_choice",
+      "summary": "Foundational grammar and vocabulary: articles, nouns and possession, there is/are, pronouns, quantifiers, imperatives, questions, comparison, prepositions and basic sentence patterns.",
+      "practice": "Complete the original multiple-choice test for Units 1–8 on printed pages 5–9. Select one option for each item. Check every item against the scan; the source does not provide an answer key in this collection.",
+      "learning_sequence": [
+        "Review the grammar topics covered by the unit block.",
+        "Complete the source test without notes.",
+        "Mark uncertain items and explain the grammar rule behind each choice.",
+        "Verify wording against the scanned page before recording a final answer."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-UNIT-09-14",
+      "title": "Choose the correct answer — Units 9–14",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 10,
+      "end_page": 14,
+      "activity_type": "multiple_choice",
+      "summary": "Present Simple and Present Continuous, question forms, quantifiers, verb patterns, past forms, modal verbs and time expressions.",
+      "practice": "Complete the original multiple-choice test for Units 9–14 on printed pages 10–14. Select one option for each item; the answer key is not included.",
+      "learning_sequence": [
+        "Review the relevant unit grammar.",
+        "Complete the test independently.",
+        "For each uncertain answer, identify the tense or construction being tested.",
+        "Check ambiguous scan characters against the original page image."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-UNIT-15-20",
+      "title": "Choose the correct answer — Units 15–20",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 15,
+      "end_page": 19,
+      "activity_type": "multiple_choice",
+      "summary": "Future and conditional clauses, passive voice, reported speech, modal verbs, perfect forms, gerunds and infinitives, relative clauses and past perfect forms.",
+      "practice": "Complete the original multiple-choice test for Units 15–20 on printed pages 15–19. Select one option for each item; no answer key is supplied.",
+      "learning_sequence": [
+        "Review the grammar themes from Units 15–20.",
+        "Complete the test without reference material.",
+        "Classify errors by grammar topic.",
+        "Revisit the corresponding textbook unit."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-UNIT-21-27",
+      "title": "Choose the correct answer — Units 21–27",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 20,
+      "end_page": 22,
+      "activity_type": "multiple_choice",
+      "summary": "Reported speech, modal verbs, conditionals, infinitive and participle constructions, passive forms and related grammar patterns.",
+      "practice": "Complete the original multiple-choice test for Units 21–27 on printed pages 20–22. Select one option for each item; no answer key is supplied.",
+      "learning_sequence": [
+        "Review the grammar themes from Units 21–27.",
+        "Complete the test independently.",
+        "Explain the rule for each selected option.",
+        "Record weak areas for revision."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-01",
+      "title": "Control Test — Semester 1",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 23,
+      "end_page": 23,
+      "activity_type": "semester_test",
+      "summary": "Prepositions in maritime and everyday contexts, special questions to underlined words, and translation of basic English sentences from Russian.",
+      "practice": "Complete Assignment 1 on printed page 23: insert the required prepositions, form seven special questions, and translate the ten Russian sentences into English.",
+      "learning_sequence": [
+        "Complete the preposition section.",
+        "Form the seven required special questions from the source sentences.",
+        "Translate all ten sentences.",
+        "Review articles, possessives, there is/are and question formation."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-02",
+      "title": "Present Simple or Present Continuous",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 24,
+      "end_page": 25,
+      "activity_type": "grammar_practice",
+      "summary": "Thirty verb-form items contrasting habitual actions, facts, temporary situations and actions happening now.",
+      "practice": "Complete Assignment 2 on printed pages 24–25. Put the verbs into Present Simple or Present Continuous, preserving the source item order.",
+      "learning_sequence": [
+        "Identify time markers and whether each situation is habitual or temporary.",
+        "Complete all 30 verb forms.",
+        "Explain the choice for each item.",
+        "Check spelling and third-person singular forms."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-03",
+      "title": "Progress Test — Semester 1",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 26,
+      "end_page": 27,
+      "activity_type": "semester_test",
+      "summary": "Translation into English, preposition insertion and verb forms across Present Simple, Present Continuous and Past Simple.",
+      "practice": "Complete Assignment 3 on printed pages 26–27: translate the sentences, insert prepositions and use the required tense forms.",
+      "learning_sequence": [
+        "Translate the source sentences without translating word-for-word.",
+        "Complete the preposition section.",
+        "Choose tense forms using context and time markers.",
+        "Review errors by category."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-04",
+      "title": "Present Perfect Test",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 28,
+      "end_page": 29,
+      "activity_type": "grammar_practice",
+      "summary": "Present Perfect; contrast with Past Simple; translation of maritime sentences; mixed Present Simple, Present Continuous and Present Perfect.",
+      "practice": "Complete Assignment 4 on printed pages 28–29. Work through the four sections in the source: Present Perfect, Present Perfect vs Past Simple, translation, and mixed tense forms.",
+      "learning_sequence": [
+        "Complete the Present Perfect forms.",
+        "Contrast experience or current relevance with finished past time.",
+        "Translate the Russian sentences.",
+        "Complete the mixed-tense section and explain each choice."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-05",
+      "title": "Translate the Dialogues from Russian into English",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 30,
+      "end_page": 30,
+      "activity_type": "translation",
+      "summary": "Four maritime training dialogues covering sea practice, bridge watches, bearings, sextant use, engine repair, cargo work, radio cadet duties and voyage timing.",
+      "practice": "Translate all four dialogues on printed page 30 into natural English. Preserve the conversational turns and maritime meaning; do not add technical procedures absent from the source.",
+      "learning_sequence": [
+        "Translate each dialogue in full.",
+        "Check maritime vocabulary and role titles.",
+        "Rehearse the translated dialogues aloud in pairs.",
+        "Compare alternative natural phrasings while preserving meaning."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-06",
+      "title": "Progress Test — Semester 2",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 31,
+      "end_page": 32,
+      "activity_type": "semester_test",
+      "summary": "Verb forms in a text about practical studies aboard modern vessels, translation of modal constructions, and prepositions.",
+      "practice": "Complete Assignment 6 on printed pages 31–32: supply verb forms in the source text, write five questions to it, translate the sentences and insert prepositions.",
+      "learning_sequence": [
+        "Complete the cloze text about cadets' practical studies.",
+        "Write five questions based on the text.",
+        "Translate the 15 sentences, preserving modal meaning.",
+        "Complete the preposition exercise."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-07",
+      "title": "Control Test — Semester 3",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 33,
+      "end_page": 33,
+      "activity_type": "semester_test",
+      "summary": "Prepositions, verb forms and translation of maritime sentences, including Ro-Ro terminology and tag questions.",
+      "practice": "Complete Assignment 7 on printed page 33: insert prepositions, open the brackets in the required tense, translate the sentences and form five special questions.",
+      "learning_sequence": [
+        "Complete the preposition exercise.",
+        "Select verb forms using the past-time context.",
+        "Translate all five sentences.",
+        "Form the five requested special questions."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-08",
+      "title": "Progress Test — Semester 3",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 34,
+      "end_page": 36,
+      "activity_type": "semester_test",
+      "summary": "Multiple-choice tense and verb-form items, prepositions and translation. The source includes maritime and port-related contexts.",
+      "practice": "Complete Assignment 8 on printed pages 34–36. Work through the multiple-choice, preposition and translation sections in the source order.",
+      "learning_sequence": [
+        "Complete the multiple-choice section.",
+        "Insert prepositions where required.",
+        "Translate the source sentences.",
+        "Review tense, aspect and preposition errors."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-09",
+      "title": "Passive Voice Test — Semester 3",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 37,
+      "end_page": 38,
+      "activity_type": "grammar_practice",
+      "summary": "Passive Voice multiple-choice items and translation of sentences using passive constructions in maritime contexts.",
+      "practice": "Complete Assignment 9 on printed pages 37–38. Select the correct passive forms and translate the sentences into English.",
+      "learning_sequence": [
+        "Identify the tense and voice required in each item.",
+        "Complete the multiple-choice section.",
+        "Translate the ten source sentences.",
+        "Check agreement, auxiliary selection and past participles."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-10",
+      "title": "Progress Test — Semester 4",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 39,
+      "end_page": 40,
+      "activity_type": "semester_test",
+      "summary": "Mixed tense and voice forms, translation, and question formation using merchant shipping and maritime contexts.",
+      "practice": "Complete Assignment 10 on printed pages 39–40: use the required tense and voice, translate the sentences and form questions to the source statements.",
+      "learning_sequence": [
+        "Complete the mixed tense-and-voice section.",
+        "Translate the source sentences accurately.",
+        "Form the requested questions using the supplied prompts.",
+        "Review reported speech, sequence of tenses and passive forms."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-11",
+      "title": "Additional Grammar Practice — Task 11",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 41,
+      "end_page": 41,
+      "activity_type": "grammar_practice",
+      "summary": "Quantifiers (much/many, little/few), translation, short personal-response questions and phrase translation.",
+      "practice": "Complete Assignment 11 on printed page 41. Work through the four sections in the source.",
+      "learning_sequence": [
+        "Choose the correct quantifier.",
+        "Translate the sentences.",
+        "Answer the five short questions in English.",
+        "Translate the listed word combinations."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-12",
+      "title": "Additional Grammar Practice — Task 12",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 42,
+      "end_page": 42,
+      "activity_type": "grammar_practice",
+      "summary": "Tense transformations across six tenses, active-to-passive transformations in Indefinite Passive, and tag questions.",
+      "practice": "Complete Assignment 12 on printed page 42. Follow the source instruction to transform the verb forms and rewrite the sentences in passive voice.",
+      "learning_sequence": [
+        "Complete the tense transformation for each verb.",
+        "Rewrite the sentences in the three Indefinite Passive tenses.",
+        "Add the required tag questions and continuations.",
+        "Check auxiliary verbs and word order."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-13",
+      "title": "Passive Voice and Mixed Tenses — Task 13",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 43,
+      "end_page": 44,
+      "activity_type": "grammar_practice",
+      "summary": "Passive sentence formation, mixed tense and voice forms, translation of maritime sentences, and general and special questions.",
+      "practice": "Complete Assignment 13 on printed pages 43–44. Work through all four source sections in order.",
+      "learning_sequence": [
+        "Rewrite the six sentences in passive voice.",
+        "Complete the mixed tense-and-voice items.",
+        "Translate the source maritime sentences.",
+        "Form general and special questions as instructed."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-14",
+      "title": "Prepositions and Translation — Task 14",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 45,
+      "end_page": 46,
+      "activity_type": "grammar_practice",
+      "summary": "Preposition insertion, special-question formation and translation of basic sentences.",
+      "practice": "Complete Assignment 14 on printed pages 45–46. Insert prepositions, form seven special questions and translate the ten source sentences.",
+      "learning_sequence": [
+        "Complete all prepositions.",
+        "Form seven special questions from the marked words.",
+        "Translate the sentences into English.",
+        "Review the repeated grammar patterns from Assignment 1."
+      ],
+      "answer_key_status": "not_provided"
+    },
+    {
+      "id": "MUS-TASK-15",
+      "title": "Revision Test — Task 15",
+      "category": "General English",
+      "source_id": "MUSAGULOVA_2019",
+      "start_page": 47,
+      "end_page": 47,
+      "activity_type": "revision_test",
+      "summary": "Prepositions, tense selection and translation of maritime sentences, followed by special questions.",
+      "practice": "Complete Assignment 15 on printed page 47. It revisits prepositions, tense forms and translation from earlier semester tasks.",
+      "learning_sequence": [
+        "Complete the preposition section.",
+        "Open the brackets using the time context.",
+        "Translate the five source sentences.",
+        "Form the requested special questions."
+      ],
+      "answer_key_status": "not_provided"
+    }
+  ],
+  "source_extraction_notes": [
+    "TOC and exercise boundaries were checked against the uploaded 49-page scan.",
+    "Exercise descriptions and page references are source-derived. They are structured summaries, not a full verbatim transcription of every question.",
+    "The scan contains OCR-sensitive characters and no answer key. No correct options or answer explanations are inferred or invented.",
+    "Where the source gives maritime examples, retain them as language exercises; do not treat historical examples as current operational instructions."
   ]
 }
