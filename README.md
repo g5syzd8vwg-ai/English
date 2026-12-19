@@ -1,28 +1,46 @@
-# Maritime English Interview PWA — v3.3.0
+# Maritime English Auditor PWA — v4.0.0
 
-## Interview workspace
-- Active question bank: **1,044** short, direct maritime English interview questions (bank v3.1.1).
-- The interview tool focuses on English comprehension, grammar, vocabulary, fluency and intelligibility. It does not score specialist technical knowledge.
-- No candidate scoring, AI assessment, speech recording or transcription.
-- Existing interview sessions, selections and JSON backup/import remain in the active application.
+## Purpose
+A practical auditor tool for interviewing seafarers in English and recording evidence of spoken-English ability. It supports both everyday conversation and professional maritime workplace topics.
 
-## Study Library
-- The Study Library is separate from the interview question bank and now contains **23 Maritime English lessons** and **19 General English activities**.
-- Maritime English lessons are indexed to V. I. Bobrovsky, *Business English for Seafarers*, 3rd revised edition (1984), with printed-page references and original practice prompts.
-- General English activities follow the structure of R. E. Musagulova and I. A. Chernichenko, *English Language: Collection of Tests and Assessment Tasks for the Textbook English for Seafarers* (2019): four multiple-choice unit blocks and Assignments 1–15.
-- The 2019 source is a scanned 49-page PDF. The catalogue contains source-derived activity descriptions and printed-page references, not a full verbatim transcription of every test item. The scan does not supply an answer key; the app does not invent correct options or scores.
-- OCR-sensitive exercise wording must be checked against the original scan before being used as a verbatim question bank.
-- Bobrovsky's 1984 material is historical language-learning content, not current operational or regulatory guidance. Verify current requirements against applicable IMO instruments, law, vessel SMS and approved manuals.
+## Active question bank
+- **52 curated questions** across six categories: everyday conversation, work/vessel experience, bridge/navigation, deck/cargo/mooring, engine department, and safety/emergency communication.
+- Each active question has a concise English prompt, Russian translation, question-specific answer focus, illustrative model answer, follow-up prompt and auditor instruction.
+- Questions are short and direct, one communication purpose at a time. Near-duplicate yes/no variants and artificial context suffixes are excluded.
+- Rank filters apply to professional topics; everyday questions are available to all ranks.
+- The former 1,044-question v3.1.1 bank and 1,205-question legacy bank remain in the repository for traceability, but are not mixed into v4.0.0 interview sessions. Earlier audits found repeated/mismatched answer guides and grammatical/translation defects. They must not be described as validated.
 
-## Active application files
+## Interview and assessment workflow
+1. Select rank, category, interview length and question mix.
+2. Ask the English question; the Russian translation is available to the auditor.
+3. Open the auditor-only guide to see answer focus, sample answer and follow-up.
+4. Record the candidate's actual answer and optional technical-content note.
+5. Rate six language dimensions manually: comprehension, grammar, vocabulary, fluency, intelligibility and interaction.
+6. The application calculates an indicative CEFR band from the average rating (A1–C1). This is an interview estimate, not a certified CEFR examination.
+
+Technical correctness is recorded separately and is not included in the English-language rating. The application does not record audio, transcribe speech or automatically judge a candidate's spoken performance. The auditor must base ratings on observed evidence; typed notes alone cannot establish pronunciation or fluency.
+
+## Assessment scale
+1. Very limited
+2. Basic
+3. Functional
+4. Confident
+5. Advanced
+
+The app provides descriptors for each dimension and an indicative CEFR estimate. The result should be supported by examples from the interview and interpreted in light of the interview conditions.
+
+## Technical and source boundaries
+Questions are interview prompts, not operational instructions or a complete technical examination. IMO SMCP informs maritime communication terminology and functions; the IMO multilingual glossary supports terminology control. Interview-technique and interview-preparation sources inform direct questioning, follow-up and evidence-based answer structure. Technical answer expectations must be checked against current applicable requirements, the vessel SMS, approved manuals and manufacturer documentation.
+
+The original source files and historical question banks are retained separately. The active 52-question set is a controlled editorial release, not a claim that every historical question has been validated.
+
+## Active files
 - `index.html`
-- `app-v3.3.0.js`
-- `sw-v3.3.0.js`
-- `language_questions.v3.1.1.json`
-- `study-library.js`
-- `study-library.json`
+- `app-v4.0.0.js`
+- `sw-v4.0.0.js`
+- `question_bank.v4.0.0.json`
+- `manifest.webmanifest`
+- `icon.svg`
 
-Older unversioned and prior versioned assets are retained for traceability and are not the active entry-point scripts.
-
-## Offline and local data
-The Service Worker precaches the active application, question bank and Study Library catalogue. The Study Library fetches its JSON catalogue and caches it through the active Service Worker. Existing interview selections, session state and JSON backup/import remain handled by the interview application.
+## Data and offline use
+Interview responses, ratings and notes are stored locally in the browser. Use Export report for a JSON interview report and Backup for a restorable local backup. The PWA caches the active app and question bank for offline use. Export backups before clearing browser data or changing devices.
